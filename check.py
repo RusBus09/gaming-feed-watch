@@ -32,7 +32,7 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 
 # Titles that are almost never worth a same-day take. Keep this list short: err toward sending.
 NOISE = [
-    r"\bsale\b", r"\bsales event\b", r"% off", r"\bdiscount", r"(cyber monday|black friday|holiday|eshop|best|spiciest) [\w\s]*deals?\b", r"free weekend", r"midweek madness",
+    r"\bsale\b(?! of\b)", r"\bsales event\b", r"% off", r"\bdiscount", r"(cyber monday|black friday|holiday|eshop|best|spiciest) [\w\s]*deals?\b", r"free weekend", r"midweek madness",
     r"daily deal", r"weeklong deal", r"\bmaintenance\b", r"\bdowntime\b", r"server (issue|status)", r"\bhotfix",
     r"minor update", r"bug ?fix(es)?\b", r"known issues", r"\bsmall patch\b", r"client beta", r"steamos [\d.]+ beta",
     r"\bbuyback\b", r"återköp", r"merch(andise)?\b", r"vinyl", r"\bwalkthrough\b", r"\bhow to\b", r"\bguide\b",
@@ -51,7 +51,7 @@ NOISE_RE = re.compile("|".join(NOISE), re.I)
 
 # ---- Priority: "big" items bypass the minor gap and POST immediately; everything else is "minor" and is batched.
 # Words that always mean minor, even from a high-signal source.
-MINOR_RE = re.compile(r"\bsales?\b|\bdeals?\b|patch notes|\bhotfix|maintenance|giveaway|\bmerch|\brecap\b|\bwebinar", re.I)
+MINOR_RE = re.compile(r"\bsales?\b(?! of\b)|\bdeals?\b|patch notes|\bhotfix|maintenance|giveaway|\bmerch|\brecap\b|\bwebinar", re.I)
 # Full keyword list, used for high-tier official sources (feed "tier": "high").
 BIG_RE = re.compile(
     r"\blaunch(es|ed|ing)?\b|release date|out now|\bannounc(es|ed|ing)\b|\bacquisition|\bacquir(es|ed|ing)\b|"
