@@ -1,39 +1,440 @@
 [
-  {"name": "Steam News (Valve)", "url": "https://store.steampowered.com/feeds/news.xml", "kind": "official", "group": "platform"},
-  {"name": "Steam Blog / Steamworks (Valve)", "url": "https://store.steampowered.com/feeds/news/group/4145017", "kind": "official", "group": "platform"},
-  {"name": "Steam Deck / SteamOS (Valve)", "url": "https://store.steampowered.com/feeds/news/app/1675200/", "kind": "official", "group": "platform"},
-  {"name": "Xbox Wire", "url": "https://news.xbox.com/en-us/feed/", "kind": "official", "group": "platform"},
-  {"name": "PlayStation Blog", "url": "https://blog.playstation.com/feed/", "kind": "official", "group": "platform"},
-  {"name": "Unreal Engine (Epic Games)", "url": "https://www.unrealengine.com/rss?lang=en-US", "kind": "official", "group": "platform"},
-  {"name": "Unity Blog", "url": "https://unity.com/blog/rss", "kind": "official", "group": "platform"},
-  {"name": "Take-Two Interactive IR", "url": "https://ir.take2games.com/rss/news-releases.xml", "kind": "official", "group": "publisher"},
-  {"name": "Embracer Group releases", "url": "https://mfn.se/all/a/embracer-group.rss?lang=en", "kind": "official", "group": "publisher"},
-  {"name": "Team Cherry Blog", "url": "https://www.teamcherry.com.au/blog?format=rss", "kind": "official", "group": "studio"},
-  {"name": "Cyberpunk 2077 (Steam)", "url": "https://store.steampowered.com/feeds/news/app/1091500/", "kind": "official", "group": "game"},
-  {"name": "Hollow Knight: Silksong (Steam)", "url": "https://store.steampowered.com/feeds/news/app/1030300/", "kind": "official", "group": "game"},
-  {"name": "Grand Theft Auto V (Steam)", "url": "https://store.steampowered.com/feeds/news/app/3240220/", "kind": "official", "group": "game"},
-  {"name": "Dune: Awakening (Steam)", "url": "https://store.steampowered.com/feeds/news/app/1172710/", "kind": "official", "group": "game"},
-  {"name": "Counter-Strike 2 (Steam)", "url": "https://store.steampowered.com/feeds/news/app/730/", "kind": "official", "group": "game"},
-  {"name": "Dota 2 (Steam)", "url": "https://store.steampowered.com/feeds/news/app/570/", "kind": "official", "group": "game"},
-  {"name": "Deadlock (Steam)", "url": "https://store.steampowered.com/feeds/news/app/1422450/", "kind": "official", "group": "game"},
-  {"name": "Marvel Rivals (Steam)", "url": "https://store.steampowered.com/feeds/news/app/2767030/", "kind": "official", "group": "game"},
-  {"name": "Helldivers 2 (Steam)", "url": "https://store.steampowered.com/feeds/news/app/553850/", "kind": "official", "group": "game"},
-  {"name": "Battlefield 6 (Steam)", "url": "https://store.steampowered.com/feeds/news/app/2807960/", "kind": "official", "group": "game"},
-  {"name": "ARC Raiders (Steam)", "url": "https://store.steampowered.com/feeds/news/app/1808500/", "kind": "official", "group": "game"},
-  {"name": "Marathon (Steam)", "url": "https://store.steampowered.com/feeds/news/app/3065800/", "kind": "official", "group": "game"},
-  {"name": "Monster Hunter Wilds (Steam)", "url": "https://store.steampowered.com/feeds/news/app/2246340/", "kind": "official", "group": "game"},
-  {"name": "Hades II (Steam)", "url": "https://store.steampowered.com/feeds/news/app/1145350/", "kind": "official", "group": "game"},
-  {"name": "GamesIndustry.biz", "url": "https://www.gamesindustry.biz/feed", "kind": "secondary", "group": "trade"},
-  {"name": "Game Developer", "url": "https://www.gamedeveloper.com/rss.xml", "kind": "secondary", "group": "trade"},
-  {"name": "PocketGamer.biz", "url": "https://www.pocketgamer.biz/rss/", "kind": "secondary", "group": "trade"},
-  {"name": "Nintendo Life", "url": "https://www.nintendolife.com/feeds/latest", "kind": "secondary", "group": "trade"},
-  {"name": "NVIDIA GeForce News", "url": "https://www.nvidia.com/content/rss/geforce/news/index.php", "kind": "official", "group": "ai"},
-  {"name": "NVIDIA Blog (Gaming)", "url": "https://blogs.nvidia.com/blog/category/gaming/feed/", "kind": "official", "group": "ai"},
-  {"name": "NVIDIA ACE (Developer Blog)", "url": "https://developer.nvidia.com/blog/tag/omniverse-ace/feed/", "kind": "official", "group": "ai"},
-  {"name": "Inworld AI Blog", "url": "https://inworld.ai/blog/rss.xml", "kind": "official", "group": "ai"},
-  {"name": "Zenless Zone Zero (Steam)", "url": "https://store.steampowered.com/feeds/news/app/4162040/", "kind": "official", "group": "gacha"},
-  {"name": "Honkai Impact 3rd (Steam)", "url": "https://store.steampowered.com/feeds/news/app/1671200/", "kind": "official", "group": "gacha"},
-  {"name": "Wuthering Waves (Steam)", "url": "https://store.steampowered.com/feeds/news/app/3513350/", "kind": "official", "group": "gacha"},
-  {"name": "Umamusume: Pretty Derby (Steam)", "url": "https://store.steampowered.com/feeds/news/app/3224770/", "kind": "official", "group": "gacha"},
-  {"name": "Gematsu", "url": "https://www.gematsu.com/feed", "kind": "secondary", "group": "trade"}
+ {
+  "name": "Steam News (Valve)",
+  "url": "https://store.steampowered.com/feeds/news.xml",
+  "kind": "official",
+  "group": "platform"
+ },
+ {
+  "name": "Steam Blog / Steamworks (Valve)",
+  "url": "https://store.steampowered.com/feeds/news/group/4145017",
+  "kind": "official",
+  "group": "platform",
+  "tier": "high"
+ },
+ {
+  "name": "Steam Deck / SteamOS (Valve)",
+  "url": "https://store.steampowered.com/feeds/news/app/1675200/",
+  "kind": "official",
+  "group": "platform"
+ },
+ {
+  "name": "Xbox Wire",
+  "url": "https://news.xbox.com/en-us/feed/",
+  "kind": "official",
+  "group": "platform"
+ },
+ {
+  "name": "PlayStation Blog",
+  "url": "https://blog.playstation.com/feed/",
+  "kind": "official",
+  "group": "platform"
+ },
+ {
+  "name": "Unreal Engine (Epic Games)",
+  "url": "https://www.unrealengine.com/rss?lang=en-US",
+  "kind": "official",
+  "group": "platform"
+ },
+ {
+  "name": "Unity Blog",
+  "url": "https://unity.com/blog/rss",
+  "kind": "official",
+  "group": "platform"
+ },
+ {
+  "name": "Take-Two Interactive IR",
+  "url": "https://ir.take2games.com/rss/news-releases.xml",
+  "kind": "official",
+  "group": "publisher",
+  "tier": "high"
+ },
+ {
+  "name": "Embracer Group releases",
+  "url": "https://mfn.se/all/a/embracer-group.rss?lang=en",
+  "kind": "official",
+  "group": "publisher",
+  "tier": "high"
+ },
+ {
+  "name": "Team Cherry Blog",
+  "url": "https://www.teamcherry.com.au/blog?format=rss",
+  "kind": "official",
+  "group": "studio"
+ },
+ {
+  "name": "Cyberpunk 2077 (Steam)",
+  "url": "https://store.steampowered.com/feeds/news/app/1091500/",
+  "kind": "official",
+  "group": "game"
+ },
+ {
+  "name": "Hollow Knight: Silksong (Steam)",
+  "url": "https://store.steampowered.com/feeds/news/app/1030300/",
+  "kind": "official",
+  "group": "game"
+ },
+ {
+  "name": "Grand Theft Auto V (Steam)",
+  "url": "https://store.steampowered.com/feeds/news/app/3240220/",
+  "kind": "official",
+  "group": "game"
+ },
+ {
+  "name": "Dune: Awakening (Steam)",
+  "url": "https://store.steampowered.com/feeds/news/app/1172710/",
+  "kind": "official",
+  "group": "game"
+ },
+ {
+  "name": "Counter-Strike 2 (Steam)",
+  "url": "https://store.steampowered.com/feeds/news/app/730/",
+  "kind": "official",
+  "group": "game"
+ },
+ {
+  "name": "Dota 2 (Steam)",
+  "url": "https://store.steampowered.com/feeds/news/app/570/",
+  "kind": "official",
+  "group": "game"
+ },
+ {
+  "name": "Deadlock (Steam)",
+  "url": "https://store.steampowered.com/feeds/news/app/1422450/",
+  "kind": "official",
+  "group": "game"
+ },
+ {
+  "name": "Marvel Rivals (Steam)",
+  "url": "https://store.steampowered.com/feeds/news/app/2767030/",
+  "kind": "official",
+  "group": "game"
+ },
+ {
+  "name": "Helldivers 2 (Steam)",
+  "url": "https://store.steampowered.com/feeds/news/app/553850/",
+  "kind": "official",
+  "group": "game"
+ },
+ {
+  "name": "Battlefield 6 (Steam)",
+  "url": "https://store.steampowered.com/feeds/news/app/2807960/",
+  "kind": "official",
+  "group": "game"
+ },
+ {
+  "name": "ARC Raiders (Steam)",
+  "url": "https://store.steampowered.com/feeds/news/app/1808500/",
+  "kind": "official",
+  "group": "game"
+ },
+ {
+  "name": "Marathon (Steam)",
+  "url": "https://store.steampowered.com/feeds/news/app/3065800/",
+  "kind": "official",
+  "group": "game"
+ },
+ {
+  "name": "Monster Hunter Wilds (Steam)",
+  "url": "https://store.steampowered.com/feeds/news/app/2246340/",
+  "kind": "official",
+  "group": "game"
+ },
+ {
+  "name": "Hades II (Steam)",
+  "url": "https://store.steampowered.com/feeds/news/app/1145350/",
+  "kind": "official",
+  "group": "game"
+ },
+ {
+  "name": "GamesIndustry.biz",
+  "url": "https://www.gamesindustry.biz/feed",
+  "kind": "secondary",
+  "group": "trade"
+ },
+ {
+  "name": "Game Developer",
+  "url": "https://www.gamedeveloper.com/rss.xml",
+  "kind": "secondary",
+  "group": "trade"
+ },
+ {
+  "name": "PocketGamer.biz",
+  "url": "https://www.pocketgamer.biz/rss/",
+  "kind": "secondary",
+  "group": "trade"
+ },
+ {
+  "name": "Nintendo Life",
+  "url": "https://www.nintendolife.com/feeds/latest",
+  "kind": "secondary",
+  "group": "trade"
+ },
+ {
+  "name": "NVIDIA GeForce News",
+  "url": "https://www.nvidia.com/content/rss/geforce/news/index.php",
+  "kind": "official",
+  "group": "ai_gamedev"
+ },
+ {
+  "name": "NVIDIA Blog (Gaming)",
+  "url": "https://blogs.nvidia.com/blog/category/gaming/feed/",
+  "kind": "official",
+  "group": "ai_gamedev"
+ },
+ {
+  "name": "NVIDIA ACE (Developer Blog)",
+  "url": "https://developer.nvidia.com/blog/tag/omniverse-ace/feed/",
+  "kind": "official",
+  "group": "ai_gamedev"
+ },
+ {
+  "name": "Inworld AI Blog",
+  "url": "https://inworld.ai/blog/rss.xml",
+  "kind": "official",
+  "group": "ai_gamedev"
+ },
+ {
+  "name": "Zenless Zone Zero (Steam)",
+  "url": "https://store.steampowered.com/feeds/news/app/4162040/",
+  "kind": "official",
+  "group": "gacha"
+ },
+ {
+  "name": "Honkai Impact 3rd (Steam)",
+  "url": "https://store.steampowered.com/feeds/news/app/1671200/",
+  "kind": "official",
+  "group": "gacha"
+ },
+ {
+  "name": "Wuthering Waves (Steam)",
+  "url": "https://store.steampowered.com/feeds/news/app/3513350/",
+  "kind": "official",
+  "group": "gacha"
+ },
+ {
+  "name": "Umamusume: Pretty Derby (Steam)",
+  "url": "https://store.steampowered.com/feeds/news/app/3224770/",
+  "kind": "official",
+  "group": "gacha"
+ },
+ {
+  "name": "Gematsu",
+  "url": "https://www.gematsu.com/feed",
+  "kind": "secondary",
+  "group": "trade"
+ },
+ {
+  "name": "OpenAI News",
+  "url": "https://openai.com/news/rss.xml",
+  "kind": "official",
+  "group": "ai_labs",
+  "tier": "high"
+ },
+ {
+  "name": "Google DeepMind Blog",
+  "url": "https://deepmind.google/blog/rss.xml",
+  "kind": "official",
+  "group": "ai_labs",
+  "tier": "high"
+ },
+ {
+  "name": "Google AI (Keyword)",
+  "url": "https://blog.google/technology/ai/rss/",
+  "kind": "official",
+  "group": "ai_labs"
+ },
+ {
+  "name": "Microsoft AI Blog",
+  "url": "https://www.microsoft.com/en-us/ai/blog/feed/",
+  "kind": "official",
+  "group": "ai_labs"
+ },
+ {
+  "name": "Meta Newsroom (AI only)",
+  "url": "https://about.fb.com/news/feed/",
+  "kind": "official",
+  "group": "ai_labs",
+  "include": "\\bAI\\b|llama|superintelligence|\\bmodels?\\b"
+ },
+ {
+  "name": "NVIDIA Blog",
+  "url": "https://blogs.nvidia.com/feed/",
+  "kind": "official",
+  "group": "ai_labs"
+ },
+ {
+  "name": "NVIDIA Technical Blog (filtered)",
+  "url": "https://developer.nvidia.com/blog/feed",
+  "kind": "official",
+  "group": "ai_labs",
+  "minor_only": true,
+  "include": "\\bgam(e|es|ing)\\b|\\bRTX\\b|\\bACE\\b|nemotron|new model|announc|launch|introduc"
+ },
+ {
+  "name": "Hugging Face Blog (filtered)",
+  "url": "https://huggingface.co/blog/feed.xml",
+  "kind": "official",
+  "group": "ai_labs",
+  "minor_only": true,
+  "include": "introducing|launch|releas|announc|open[- ]source"
+ },
+ {
+  "name": "Mistral AI News",
+  "url": "https://mistral.ai/rss.xml",
+  "kind": "official",
+  "group": "ai_labs",
+  "tier": "high"
+ },
+ {
+  "name": "OpenAI Codex Changelog",
+  "url": "https://developers.openai.com/codex/changelog/rss.xml",
+  "kind": "official",
+  "group": "ai_coding",
+  "tier": "high"
+ },
+ {
+  "name": "Cursor Changelog",
+  "url": "https://cursor.com/changelog/rss.xml",
+  "kind": "official",
+  "group": "ai_coding",
+  "tier": "high"
+ },
+ {
+  "name": "GitHub Changelog (Copilot and AI)",
+  "url": "https://github.blog/changelog/feed/",
+  "kind": "official",
+  "group": "ai_coding",
+  "include": "copilot|\\bagents?\\b|codex|\\bAI\\b|\\bMCP\\b|\\bmodels?\\b"
+ },
+ {
+  "name": "GitHub Blog (Copilot and AI)",
+  "url": "https://github.blog/feed/",
+  "kind": "official",
+  "group": "ai_coding",
+  "include": "copilot|\\bagents?\\b|codex|\\bAI\\b|\\bMCP\\b|\\bmodels?\\b"
+ },
+ {
+  "name": "Roblox DevForum Announcements",
+  "url": "https://devforum.roblox.com/c/updates/announcements/36.rss",
+  "kind": "official",
+  "group": "ai_gamedev"
+ },
+ {
+  "name": "Roblox DevForum Release Notes",
+  "url": "https://devforum.roblox.com/c/updates/release-notes/62.rss",
+  "kind": "official",
+  "group": "ai_gamedev",
+  "minor_only": true
+ },
+ {
+  "name": "Roblox Investor Relations",
+  "url": "https://ir.roblox.com/rss/pressrelease.aspx",
+  "kind": "official",
+  "group": "publisher",
+  "tier": "high"
+ },
+ {
+  "name": "Unity Investor Relations",
+  "url": "https://investors.unity.com/rss/pressrelease.aspx",
+  "kind": "official",
+  "group": "platform",
+  "tier": "high"
+ },
+ {
+  "name": "Solana News (solana.com)",
+  "url": "https://solana.com/news/rss.xml",
+  "kind": "official",
+  "group": "solana",
+  "tier": "high"
+ },
+ {
+  "name": "Agave validator releases (Anza)",
+  "url": "https://github.com/anza-xyz/agave/releases.atom",
+  "kind": "official",
+  "group": "solana",
+  "minor_only": true
+ },
+ {
+  "name": "Firedancer releases (Jump Crypto)",
+  "url": "https://github.com/firedancer-io/firedancer/releases.atom",
+  "kind": "official",
+  "group": "solana",
+  "minor_only": true
+ },
+ {
+  "name": "Helius Blog",
+  "url": "https://www.helius.dev/blog/rss.xml",
+  "kind": "secondary",
+  "group": "solana"
+ },
+ {
+  "name": "Funko Investor Relations",
+  "url": "https://investor.funko.com/rss/pressrelease.aspx",
+  "kind": "official",
+  "group": "collectibles",
+  "tier": "high"
+ },
+ {
+  "name": "Cardlines (TCG and collectibles industry)",
+  "url": "https://www.cardlines.com/feed",
+  "kind": "secondary",
+  "group": "collectibles"
+ },
+ {
+  "name": "Licensing.biz",
+  "url": "https://licensing.biz/feed/",
+  "kind": "secondary",
+  "group": "collectibles",
+  "include": "pok[eé]mon|trading card|\\btcg\\b|collectible|funko|bandai|konami|hasbro|panini|topps|fanatics|figures?\\b|gacha|anime|nintendo|sanrio|\\bcards?\\b"
+ },
+ {
+  "name": "PokeBeach (Pokemon TCG news)",
+  "url": "https://www.pokebeach.com/forums/forums/-/index.rss",
+  "kind": "secondary",
+  "group": "collectibles"
+ },
+ {
+  "name": "Siliconera (gacha and JP games)",
+  "url": "https://www.siliconera.com/feed/",
+  "kind": "secondary",
+  "group": "gacha",
+  "include": "gacha|mobile|pok[eé]mon|genshin|honkai|zenless|wuthering|fate|blue archive|nikke|arknights|umamusume|\\bcards?\\b|\\btcg\\b|collab|limbus|reverse: ?1999|shut ?down|end of service"
+ },
+ {
+  "name": "Blue Archive (Steam)",
+  "url": "https://store.steampowered.com/feeds/news/app/3557620/",
+  "kind": "official",
+  "group": "gacha"
+ },
+ {
+  "name": "Limbus Company (Steam)",
+  "url": "https://store.steampowered.com/feeds/news/app/1973530/",
+  "kind": "official",
+  "group": "gacha"
+ },
+ {
+  "name": "Reverse: 1999 (Steam)",
+  "url": "https://store.steampowered.com/feeds/news/app/3092660/",
+  "kind": "official",
+  "group": "gacha"
+ },
+ {
+  "name": "Arknights: Endfield (Steam)",
+  "url": "https://store.steampowered.com/feeds/news/app/4732690/",
+  "kind": "official",
+  "group": "gacha"
+ },
+ {
+  "name": "NTE: Neverness to Everness (Steam)",
+  "url": "https://store.steampowered.com/feeds/news/app/4508340/",
+  "kind": "official",
+  "group": "gacha"
+ },
+ {
+  "name": "Girls' Frontline 2 (Steam)",
+  "url": "https://store.steampowered.com/feeds/news/app/3347400/",
+  "kind": "official",
+  "group": "gacha"
+ }
 ]

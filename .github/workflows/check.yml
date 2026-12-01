@@ -2,11 +2,15 @@ name: check-feeds
 
 on:
   schedule:
-    - cron: "7,22,37,52 * * * *"   # every 15 minutes, off GitHub's busy top-of-hour slots
+    # Every 5 minutes from 05:03 to 19:58 UTC (07:03 to 21:58 SAST), off the :00 and :05 minutes GitHub is busiest on.
+    - cron: "3-58/5 5-19 * * *"
+    # Overnight: hourly, queue only (nothing is sent outside 07:00 to 22:00 SAST). Keeps the poller from re-baselining
+    # at 07:00 and losing overnight stories.
+    - cron: "33 20-23,0-4 * * *"
   workflow_dispatch:
     inputs:
       mode:
-        description: "run (normal), dry (no send, no state write), test (send 2 newest items now)"
+        description: "run (normal), dry (no send, no state write), test (send 2 newest items now), seed (baseline all current items, no send)"
         default: run
         required: false
 
@@ -33,12 +37,18 @@ jobs:
           MODE: ${{ github.event.inputs.mode || 'run' }}
         run: python check.py
       - name: Save state
-        if: ${{ (github.event.inputs.mode || 'run') == 'run' }}
+        if: ${{ (github.event.inputs.mode || 'run') == 'run' || github.event.inputs.mode == 'seed' }}
         run: |
           if [ -n "$(git status --porcelain state.json)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add state.json
             git commit -q -m "state: $(date -u +%Y-%m-%dT%H:%MZ)"
-            git push -q
+            # Runs are serialised by the concurrency group, but a code push can land in between: rebase and keep our state.json.
+            for attempt in 1 2 3 4; do
+              git push -q && exit 0
+              git pull -q --rebase -X theirs origin "${GITHUB_REF_NAME}" || { git rebase --abort 2>/dev/null; true; }
+              sleep 3
+            done
+            echo "state push failed after retries" && exit 1
           fi

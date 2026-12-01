@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
 """Gaming feed watch: polls RSS/Atom feeds and POSTs new items to a webhook.
 
-Standard library only. Run every 15 minutes (see .github/workflows/check.yml).
+Standard library only. Run every 5 minutes (see .github/workflows/check.yml).
 
 Environment:
   WEBHOOK_URL     webhook endpoint (required to send)
   WEBHOOK_SECRET  HMAC key; body is signed as X-Hub-Signature-256: sha256=<hex>
   MODE            "run" (default), "dry" (fetch and print, no send, no state write),
-                  "test" (send the 2 newest genuine items now, ignore state)
+                  "test" (send the 2 newest genuine items now, ignore state),
+                  "seed" (baseline feeds not yet initialised: mark their current items as seen, no send, existing feeds untouched)
 """
 import datetime as dt, email.utils, hashlib, hmac, html, json, os, re, sys
-import urllib.request, xml.etree.ElementTree as ET
+import time, urllib.request, xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -18,7 +19,9 @@ STATE_FILE = os.path.join(ROOT, "state.json")
 FEEDS_FILE = os.path.join(ROOT, "feeds.json")
 SAST = dt.timezone(dt.timedelta(hours=2))
 SEND_START, SEND_END = 7, 22          # send window, SAST hours [07:00, 22:00)
-MIN_GAP_MIN = 28                      # at most one POST per ~30 min (2 min slack for cron jitter)
+MIN_GAP_MIN = 28                      # minor items: at most one POST per ~30 min (2 min slack for cron jitter)
+BIG_DAILY_CAP = 8                     # safety valve: at most this many immediate (gap-bypassing) big wakes per SAST day
+BIG_MAX_AGE_H = 12                    # an item older than this is never "big" (stale news does not wake anyone immediately)
 SECONDARY_GAP_MIN = 118               # if only trade-press items are queued, send at most every ~2 h
 MAX_ITEMS = 15                        # items per POST
 MAX_AGE_H = 48                        # ignore items published longer ago than this
@@ -38,11 +41,41 @@ NOISE = [
     r"^[\w\s:'-]*\bupdate\s+v?\d+(\.\d+){2,}\s*$",     # "GAME UPDATE 2.1.2.5" with nothing else
     r"^\d+\.\d+[a-z]\s+(gameplay\s+)?patch$",          # "7.42a Gameplay Patch"
     r"^minor update",
+    r"\bgiveaway", r"^codex cli release:?\s*v?[\d.]+(-[\w.]+)?\s*$", r"-(alpha|beta|rc)[.\d]*\s*$", r"^rust-v",
     r"^(review|mini review|video|random|feature|poll|soapbox|talking point|reminder|deals)\s*:",
     r"^(get|see|join|register|book|watch) ",
 ]
 KEEP = re.compile(r"season|expansion|dlc|launch|release date|announce|reveal|roadmap|1\.0|major", re.I)
 NOISE_RE = re.compile("|".join(NOISE), re.I)
+
+
+# ---- Priority: "big" items bypass the minor gap and POST immediately; everything else is "minor" and is batched.
+# Words that always mean minor, even from a high-signal source.
+MINOR_RE = re.compile(r"\bsales?\b|\bdeals?\b|patch notes|\bhotfix|maintenance|giveaway|\bmerch|\brecap\b|\bwebinar", re.I)
+# Full keyword list, used for high-tier official sources (feed "tier": "high").
+BIG_RE = re.compile(
+    r"\blaunch(es|ed|ing)?\b|release date|out now|\bannounc(es|ed|ing)\b|\bacquisition|\bacquir(es|ed|ing)\b|"
+    r"\blayoffs?\b|\blays? off\b|\bshuts? down\b|\bshutting down\b|\bcancel+ed\b|\bdelay(s|ed)?\b|\bearnings\b|"
+    r"financial results|\bnew model\b|\bGPT\b|\bGemini\b|\bGrok\b|\bCodex\b|switch 2|\bGTA (VI|6)\b|steam policy|"
+    r"price (increase|hike)|\bmainnet\b|\bFiredancer\b|\bAlpenglow\b|\brecord\b|\bbillion\b", re.I)
+# Narrower list for every other official feed and for trade press: generic words like launch, announces, out now,
+# record and the model names are left out, so ordinary game updates and routine coverage stay minor.
+STRONG_RE = re.compile(
+    r"release date|\bacquisition|\bacquir(es|ed|ing)\b|\blayoffs?\b|\blays? off\b|\bshuts? down\b|\bshutting down\b|"
+    r"\bcancel+ed\b|\bdelay(s|ed)\b|\bearnings\b|financial results|\bnew model\b|switch 2|\bGTA (VI|6)\b|steam policy|"
+    r"price (increase|hike)|\bmainnet\b|\bFiredancer\b|\bAlpenglow\b|\bbillion\b", re.I)
+
+
+def classify(item, feed, t):
+    """Return "big" or "minor". Conservative on purpose."""
+    title = item["title"]
+    if feed.get("minor_only") or MINOR_RE.search(title):
+        return "minor"
+    if item["published"] and t - item["published"] > dt.timedelta(hours=BIG_MAX_AGE_H):
+        return "minor"
+    if feed.get("tier") == "high" and feed["kind"] == "official":
+        return "big" if BIG_RE.search(title) else "minor"
+    return "big" if STRONG_RE.search(title) else "minor"
 
 
 def now():
@@ -95,8 +128,17 @@ def strip_ns(root):
 
 def fetch(feed):
     req = urllib.request.Request(feed["url"], headers={"User-Agent": UA, "Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, */*;q=0.5"})
-    with urllib.request.urlopen(req, timeout=25) as r:
-        raw = r.read().decode("utf-8", "replace")
+    for attempt in (1, 2):                            # one retry: a few feeds answer with an error page now and then
+        try:
+            with urllib.request.urlopen(req, timeout=25) as r:
+                raw = r.read().decode("utf-8", "replace")
+            if raw.lstrip()[:1] != "<":
+                raise ValueError("not XML")
+            break
+        except Exception:
+            if attempt == 2:
+                raise
+            time.sleep(2)
     # tolerate common feed defects: trailing junk after the root, HTML entities like &nbsp;
     m = list(re.finditer(r"</(rss|feed|rdf:RDF)>", raw))
     if m:
@@ -125,7 +167,16 @@ def fetch(feed):
         i["source"] = feed["name"]
         i["kind"] = feed["kind"]
         i["key"] = hashlib.sha1((feed["url"] + "|" + (i["id"] or i["link"] or i["title"])).encode()).hexdigest()[:16]
+        # same article seen through two different feeds is handled once
+        i["lkey"] = "L" + hashlib.sha1(re.sub(r"[?&]utm_[^&#]*|#.*$", "", i["link"]).rstrip("/").lower().encode()).hexdigest()[:15] if i["link"] else None
+        i["feed"] = feed
     return items
+
+
+def wanted(item, feed):
+    """Optional per-feed "include" regex on title and summary (used to keep broad blogs on topic)."""
+    pat = feed.get("include")
+    return not pat or bool(re.search(pat, item["title"] + " " + item["summary"], re.I))
 
 
 def is_noise(item):
@@ -147,22 +198,26 @@ def save_state(s):
         f.write("\n")
 
 
-def post(items, note=""):
+def post(items, note="", wake="batch"):
     url, secret = os.environ.get("WEBHOOK_URL"), os.environ.get("WEBHOOK_SECRET", "")
     if not url:
         raise SystemExit("WEBHOOK_URL not set")
+    out = [dict({k: i[k] for k in ("title", "link", "source", "kind", "published_sast", "summary")},
+                priority=i.get("priority", "minor")) for i in items]
     body = json.dumps({
         "type": "gaming_news_leads",
         "note": note,
         "sent_at_sast": now().astimezone(SAST).strftime("%Y-%m-%d %H:%M SAST"),
-        "count": len(items),
-        "items": [{k: i[k] for k in ("title", "link", "source", "kind", "published_sast", "summary")} for i in items],
+        "wake": wake,                                   # "immediate" (at least one big item) or "batch"
+        "big_count": sum(1 for o in out if o["priority"] == "big"),
+        "count": len(out),
+        "items": out,
     }, ensure_ascii=False).encode()
     sig = "sha256=" + hmac.new(secret.encode(), body, hashlib.sha256).hexdigest()
     req = urllib.request.Request(url, data=body, method="POST", headers={
         "Content-Type": "application/json", "User-Agent": "gaming-feed-watch", "X-Hub-Signature-256": sig})
     with urllib.request.urlopen(req, timeout=30) as r:
-        print(f"POST {len(items)} items -> HTTP {r.status}")
+        print(f"POST {len(items)} items ({wake}, {sum(1 for o in out if o['priority'] == 'big')} big) -> HTTP {r.status}")
         return r.status
 
 
@@ -194,60 +249,79 @@ def main():
 
     if mode == "test":
         fresh = [fmt(i) for _, items, _ in results for i in items
-                 if i["kind"] == "official" and i["published"] and not is_noise(i)]
+                 if i["kind"] == "official" and i["published"] and not is_noise(i) and wanted(i, i["feed"])]
         fresh.sort(key=lambda i: i["published_ts"], reverse=True)
         return post(fresh[:2], note="Test delivery from gaming-feed-watch (2 real current items).")
 
     state = load_state()
+    state.setdefault("big_wakes", {})
     last_run = state.get("last_run")
-    rebaseline = bool(last_run) and t.timestamp() - last_run > REBASELINE_H * 3600
+    rebaseline = bool(last_run) and mode != "seed" and t.timestamp() - last_run > REBASELINE_H * 3600
     if rebaseline:
         print(f"poller idle for over {REBASELINE_H} h: marking current items as seen without sending")
     new = []
     for f, items, err in results:
-        if err:
-            continue
+        if err or (mode == "seed" and f["url"] in state["initialized"]):
+            continue                                   # seed mode only touches feeds that have not been baselined yet
         first_time = rebaseline or f["url"] not in state["initialized"]
         for i in items:
-            if i["key"] in state["seen"]:
+            if i["published"] and t - i["published"] > dt.timedelta(hours=MAX_AGE_H):
+                continue                               # too old to ever send; not worth a state entry
+            if i["key"] in state["seen"] or (i["lkey"] and i["lkey"] in state["seen"]):
                 continue
             state["seen"][i["key"]] = int(t.timestamp())
+            if i["lkey"]:
+                state["seen"][i["lkey"]] = int(t.timestamp())
             if first_time:
                 continue                               # baseline: existing items are never sent
-            if i["published"] and t - i["published"] > dt.timedelta(hours=MAX_AGE_H):
+            if not wanted(i, f):
                 continue
             if is_noise(i):
                 print(f"skip noise: {i['source']}: {i['title']}")
                 continue
+            i["priority"] = classify(i, f, t)
             new.append(fmt(i))
         if first_time and f["url"] not in state["initialized"]:
             state["initialized"].append(f["url"])
             print(f"baseline {f['name']}: {len(items)} items marked seen")
 
+    if mode == "seed":
+        state["last_run"] = int(t.timestamp())
+        save_state(state)
+        print(f"seeded: {len(state['seen'])} hashes, {len(state['initialized'])} feeds initialised")
+        return
     if mode == "dry":
         for i in new:
-            print(f"NEW {i['source']}: {i['title']}")
+            print(f"NEW [{i['priority']}] {i['source']}: {i['title']}")
         return
 
-    pending = state["pending"] + [{k: v for k, v in i.items() if k != "published"} for i in new]
+    pending = state["pending"] + [{k: v for k, v in i.items() if k not in ("published", "feed", "lkey")} for i in new]
     cutoff = t.timestamp() - PENDING_MAX_AGE_H * 3600
     pending = [p for p in pending if p["published_ts"] >= cutoff]
-    # official sources first, then newest first
-    pending.sort(key=lambda p: (p["kind"] != "official", -p["published_ts"]))
+    # big first, then official, then newest first
+    pending.sort(key=lambda p: (p.get("priority") != "big", p["kind"] != "official", -p["published_ts"]))
 
     local = t.astimezone(SAST)
+    today = local.strftime("%Y-%m-%d")
+    state["big_wakes"] = {d: n for d, n in state["big_wakes"].items() if d >= (local - dt.timedelta(days=7)).strftime("%Y-%m-%d")}
+    big_today = state["big_wakes"].get(today, 0)
     in_window = SEND_START <= local.hour < SEND_END
     last = state.get("last_sent")
     has_official = any(p["kind"] == "official" for p in pending)
     gap = MIN_GAP_MIN if has_official else SECONDARY_GAP_MIN
     gap_ok = not last or (t.timestamp() - last) >= gap * 60
-    if pending and in_window and gap_ok:
-        batch, rest = pending[:MAX_ITEMS], pending[MAX_ITEMS:]
-        if post(batch) < 300:
+    has_big = any(p.get("priority") == "big" for p in pending)
+    big_ok = has_big and big_today < BIG_DAILY_CAP
+    if pending and in_window and (gap_ok or big_ok):
+        batch, rest = pending[:MAX_ITEMS], pending[MAX_ITEMS:]      # big items sort first; minors ride along
+        immediate = big_ok and any(p.get("priority") == "big" for p in batch)
+        if post(batch, wake="immediate" if immediate else "batch") < 300:
             pending = rest
             state["last_sent"] = int(t.timestamp())
+            if immediate:
+                state["big_wakes"][today] = big_today + 1
     else:
-        print(f"no send: pending={len(pending)} in_window={in_window} gap_ok={gap_ok}")
+        print(f"no send: pending={len(pending)} big={has_big} in_window={in_window} gap_ok={gap_ok} big_today={big_today}/{BIG_DAILY_CAP}")
     state["pending"] = pending
     state["last_run"] = int(t.timestamp())
 
