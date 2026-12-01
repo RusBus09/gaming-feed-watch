@@ -38,9 +38,32 @@
   "https://store.steampowered.com/feeds/news/app/3224770/",
   "https://www.gematsu.com/feed"
  ],
- "last_run": 1796147323,
+ "last_run": 1796148018,
  "last_sent": 1796147323,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://news.xbox.com/en-us/?p=228621",
+   "key": "6b602900737b421e",
+   "kind": "official",
+   "link": "https://news.xbox.com/en-us/2026/12/01/marathon-the-art-of-symbiosis/",
+   "published_sast": "2026-12-01 20:00 SAST",
+   "published_ts": 1796148000.0,
+   "source": "Xbox Wire",
+   "summary": "Welcome back to Perimeter, we\u2019re glad to have you. (Though we can\u2019t say the same for the local fungi.) If you\u2019ve run here before, you know to keep your head up and check those sightlines. And in Symbiosis, there\u2019s a lot more to notice. Fungal growth has spread across the map,\u2026",
+   "title": "Marathon: The Art of Symbiosis"
+  },
+  {
+   "id": "https://www.gamesindustry.biz/they-cut-off-everyone-elses-legs-instead-of-dealing-with-the-actual-problem-the-industry-reacts-to-valve-cancelling-steam-next-fest",
+   "key": "0611eb798563bc74",
+   "kind": "secondary",
+   "link": "https://www.gamesindustry.biz/they-cut-off-everyone-elses-legs-instead-of-dealing-with-the-actual-problem-the-industry-reacts-to-valve-cancelling-steam-next-fest",
+   "published_sast": "2026-12-01 19:53 SAST",
+   "published_ts": 1796147600.0,
+   "source": "GamesIndustry.biz",
+   "summary": "On Monday, Valve announced that it was cancelling its upcoming Next Fest showcase event on Steam , which was scheduled to take place in February. Read more",
+   "title": "\"They cut off everyone else's legs instead of dealing with the actual problem\" \u2013 The industry reacts to Valve cancelling Steam Next Fest"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -57,6 +80,7 @@
   "05672d2b199b85ec": 1796115148,
   "05d11d221b04fdf7": 1796115148,
   "060709648355332b": 1796115148,
+  "0611eb798563bc74": 1796148018,
   "06ba46a1a4dfed03": 1796115148,
   "076a025977d26ea6": 1796115148,
   "07f9783739adaf29": 1796115148,
@@ -348,6 +372,7 @@
   "6900536469d3b3ec": 1796115148,
   "693003d47aac778d": 1796115148,
   "69d6c5069ec276bf": 1796115148,
+  "6b602900737b421e": 1796148018,
   "6b62e5b9f2a42efb": 1796115148,
   "6bd18756290383c9": 1796141513,
   "6c9d7c68b6964f80": 1796115148,
