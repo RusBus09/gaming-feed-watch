@@ -69,9 +69,22 @@
   "https://store.steampowered.com/feeds/news/app/4508340/",
   "https://store.steampowered.com/feeds/news/app/3347400/"
  ],
- "last_run": 1796158749,
+ "last_run": 1796158853,
  "last_sent": 1796152017,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.gamedeveloper.com/production/blizzard-establishes-a-team-dedicated-to-managing-older-titles",
+   "key": "d9a239bd6b1d71ac",
+   "kind": "secondary",
+   "link": "https://www.gamedeveloper.com/production/blizzard-establishes-a-team-dedicated-to-managing-older-titles",
+   "priority": "minor",
+   "published_sast": "2026-12-01 22:15 SAST",
+   "published_ts": 1796156100.0,
+   "source": "Game Developer",
+   "summary": "As the company moves forward, it is casting an eye to its past with a dedicated team to oversee older titles.",
+   "title": "Blizzard establishes a team dedicated to managing older titles"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -611,6 +624,7 @@
   "L097fa5086c90859": 1796158749,
   "L0ac21d13428eda1": 1796158749,
   "L0b410e9e89bbf0e": 1796158749,
+  "L0c3440f768d915f": 1796158853,
   "L0dbb811b2416caf": 1796158749,
   "L0eb920c87099a6b": 1796158749,
   "L0f08def1c51f898": 1796158749,
@@ -672,6 +686,7 @@
   "Lc5b13f914dd2e66": 1796158749,
   "Lcf0a53b768bbb60": 1796158749,
   "Ld1e5c84e59e957f": 1796158749,
+  "Ld2997beb392effd": 1796158853,
   "Ld29c770a3f0d886": 1796158749,
   "Ldf7978377c0c98a": 1796158749,
   "Le093bb0035b60f2": 1796158749,
@@ -873,7 +888,9 @@
   "d8ac94f3075acf7f": 1796115148,
   "d91061112eb6b891": 1796115148,
   "d93f5dff5053bbc3": 1796141513,
+  "d9a239bd6b1d71ac": 1796158853,
   "d9c800bfcc5029d8": 1796115148,
+  "da4cae9fe7d1c792": 1796158853,
   "db6d0d57fc9166f3": 1796115148,
   "db7770fb98b00e28": 1796115148,
   "dc351cd082d5acb4": 1796115148,
