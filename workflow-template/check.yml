@@ -1,0 +1,44 @@
+name: check-feeds
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # every 15 minutes (GitHub may delay scheduled runs)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "run (normal), dry (no send, no state write), test (send 2 newest items now)"
+        default: run
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: check-feeds
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Poll feeds
+        env:
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
+          WEBHOOK_SECRET: ${{ secrets.WEBHOOK_SECRET }}
+          MODE: ${{ github.event.inputs.mode || 'run' }}
+        run: python check.py
+      - name: Save state
+        if: ${{ (github.event.inputs.mode || 'run') == 'run' }}
+        run: |
+          if [ -n "$(git status --porcelain state.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add state.json
+            git commit -q -m "state: $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push -q
+          fi

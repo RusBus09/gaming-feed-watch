@@ -1,0 +1,246 @@
+#!/usr/bin/env python3
+"""Gaming feed watch: polls RSS/Atom feeds and POSTs new items to a webhook.
+
+Standard library only. Run every 15 minutes (see .github/workflows/check.yml).
+
+Environment:
+  WEBHOOK_URL     webhook endpoint (required to send)
+  WEBHOOK_SECRET  HMAC key; body is signed as X-Hub-Signature-256: sha256=<hex>
+  MODE            "run" (default), "dry" (fetch and print, no send, no state write),
+                  "test" (send the 2 newest genuine items now, ignore state)
+"""
+import datetime as dt, email.utils, hashlib, hmac, html, json, os, re, sys
+import urllib.request, xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+STATE_FILE = os.path.join(ROOT, "state.json")
+FEEDS_FILE = os.path.join(ROOT, "feeds.json")
+SAST = dt.timezone(dt.timedelta(hours=2))
+SEND_START, SEND_END = 7, 19          # send window, SAST hours [07:00, 19:00)
+MIN_GAP_MIN = 28                      # at most one POST per ~30 min (2 min slack for cron jitter)
+SECONDARY_GAP_MIN = 118               # if only trade-press items are queued, send at most every ~2 h
+MAX_ITEMS = 15                        # items per POST
+MAX_AGE_H = 48                        # ignore items published longer ago than this
+PENDING_MAX_AGE_H = 36                # drop queued items that never got sent
+SEEN_KEEP_DAYS = 45
+REBASELINE_H = 3                      # if the poller has not run for this long, re-baseline instead of flooding
+UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36 gaming-feed-watch"
+
+# Titles that are almost never worth a same-day take. Keep this list short: err toward sending.
+NOISE = [
+    r"\bsale\b", r"\bsales event\b", r"% off", r"\bdiscount", r"(cyber monday|black friday|holiday|eshop|best|spiciest) [\w\s]*deals?\b", r"free weekend", r"midweek madness",
+    r"daily deal", r"weeklong deal", r"\bmaintenance\b", r"\bdowntime\b", r"server (issue|status)", r"\bhotfix",
+    r"minor update", r"bug ?fix(es)?\b", r"known issues", r"\bsmall patch\b", r"client beta", r"steamos [\d.]+ beta",
+    r"\bbuyback\b", r"återköp", r"merch(andise)?\b", r"vinyl", r"\bwalkthrough\b", r"\bhow to\b", r"\bguide\b",
+    r"\bwordle\b", r"\bquiz\b", r"\bwebinar\b", r"\bpodcast\b", r"\bsponsored\b", r"partner content",
+    r"^(counter-strike 2|team fortress 2|dota 2) (client )?update( released)?$",
+    r"^[\w\s:'-]*\bupdate\s+v?\d+(\.\d+){2,}\s*$",     # "GAME UPDATE 2.1.2.5" with nothing else
+    r"^\d+\.\d+[a-z]\s+(gameplay\s+)?patch$",          # "7.42a Gameplay Patch"
+    r"^minor update",
+    r"^(review|mini review|video|random|feature|poll|soapbox|talking point|reminder|deals)\s*:",
+    r"^(get|see|join|register|book|watch) ",
+]
+KEEP = re.compile(r"season|expansion|dlc|launch|release date|announce|reveal|roadmap|1\.0|major", re.I)
+NOISE_RE = re.compile("|".join(NOISE), re.I)
+
+
+def now():
+    return dt.datetime.now(dt.timezone.utc)
+
+
+def text(el):
+    return (el.text or "").strip() if el is not None else ""
+
+
+def clean(s, n=280):
+    s = html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(s or "")))
+    s = re.sub(r"\s+", " ", s).strip()
+    return s if len(s) <= n else s[: n - 1].rsplit(" ", 1)[0] + "…"
+
+
+def parse_date(s):
+    if not s:
+        return None
+    try:
+        d = email.utils.parsedate_to_datetime(s)
+    except Exception:
+        try:
+            d = dt.datetime.fromisoformat(s.strip().replace("Z", "+00:00"))
+        except Exception:
+            return None
+    return d if d.tzinfo else d.replace(tzinfo=dt.timezone.utc)
+
+
+def strip_ns(root):
+    for el in root.iter():
+        if isinstance(el.tag, str) and "}" in el.tag:
+            el.tag = el.tag.split("}", 1)[1]
+    return root
+
+
+def fetch(feed):
+    req = urllib.request.Request(feed["url"], headers={"User-Agent": UA, "Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, */*;q=0.5"})
+    with urllib.request.urlopen(req, timeout=25) as r:
+        raw = r.read().decode("utf-8", "replace")
+    # tolerate common feed defects: trailing junk after the root, HTML entities like &nbsp;
+    m = list(re.finditer(r"</(rss|feed|rdf:RDF)>", raw))
+    if m:
+        raw = raw[: m[-1].end()]
+    raw = re.sub(r"&(?!(amp|lt|gt|quot|apos|#\d+|#x[0-9a-fA-F]+);)", "&amp;", raw)
+    raw = re.sub(r"^\s*<\?xml[^>]*\?>", "", raw)
+    root = strip_ns(ET.fromstring(raw))
+    items = []
+    for it in root.iter("item"):                      # RSS 2.0
+        link = text(it.find("link"))
+        guid = text(it.find("guid")) or link
+        items.append(dict(id=guid, title=text(it.find("title")), link=link,
+                          published=parse_date(text(it.find("pubDate")) or text(it.find("date"))),
+                          summary=text(it.find("description")) or text(it.find("encoded"))))
+    for it in root.iter("entry"):                     # Atom
+        link = ""
+        for l in it.findall("link"):
+            if l.get("rel", "alternate") == "alternate":
+                link = l.get("href", ""); break
+        items.append(dict(id=text(it.find("id")) or link, title=text(it.find("title")), link=link,
+                          published=parse_date(text(it.find("published")) or text(it.find("updated"))),
+                          summary=text(it.find("summary")) or text(it.find("content"))))
+    for i in items:
+        i["title"] = clean(i["title"], 200)
+        i["summary"] = clean(i["summary"])
+        i["source"] = feed["name"]
+        i["kind"] = feed["kind"]
+        i["key"] = hashlib.sha1((feed["url"] + "|" + (i["id"] or i["link"] or i["title"])).encode()).hexdigest()[:16]
+    return items
+
+
+def is_noise(item):
+    t = item["title"]
+    return bool(NOISE_RE.search(t)) and not KEEP.search(t)
+
+
+def load_state():
+    try:
+        with open(STATE_FILE) as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return {"seen": {}, "initialized": [], "pending": [], "last_sent": None}
+
+
+def save_state(s):
+    with open(STATE_FILE, "w") as f:
+        json.dump(s, f, indent=1, sort_keys=True)
+        f.write("\n")
+
+
+def post(items, note=""):
+    url, secret = os.environ.get("WEBHOOK_URL"), os.environ.get("WEBHOOK_SECRET", "")
+    if not url:
+        raise SystemExit("WEBHOOK_URL not set")
+    body = json.dumps({
+        "type": "gaming_news_leads",
+        "note": note,
+        "sent_at_sast": now().astimezone(SAST).strftime("%Y-%m-%d %H:%M SAST"),
+        "count": len(items),
+        "items": [{k: i[k] for k in ("title", "link", "source", "kind", "published_sast", "summary")} for i in items],
+    }, ensure_ascii=False).encode()
+    sig = "sha256=" + hmac.new(secret.encode(), body, hashlib.sha256).hexdigest()
+    req = urllib.request.Request(url, data=body, method="POST", headers={
+        "Content-Type": "application/json", "User-Agent": "gaming-feed-watch", "X-Hub-Signature-256": sig})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        print(f"POST {len(items)} items -> HTTP {r.status}")
+        return r.status
+
+
+def gather(feeds):
+    def one(f):
+        try:
+            return f, fetch(f), None
+        except Exception as e:
+            return f, [], f"{type(e).__name__}: {e}"
+    with ThreadPoolExecutor(8) as ex:
+        return list(ex.map(one, feeds))
+
+
+def fmt(i):
+    d = i["published"]
+    i["published_sast"] = d.astimezone(SAST).strftime("%Y-%m-%d %H:%M SAST") if d else None
+    i["published_ts"] = d.timestamp() if d else now().timestamp()
+    return i
+
+
+def main():
+    mode = os.environ.get("MODE", "run")
+    feeds = json.load(open(FEEDS_FILE))
+    results = gather(feeds)
+    t = now()
+    for f, items, err in results:
+        if err:
+            print(f"WARN {f['name']}: {err}")
+
+    if mode == "test":
+        fresh = [fmt(i) for _, items, _ in results for i in items
+                 if i["kind"] == "official" and i["published"] and not is_noise(i)]
+        fresh.sort(key=lambda i: i["published_ts"], reverse=True)
+        return post(fresh[:2], note="Test delivery from gaming-feed-watch (2 real current items).")
+
+    state = load_state()
+    last_run = state.get("last_run")
+    rebaseline = bool(last_run) and t.timestamp() - last_run > REBASELINE_H * 3600
+    if rebaseline:
+        print(f"poller idle for over {REBASELINE_H} h: marking current items as seen without sending")
+    new = []
+    for f, items, err in results:
+        if err:
+            continue
+        first_time = rebaseline or f["url"] not in state["initialized"]
+        for i in items:
+            if i["key"] in state["seen"]:
+                continue
+            state["seen"][i["key"]] = int(t.timestamp())
+            if first_time:
+                continue                               # baseline: existing items are never sent
+            if i["published"] and t - i["published"] > dt.timedelta(hours=MAX_AGE_H):
+                continue
+            if is_noise(i):
+                print(f"skip noise: {i['source']}: {i['title']}")
+                continue
+            new.append(fmt(i))
+        if first_time and f["url"] not in state["initialized"]:
+            state["initialized"].append(f["url"])
+            print(f"baseline {f['name']}: {len(items)} items marked seen")
+
+    if mode == "dry":
+        for i in new:
+            print(f"NEW {i['source']}: {i['title']}")
+        return
+
+    pending = state["pending"] + [{k: v for k, v in i.items() if k != "published"} for i in new]
+    cutoff = t.timestamp() - PENDING_MAX_AGE_H * 3600
+    pending = [p for p in pending if p["published_ts"] >= cutoff]
+    # official sources first, then newest first
+    pending.sort(key=lambda p: (p["kind"] != "official", -p["published_ts"]))
+
+    local = t.astimezone(SAST)
+    in_window = SEND_START <= local.hour < SEND_END
+    last = state.get("last_sent")
+    has_official = any(p["kind"] == "official" for p in pending)
+    gap = MIN_GAP_MIN if has_official else SECONDARY_GAP_MIN
+    gap_ok = not last or (t.timestamp() - last) >= gap * 60
+    if pending and in_window and gap_ok:
+        batch, rest = pending[:MAX_ITEMS], pending[MAX_ITEMS:]
+        if post(batch) < 300:
+            pending = rest
+            state["last_sent"] = int(t.timestamp())
+    else:
+        print(f"no send: pending={len(pending)} in_window={in_window} gap_ok={gap_ok}")
+    state["pending"] = pending
+    state["last_run"] = int(t.timestamp())
+
+    keep_after = t.timestamp() - SEEN_KEEP_DAYS * 86400
+    state["seen"] = {k: v for k, v in state["seen"].items() if v >= keep_after}
+    save_state(state)
+
+
+if __name__ == "__main__":
+    sys.exit(0 if (main() or 0) < 400 else 1)
