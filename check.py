@@ -62,13 +62,27 @@ def clean(s, n=280):
 def parse_date(s):
     if not s:
         return None
+    s = s.strip()
+    d = None
     try:
         d = email.utils.parsedate_to_datetime(s)
     except Exception:
+        pass
+    if d is None:
         try:
-            d = dt.datetime.fromisoformat(s.strip().replace("Z", "+00:00"))
+            d = dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
         except Exception:
-            return None
+            pass
+    if d is None:
+        # GeForce and a few official feeds use "December 01, 2026" (date only, no timezone)
+        for fmt in ("%B %d, %Y", "%b %d, %Y", "%B %d, %Y %H:%M:%S", "%Y-%m-%d %H:%M:%S", "%d %b %Y"):
+            try:
+                d = dt.datetime.strptime(s, fmt)
+                break
+            except ValueError:
+                continue
+    if d is None:
+        return None
     return d if d.tzinfo else d.replace(tzinfo=dt.timezone.utc)
 
 

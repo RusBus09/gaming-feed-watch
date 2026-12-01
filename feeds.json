@@ -26,5 +26,14 @@
   {"name": "GamesIndustry.biz", "url": "https://www.gamesindustry.biz/feed", "kind": "secondary", "group": "trade"},
   {"name": "Game Developer", "url": "https://www.gamedeveloper.com/rss.xml", "kind": "secondary", "group": "trade"},
   {"name": "PocketGamer.biz", "url": "https://www.pocketgamer.biz/rss/", "kind": "secondary", "group": "trade"},
-  {"name": "Nintendo Life", "url": "https://www.nintendolife.com/feeds/latest", "kind": "secondary", "group": "trade"}
+  {"name": "Nintendo Life", "url": "https://www.nintendolife.com/feeds/latest", "kind": "secondary", "group": "trade"},
+  {"name": "NVIDIA GeForce News", "url": "https://www.nvidia.com/content/rss/geforce/news/index.php", "kind": "official", "group": "ai"},
+  {"name": "NVIDIA Blog (Gaming)", "url": "https://blogs.nvidia.com/blog/category/gaming/feed/", "kind": "official", "group": "ai"},
+  {"name": "NVIDIA ACE (Developer Blog)", "url": "https://developer.nvidia.com/blog/tag/omniverse-ace/feed/", "kind": "official", "group": "ai"},
+  {"name": "Inworld AI Blog", "url": "https://inworld.ai/blog/rss.xml", "kind": "official", "group": "ai"},
+  {"name": "Zenless Zone Zero (Steam)", "url": "https://store.steampowered.com/feeds/news/app/4162040/", "kind": "official", "group": "gacha"},
+  {"name": "Honkai Impact 3rd (Steam)", "url": "https://store.steampowered.com/feeds/news/app/1671200/", "kind": "official", "group": "gacha"},
+  {"name": "Wuthering Waves (Steam)", "url": "https://store.steampowered.com/feeds/news/app/3513350/", "kind": "official", "group": "gacha"},
+  {"name": "Umamusume: Pretty Derby (Steam)", "url": "https://store.steampowered.com/feeds/news/app/3224770/", "kind": "official", "group": "gacha"},
+  {"name": "Gematsu", "url": "https://www.gematsu.com/feed", "kind": "secondary", "group": "trade"}
 ]

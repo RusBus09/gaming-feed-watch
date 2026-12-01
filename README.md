@@ -2,13 +2,9 @@
 
 A tiny poller that watches official gaming news feeds (RSS and Atom) and sends new items to a webhook in small batches. Standard library Python only, run by a scheduled GitHub Actions workflow. State is committed back to this repo as `state.json`.
 
-## Enabling the schedule (one-time)
-
-The workflow file lives at `workflow-template/check.yml` because the tool that created this repo could not write to `.github/workflows/`. To switch the poller on, move it: open `workflow-template/check.yml` on GitHub, click the pencil (Edit), change the file path to `.github/workflows/check.yml`, and commit. Scheduled runs start within about 15 minutes.
-
 ## How it works
 
-1. Every 15 minutes (`.github/workflows/check.yml`, once enabled, cron `*/15 * * * *`) the workflow runs `check.py`.
+1. Every 15 minutes (`.github/workflows/check.yml`, cron `7,22,37,52 * * * *`, off the busy top-of-hour minutes) the workflow runs `check.py`.
 2. `check.py` fetches every feed in `feeds.json` and keeps a hash of each item it has seen in `state.json`, so each item is handled once.
 3. The first time a feed is checked, all of its existing items are marked as seen and nothing is sent (no backlog).
 4. New items are filtered for obvious noise (store sales and deals, maintenance and downtime notices, hotfix or minor or version-number-only patch posts, buybacks, guides, reviews, podcasts). Titles mentioning a season, expansion, DLC, launch, reveal or roadmap are always kept. Items published more than 48 hours ago are ignored.
@@ -19,7 +15,7 @@ The workflow file lives at `workflow-template/check.yml` because the tool that c
    - queued items older than 36 hours are dropped;
    - if the poller has not run for over 3 hours (for example the schedule was paused), it re-baselines instead of sending a backlog.
 
-GitHub can delay scheduled runs by several minutes, sometimes more. That is acceptable for this use.
+GitHub can delay scheduled runs by several minutes, and on a new or quiet public repo the first schedule events can be late or skipped. The off-peak cron is meant to avoid the busiest minutes. If a schedule gap lasts more than 3 hours, the poller re-baselines instead of flooding the webhook. Manual runs from the Actions tab still work when a scheduled run is late.
 
 ## Webhook payload
 
