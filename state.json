@@ -38,9 +38,21 @@
   "https://store.steampowered.com/feeds/news/app/3224770/",
   "https://www.gematsu.com/feed"
  ],
- "last_run": 1796149818,
+ "last_run": 1796150726,
  "last_sent": 1796149818,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.gamedeveloper.com/audio/grand-theft-auto-vi-the-album-debuts-at-number-one-on-the-billboard-top-200-the-first-video-game-soundtrack-to-ever-do-so",
+   "key": "a65b00b4a6338a22",
+   "kind": "secondary",
+   "link": "https://www.gamedeveloper.com/audio/grand-theft-auto-vi-the-album-debuts-at-number-one-on-the-billboard-top-200-the-first-video-game-soundtrack-to-ever-do-so",
+   "published_sast": "2026-12-01 20:31 SAST",
+   "published_ts": 1796149860.0,
+   "source": "Game Developer",
+   "summary": "Full of new songs from popular artists, the soundtrack achieves something no other video game album before has done.",
+   "title": "Grand Theft Auto VI soundtrack hits number one on the Billboard top 100, a game industry first"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -536,6 +548,7 @@
   "a510e6c8326e6ad1": 1796115148,
   "a525db48696814d3": 1796115148,
   "a65060dc90f136d2": 1796115148,
+  "a65b00b4a6338a22": 1796150726,
   "a6d88b025dd20a8d": 1796115148,
   "a7118ee60ccbd27b": 1796115148,
   "a78501c89829fa8d": 1796115148,
