@@ -38,32 +38,9 @@
   "https://store.steampowered.com/feeds/news/app/3224770/",
   "https://www.gematsu.com/feed"
  ],
- "last_run": 1796148916,
- "last_sent": 1796147323,
- "pending": [
-  {
-   "id": "https://news.xbox.com/en-us/?p=228621",
-   "key": "6b602900737b421e",
-   "kind": "official",
-   "link": "https://news.xbox.com/en-us/2026/12/01/marathon-the-art-of-symbiosis/",
-   "published_sast": "2026-12-01 20:00 SAST",
-   "published_ts": 1796148000.0,
-   "source": "Xbox Wire",
-   "summary": "Welcome back to Perimeter, we\u2019re glad to have you. (Though we can\u2019t say the same for the local fungi.) If you\u2019ve run here before, you know to keep your head up and check those sightlines. And in Symbiosis, there\u2019s a lot more to notice. Fungal growth has spread across the map,\u2026",
-   "title": "Marathon: The Art of Symbiosis"
-  },
-  {
-   "id": "https://www.gamesindustry.biz/they-cut-off-everyone-elses-legs-instead-of-dealing-with-the-actual-problem-the-industry-reacts-to-valve-cancelling-steam-next-fest",
-   "key": "0611eb798563bc74",
-   "kind": "secondary",
-   "link": "https://www.gamesindustry.biz/they-cut-off-everyone-elses-legs-instead-of-dealing-with-the-actual-problem-the-industry-reacts-to-valve-cancelling-steam-next-fest",
-   "published_sast": "2026-12-01 19:53 SAST",
-   "published_ts": 1796147600.0,
-   "source": "GamesIndustry.biz",
-   "summary": "On Monday, Valve announced that it was cancelling its upcoming Next Fest showcase event on Steam , which was scheduled to take place in February. Read more",
-   "title": "\"They cut off everyone else's legs instead of dealing with the actual problem\" \u2013 The industry reacts to Valve cancelling Steam Next Fest"
-  }
- ],
+ "last_run": 1796149818,
+ "last_sent": 1796149818,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -106,6 +83,7 @@
   "0cfdb79f6a3325b4": 1796141513,
   "0d9c223c0f4ff286": 1796115148,
   "0e0e097af363c572": 1796141513,
+  "0e216264b4244730": 1796149818,
   "0e8e288cd8676b9b": 1796115148,
   "0eb8f0e52cc33887": 1796115148,
   "0f114f9fe9f154c6": 1796115148,
