@@ -17,7 +17,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 STATE_FILE = os.path.join(ROOT, "state.json")
 FEEDS_FILE = os.path.join(ROOT, "feeds.json")
 SAST = dt.timezone(dt.timedelta(hours=2))
-SEND_START, SEND_END = 7, 19          # send window, SAST hours [07:00, 19:00)
+SEND_START, SEND_END = 7, 22          # send window, SAST hours [07:00, 22:00)
 MIN_GAP_MIN = 28                      # at most one POST per ~30 min (2 min slack for cron jitter)
 SECONDARY_GAP_MIN = 118               # if only trade-press items are queued, send at most every ~2 h
 MAX_ITEMS = 15                        # items per POST
