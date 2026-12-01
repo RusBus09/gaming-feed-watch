@@ -38,8 +38,8 @@
   "https://store.steampowered.com/feeds/news/app/3224770/",
   "https://www.gematsu.com/feed"
  ],
- "last_run": 1796140893,
- "last_sent": null,
+ "last_run": 1796144222,
+ "last_sent": 1796144222,
  "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
@@ -354,6 +354,7 @@
   "6d7e0ed6d834a606": 1796141513,
   "6d832d7c2f49cdd6": 1796115148,
   "6da8c7352ec416fd": 1796115148,
+  "6ee2580fc16911aa": 1796144222,
   "6ee439fda301429b": 1796115148,
   "6f363a0bef6eaa42": 1796141513,
   "6fcb980af8617a4e": 1796115148,
