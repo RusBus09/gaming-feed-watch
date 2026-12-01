@@ -12,7 +12,7 @@ The workflow file lives at `workflow-template/check.yml` because the tool that c
 2. `check.py` fetches every feed in `feeds.json` and keeps a hash of each item it has seen in `state.json`, so each item is handled once.
 3. The first time a feed is checked, all of its existing items are marked as seen and nothing is sent (no backlog).
 4. New items are filtered for obvious noise (store sales and deals, maintenance and downtime notices, hotfix or minor or version-number-only patch posts, buybacks, guides, reviews, podcasts). Titles mentioning a season, expansion, DLC, launch, reveal or roadmap are always kept. Items published more than 48 hours ago are ignored.
-5. Surviving items go into a pending queue. A POST is sent only between 07:00 and 19:00 SAST (UTC+2), any day of the week:
+5. Surviving items go into a pending queue. A POST is sent only between 07:00 and 22:00 SAST (UTC+2), any day of the week:
    - at most one POST per 30 minutes, at most 15 items per POST, official sources first, newest first;
    - if only trade-press (`"kind": "secondary"`) items are queued, at most one POST every 2 hours;
    - anything found overnight waits and goes out in the first run after 07:00 SAST;
