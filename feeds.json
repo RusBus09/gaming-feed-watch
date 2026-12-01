@@ -328,24 +328,10 @@
   "minor_only": true
  },
  {
-  "name": "Roblox Investor Relations",
-  "url": "https://ir.roblox.com/rss/pressrelease.aspx",
-  "kind": "official",
-  "group": "publisher",
-  "tier": "high"
- },
- {
   "name": "Unity Investor Relations",
   "url": "https://investors.unity.com/rss/pressrelease.aspx",
   "kind": "official",
   "group": "platform",
-  "tier": "high"
- },
- {
-  "name": "Solana News (solana.com)",
-  "url": "https://solana.com/news/rss.xml",
-  "kind": "official",
-  "group": "solana",
   "tier": "high"
  },
  {

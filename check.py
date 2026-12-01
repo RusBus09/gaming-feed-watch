@@ -10,7 +10,7 @@ Environment:
                   "test" (send the 2 newest genuine items now, ignore state),
                   "seed" (baseline feeds not yet initialised: mark their current items as seen, no send, existing feeds untouched)
 """
-import datetime as dt, email.utils, hashlib, hmac, html, json, os, re, sys
+import datetime as dt, email.utils, gzip, hashlib, hmac, html, json, os, re, sys
 import time, urllib.request, xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 
@@ -131,7 +131,10 @@ def fetch(feed):
     for attempt in (1, 2):                            # one retry: a few feeds answer with an error page now and then
         try:
             with urllib.request.urlopen(req, timeout=25) as r:
-                raw = r.read().decode("utf-8", "replace")
+                data = r.read()
+            if data[:2] == b"\x1f\x8b":                  # some servers gzip even when not asked to
+                data = gzip.decompress(data)
+            raw = data.decode("utf-8", "replace").lstrip("\ufeff")
             if raw.lstrip()[:1] != "<":
                 raise ValueError("not XML")
             break
@@ -298,6 +301,9 @@ def main():
     pending = state["pending"] + [{k: v for k, v in i.items() if k not in ("published", "feed", "lkey")} for i in new]
     cutoff = t.timestamp() - PENDING_MAX_AGE_H * 3600
     pending = [p for p in pending if p["published_ts"] >= cutoff]
+    for p in pending:                                   # stale news no longer wakes anyone immediately
+        if p.get("priority") == "big" and t.timestamp() - p["published_ts"] > BIG_MAX_AGE_H * 3600:
+            p["priority"] = "minor"
     # big first, then official, then newest first
     pending.sort(key=lambda p: (p.get("priority") != "big", p["kind"] != "official", -p["published_ts"]))
 
