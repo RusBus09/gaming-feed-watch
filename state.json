@@ -80,9 +80,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796231120,
+ "last_run": 1796233118,
  "last_sent": 1796231120,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.gamedeveloper.com/pc/mindseye-developer-build-a-rocket-boy-reportedly-suing-youtuber-for-alleged-sabotage",
+   "key": "36756dc8f4de9b93",
+   "kind": "secondary",
+   "link": "https://www.gamedeveloper.com/pc/mindseye-developer-build-a-rocket-boy-reportedly-suing-youtuber-for-alleged-sabotage",
+   "priority": "minor",
+   "published_sast": "2026-12-02 19:06 SAST",
+   "published_ts": 1796231212.0,
+   "source": "Game Developer",
+   "summary": "The studio behind the critically-panned MindsEye has sued a YouTuber alleging that they disseminated confidential information.",
+   "title": "MindsEye developer Build a Rocket Boy reportedly suing YouTuber for alleged sabotage"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -275,6 +288,7 @@
   "35382bb47750155a": 1796115148,
   "356e421b385918e8": 1796115148,
   "365bb1d3494f650c": 1796115148,
+  "36756dc8f4de9b93": 1796233118,
   "36952cd7bffaad00": 1796115148,
   "3766bda31ebc2a3a": 1796115148,
   "3770a2b37f252d7b": 1796158749,
@@ -831,6 +845,7 @@
   "Lb2153219f0bf4f3": 1796160620,
   "Lb3548c93e29ad48": 1796158749,
   "Lb4e1b5d9c2a7dab": 1796214637,
+  "Lb523de3dc7ad008": 1796233118,
   "Lb56a9e8d841aa36": 1796221529,
   "Lb7fa0d02475c196": 1796158749,
   "Lbc03e88ddc9c60d": 1796158749,
