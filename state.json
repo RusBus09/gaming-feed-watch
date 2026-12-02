@@ -80,9 +80,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796238330,
+ "last_run": 1796238625,
  "last_sent": 1796238330,
- "pending": [],
+ "pending": [
+  {
+   "id": "157176",
+   "key": "488080a27da0dc8f",
+   "kind": "secondary",
+   "link": "https://www.pokebeach.com/forums/threads/pokemon-center-sending-out-invitations-to-purchase-%E2%80%9C30th-celebration%E2%80%9D-ultra-premium-collections.157176/",
+   "priority": "minor",
+   "published_sast": "2026-12-02 21:10 SAST",
+   "published_ts": 1796238622.0,
+   "source": "PokeBeach Front Page News",
+   "summary": "The Pokemon Center is now sending out e-mails with invitation links to purchase the 30th Celebration Ultra-Premium Collections! Their bundle includes both the day and night versions for $359.98, or about $400 after taxes. ... Click to expand... Read more",
+   "title": "Pokemon Center Sending Out Invitations to Purchase \u201c30th Celebration\u201d Ultra-Premium Collections!"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -354,6 +367,7 @@
   "47ea71dde6155b0a": 1796115148,
   "47fd6bf9cd2cb1c7": 1796115148,
   "4828b36a0e87a454": 1796141513,
+  "488080a27da0dc8f": 1796238625,
   "48875200bf479708": 1796141513,
   "48b70ab601553788": 1796115148,
   "48ca6b619aaf39f5": 1796115148,
@@ -827,6 +841,7 @@
   "L99aed25c35676b2": 1796217050,
   "L99e62615e9a070d": 1796158749,
   "L9ab0095babc75cb": 1796199258,
+  "L9e3f37293507f97": 1796238625,
   "L9eb43a99ef0c92c": 1796158749,
   "L9f7d545619defc0": 1796228134,
   "La1f625dc63197a7": 1796158749,
