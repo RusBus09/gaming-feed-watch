@@ -69,9 +69,22 @@
   "https://store.steampowered.com/feeds/news/app/4508340/",
   "https://store.steampowered.com/feeds/news/app/3347400/"
  ],
- "last_run": 1796189114,
+ "last_run": 1796189420,
  "last_sent": 1796189114,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.microsoft.com/en-us/microsoft-cloud/blog/?p=128955",
+   "key": "e6217cbb1bd5d07f",
+   "kind": "official",
+   "link": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/01/ai-adoption-takes-a-culture-of-change-not-just-training/",
+   "priority": "minor",
+   "published_sast": "2026-12-01 18:00 SAST",
+   "published_ts": 1796140800.0,
+   "source": "Microsoft AI Blog",
+   "summary": "Three lessons from organizations building a culture of continuous learning, broad participation, and clear ownership to drive lasting change. The post AI adoption takes a culture of change, not just training appeared first on The Microsoft Cloud Blog .",
+   "title": "AI adoption takes a culture of change, not just training"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -697,6 +710,7 @@
   "Laaac8376bfd9f69": 1796158749,
   "Laaef28db37433ce": 1796189114,
   "Lae9602cbe038b07": 1796158749,
+  "Lb192e8a10eca46e": 1796189420,
   "Lb2153219f0bf4f3": 1796160620,
   "Lb3548c93e29ad48": 1796158749,
   "Lb7fa0d02475c196": 1796158749,
@@ -958,6 +972,7 @@
   "e5f3746cab5bf0af": 1796147323,
   "e5f9834cc485e20c": 1796115148,
   "e61b6f31a122507b": 1796115148,
+  "e6217cbb1bd5d07f": 1796189420,
   "e68bb28bdb8c1373": 1796147323,
   "e6f26aca60f367e5": 1796115148,
   "e700fbb6681bb8a9": 1796189114,
