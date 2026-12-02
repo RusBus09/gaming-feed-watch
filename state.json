@@ -80,9 +80,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796227733,
+ "last_run": 1796228134,
  "last_sent": 1796227733,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.gematsu.com/?p=1089685",
+   "key": "c1bcd6058c7361fd",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/marvels-iron-man-announced-for-ps5-xbox-series-and-pc",
+   "priority": "minor",
+   "published_sast": "2026-12-02 18:10 SAST",
+   "published_ts": 1796227812.0,
+   "source": "Gematsu",
+   "summary": "Publisher Electronic Arts and developer Motive have officially announced Marvel\u2019s Iron Man for PlayStation 5, \u2026",
+   "title": "Marvel\u2019s Iron Man announced for PS5, Xbox Series, and PC"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -803,6 +816,7 @@
   "L99e62615e9a070d": 1796158749,
   "L9ab0095babc75cb": 1796199258,
   "L9eb43a99ef0c92c": 1796158749,
+  "L9f7d545619defc0": 1796228134,
   "La1f625dc63197a7": 1796158749,
   "La3610a12f09f8a7": 1796214022,
   "La39f38c46d3f308": 1796158749,
@@ -997,6 +1011,7 @@
   "c1757b67dd2187af": 1796221082,
   "c1940709f1a257de": 1796199258,
   "c1b270179cfe9f30": 1796115148,
+  "c1bcd6058c7361fd": 1796228134,
   "c1ef74b704c2cc8d": 1796115148,
   "c269861f13604de6": 1796141513,
   "c3116b2fc701de00": 1796115148,
