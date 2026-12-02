@@ -446,13 +446,6 @@
   "tier": "high"
  },
  {
-  "name": "Roblox Investor Relations",
-  "url": "https://ir.roblox.com/rss/pressrelease.aspx",
-  "kind": "official",
-  "group": "platform",
-  "tier": "high"
- },
- {
   "name": "Conan Exiles (Steam, Funcom)",
   "url": "https://store.steampowered.com/feeds/news/app/440900/",
   "kind": "official",
@@ -471,101 +464,16 @@
   "group": "trade"
  },
  {
-  "name": "KED Global (games only)",
-  "url": "https://www.kedglobal.com/rss/allArticle.xml",
-  "kind": "secondary",
-  "group": "trade",
-  "include": "\\bgam(e|es|ing)\\b|krafton|nexon|ncsoft|netmarble|shift up|pearl abyss|kakao games|webzen|smilegate|com2us|nc ai"
- },
- {
   "name": "Korea Times (games only)",
   "url": "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "kind": "secondary",
   "group": "trade",
-  "include": "\\bgam(e|es|ing)\\b|krafton|nexon|ncsoft|netmarble|shift up|pearl abyss|kakao games|webzen|smilegate|com2us|nc ai"
+  "include": "\\bgam(e|es|ing)\\b|krafton|nexon|ncsoft|netmarble|shift up|pearl abyss|kakao games|webzen|smilegate|com2us"
  },
  {
   "name": "PokeBeach Front Page News",
   "url": "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss",
   "kind": "secondary",
   "group": "collectibles"
- },
- {
-  "name": "PROBE Sega",
-  "url": "https://www.sega.com/news/feed",
-  "kind": "official",
-  "group": "probe"
- },
- {
-  "name": "PROBE Devolver",
-  "url": "https://www.devolverdigital.com/feed",
-  "kind": "official",
-  "group": "probe"
- },
- {
-  "name": "PROBE Solana news",
-  "url": "https://solana.com/news/rss.xml",
-  "kind": "official",
-  "group": "probe"
- },
- {
-  "name": "PROBE Solana rss",
-  "url": "https://solana.com/rss.xml",
-  "kind": "official",
-  "group": "probe"
- },
- {
-  "name": "PROBE SquareEnix",
-  "url": "https://www.hd.square-enix.com/eng/news/rss.xml",
-  "kind": "official",
-  "group": "probe"
- },
- {
-  "name": "PROBE Capcom",
-  "url": "https://www.capcom.co.jp/ir/english/news/rss.xml",
-  "kind": "official",
-  "group": "probe"
- },
- {
-  "name": "PROBE Nexon",
-  "url": "https://corp.nexon.com/rss",
-  "kind": "official",
-  "group": "probe"
- },
- {
-  "name": "PROBE NetEase",
-  "url": "https://ir.netease.com/rss/news-releases.xml",
-  "kind": "official",
-  "group": "probe"
- },
- {
-  "name": "PROBE Ubisoft",
-  "url": "https://news.ubisoft.com/feed",
-  "kind": "official",
-  "group": "probe"
- },
- {
-  "name": "PROBE EA",
-  "url": "https://ir.ea.com/rss/pressrelease.aspx",
-  "kind": "official",
-  "group": "probe"
- },
- {
-  "name": "PROBE CDPR",
-  "url": "https://www.cdprojekt.com/en/feed/",
-  "kind": "official",
-  "group": "probe"
- },
- {
-  "name": "PROBE Funcom",
-  "url": "https://pr.funcom.com/rss",
-  "kind": "official",
-  "group": "probe"
- },
- {
-  "name": "PROBE xAI",
-  "url": "https://x.ai/news/rss.xml",
-  "kind": "official",
-  "group": "probe"
  }
 ]

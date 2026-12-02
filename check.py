@@ -44,6 +44,9 @@ NOISE = [
     r"\bgiveaway", r"^codex cli release:?\s*v?[\d.]+(-[\w.]+)?\s*$", r"-(alpha|beta|rc)[.\d]*\s*$", r"^rust-v",
     r"^(review|mini review|video|random|feature|poll|soapbox|talking point|reminder|deals)\s*:",
     r"^(get|see|join|register|book|watch) ",
+    # investor-relations filings that are routine, not news (MFN and similar feeds)
+    r"managers.{0,3} transactions", r"total number of (shares|votes)", r"notification of (major|total)", r"shareholding", r"notice (of|to) (the )?(annual|extraordinary|general)",
+    r"^new article published",
 ]
 KEEP = re.compile(r"season|expansion|dlc|launch|release date|announce|reveal|roadmap|1\.0|major", re.I)
 NOISE_RE = re.compile("|".join(NOISE), re.I)
