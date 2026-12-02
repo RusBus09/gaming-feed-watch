@@ -78,34 +78,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796202108,
- "last_sent": 1796195111,
- "pending": [
-  {
-   "id": "https://www.gamesindustry.biz/gamemaker-adopts-godot-engine-projects-ai-contribution-guidelines-to-protect-the-ongoing-stability-and-maintainability-of-its-engine",
-   "key": "e578ddf10688177e",
-   "kind": "secondary",
-   "link": "https://www.gamesindustry.biz/gamemaker-adopts-godot-engine-projects-ai-contribution-guidelines-to-protect-the-ongoing-stability-and-maintainability-of-its-engine",
-   "priority": "minor",
-   "published_sast": "2026-12-02 10:50 SAST",
-   "published_ts": 1796201420.0,
-   "source": "GamesIndustry.biz",
-   "summary": "Cross-platform game engine GameMaker is adopting the Godot Engine Project's AI contribution guidelines . Read more",
-   "title": "GameMaker adopts Godot Engine Project's AI contribution guidelines to \"protect the ongoing stability and maintainability\" of its engine"
-  },
-  {
-   "id": "https://www.nintendolife.com/#article-209894",
-   "key": "148c9005adbeed00",
-   "kind": "secondary",
-   "link": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-teases-mysterious-pokemon-in-surprise-livestream",
-   "priority": "minor",
-   "published_sast": "2026-12-02 08:55 SAST",
-   "published_ts": 1796194500.0,
-   "source": "Nintendo Life",
-   "summary": "A new video for Dazzling Decorations will air later today. Pump the volume, because The Pok\u00e9mon Company is currently streaming a Pok\u00e9mon Pokopia live stream on its official YouTube and Twitch channels. It's teasing a \"mysterious Pok\u00e9mon\" who is dancing non-stop right now! As\u2026",
-   "title": "Pok\u00e9mon Pokopia Teases \"Mysterious Pok\u00e9mon\" In Surprise Livestream"
-  }
- ],
+ "last_run": 1796202330,
+ "last_sent": 1796202330,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
