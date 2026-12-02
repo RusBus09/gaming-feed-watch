@@ -294,6 +294,10 @@ def main():
         print(f"seeded: {len(state['seen'])} hashes, {len(state['initialized'])} feeds initialised")
         return
     if mode == "dry":
+        for f, items, err in results:
+            if not err:
+                newest = max((i["published"] for i in items if i["published"]), default=None)
+                print(f"OK {f['name']}: {len(items)} items, newest {newest.strftime('%Y-%m-%d') if newest else 'n/a'}")
         for i in new:
             print(f"NEW [{i['priority']}] {i['source']}: {i['title']}")
         return
