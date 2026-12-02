@@ -4,17 +4,17 @@ A tiny poller that watches official news feeds (gaming, AI, AI coding agents, AI
 
 ## How it works
 
-1. `.github/workflows/check.yml` runs `check.py` every 5 minutes from 07:03 to 21:58 SAST (cron `3-58/5 5-19 * * *` in UTC) and hourly overnight (`33 20-23,0-4 * * *`, queue only). The overnight runs matter: if the poller is idle for over 3 hours it re-baselines, which would drop overnight stories at 07:00.
+1. `.github/workflows/check.yml` runs `check.py` every 5 minutes from 07:02 to 21:57 SAST (cron `2-57/5 5-19 * * *` in UTC) and hourly overnight (`17 20-23,0-4 * * *`, queue only). The overnight runs matter: if the poller is idle for over 14 hours it re-baselines, which drops the stories found in the gap.
 2. `check.py` fetches every feed in `feeds.json` and keeps a hash of each item it has seen in `state.json` (by feed item and by article link, so an article that shows up in two feeds is handled once).
 3. The first time a feed is checked, all of its existing items are marked as seen and nothing is sent (no backlog). `mode=seed` does this explicitly for feeds that are not baselined yet.
-4. New items are filtered for obvious noise (store sales and deals, maintenance and downtime notices, hotfix or minor or version-number-only patch posts, pre-release tags, giveaways, buybacks, guides, reviews, podcasts). Titles mentioning a season, expansion, DLC, launch, reveal or roadmap are kept. A feed can also carry an `include` regex (title and summary) to keep a broad blog on topic. Items published more than 48 hours ago are ignored.
+4. New items are filtered for obvious noise (store sales and deals, maintenance and downtime notices, hotfix or minor or version-number-only patch posts, pre-release tags, giveaways, buybacks, routine exchange filings such as managers' transactions, guides, reviews, podcasts). Titles mentioning a season, expansion, DLC, launch, reveal or roadmap are kept. A feed can also carry an `include` regex (title and summary) to keep a broad blog on topic. Items published more than 48 hours ago are ignored.
 5. Each surviving item gets `priority`: `big` or `minor` (see below).
 6. Items go into a pending queue. A POST is sent only between 07:00 and 22:00 SAST (UTC+2), any day of the week:
    - minor items: at most one POST per 30 minutes (28 minute gap), at most 15 items per POST, official sources first, newest first; if only trade-press (`"kind": "secondary"`) items are queued, at most one POST every 2 hours;
    - big items bypass that gap and POST on the next run (within about 5 minutes), up to 8 immediate big wakes per SAST day; held minor items ride along in the same POST (big first);
    - anything found overnight waits and goes out in the first run after 07:00 SAST;
    - queued items older than 36 hours are dropped; a big item older than 12 hours counts as minor;
-   - if the poller has not run for over 3 hours, it re-baselines instead of sending a backlog.
+   - if the poller has not run for over 14 hours, it re-baselines instead of sending a backlog.
 
 ## Big or minor
 
