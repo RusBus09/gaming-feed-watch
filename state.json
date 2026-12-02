@@ -80,9 +80,34 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796234493,
+ "last_run": 1796234724,
  "last_sent": 1796234493,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://about.fb.com/?p=51139",
+   "key": "a09bd7c4836c5dad",
+   "kind": "official",
+   "link": "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/",
+   "priority": "minor",
+   "published_sast": "2026-12-02 20:00 SAST",
+   "published_ts": 1796234451.0,
+   "source": "Meta Newsroom (AI only)",
+   "summary": "You can now connect Instagram to your Facebook Dating Profile and get a more personalized experience from our AI dating assistant, so you get better matches from the start. The post Build Your Facebook Dating Profile With Instagram appeared first on Meta Newsroom .",
+   "title": "Build Your Facebook Dating Profile With Instagram"
+  },
+  {
+   "id": "urn:uuid:e4394fe4-129a-4797-89bf-3c194b4b8897",
+   "key": "9952365c957861ad",
+   "kind": "official",
+   "link": "https://blog.playstation.com/2026/12/02/how-one-ghost-sketch-became-waltz-and-jam-coming-to-ps5-on-december-3/",
+   "priority": "minor",
+   "published_sast": "2026-12-02 20:00 SAST",
+   "published_ts": 1796234405.0,
+   "source": "PlayStation Blog",
+   "summary": "Hello, PlayStation players! I\u2019m Hyojoeng Lee, working as the Art Director, at Flyway Games, a studio in Seoul, South Korea. Waltz and Jam arrives on PS5 on December 3, and before you head in, we want to open our sketchbook that contains the background story of Waltz and Jam\u2026",
+   "title": "How one ghost sketch became Waltz and Jam, coming to PS5 on December 3"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -655,6 +680,7 @@
   "95b75083908a2e66": 1796115148,
   "971f51a97366a74e": 1796115148,
   "97448f7ceeeb6c89": 1796158749,
+  "9952365c957861ad": 1796234724,
   "99981ef9d437d33b": 1796141513,
   "99dd94a870ed16d7": 1796115148,
   "99fd853713ca0bd2": 1796115148,
@@ -809,6 +835,7 @@
   "L93f836c1340b128": 1796189114,
   "L942f84bdf02473a": 1796199258,
   "L9481c9bad7bc522": 1796158749,
+  "L95e5d349704e7d6": 1796234724,
   "L964b40cf90cb53b": 1796216608,
   "L9661b35eee0893b": 1796199258,
   "L980f5a5347002d7": 1796158749,
@@ -853,6 +880,7 @@
   "Lc775b7f3fcc09f7": 1796199258,
   "Lc7843323e8c3d1c": 1796220328,
   "Lcb3a3f7139be7c2": 1796199258,
+  "Lcb4e21693d08079": 1796234724,
   "Lccc393837954ebe": 1796209848,
   "Lcf0a53b768bbb60": 1796158749,
   "Lcf595a66d6cd58a": 1796189114,
@@ -892,6 +920,7 @@
   "Lfea3698a8ff307e": 1796220049,
   "Lfeefa8d8203e089": 1796221082,
   "Lff4636ffe2d65d4": 1796158749,
+  "a09bd7c4836c5dad": 1796234724,
   "a0b2773c1f7c23d9": 1796141513,
   "a0e8b2100ffb9b5c": 1796141513,
   "a10efefb8b63c7b3": 1796115148,
