@@ -80,9 +80,21 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796233702,
+ "last_run": 1796234123,
  "last_sent": 1796231120,
  "pending": [
+  {
+   "id": "https://www.pocketgamer.biz/who-is-buying-and-investing-and-who-isnt-in-games-in-2026/",
+   "key": "9d25acbe4c8842d8",
+   "kind": "secondary",
+   "link": "https://www.pocketgamer.biz/who-is-buying-and-investing-and-who-isnt-in-games-in-2026/",
+   "priority": "minor",
+   "published_sast": "2026-12-02 19:50 SAST",
+   "published_ts": 1796233800.0,
+   "source": "PocketGamer.biz",
+   "summary": "The volume of games industry M&A has recovered this year from 2024 and 2025 in what is \u201calmost a reset\u201d in how buyers and sellers view the market, says Aream & Co MD Kartik Prabhakara. Speaking at the Wiggin Games Summit, Prabhakara provided data that showed $100m+ content\u2026",
+   "title": "Who is buying and investing (and who isn\u2019t) in games in 2026"
+  },
   {
    "id": "https://www.gamedeveloper.com/pc/mindseye-developer-build-a-rocket-boy-reportedly-suing-youtuber-for-alleged-sabotage",
    "key": "36756dc8f4de9b93",
@@ -680,6 +692,7 @@
   "9c48f9c1997a72b6": 1796115148,
   "9c6b4b40c0efc09d": 1796115148,
   "9cea66673671918f": 1796115148,
+  "9d25acbe4c8842d8": 1796234123,
   "9d3f7e43e3dbf1d2": 1796115148,
   "9d43e6e8bb3f3249": 1796115148,
   "9d57a075e8cd50d7": 1796158749,
@@ -792,6 +805,7 @@
   "L699e4cb36e39fab": 1796158749,
   "L6b827ca8eb7ae3f": 1796209848,
   "L6c1f442dff00b5b": 1796158749,
+  "L73ee6c3b362d1d9": 1796234123,
   "L7616dbf969f3c89": 1796225901,
   "L76730bfe097e0ce": 1796224232,
   "L775644b87e21d7d": 1796158749,
