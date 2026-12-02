@@ -80,9 +80,21 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796214637,
+ "last_run": 1796214919,
  "last_sent": 1796213733,
  "pending": [
+  {
+   "id": "157175",
+   "key": "6718389b2c107f69",
+   "kind": "secondary",
+   "link": "https://www.pokebeach.com/forums/threads/%E2%80%9Cheroic-charge-tins%E2%80%9D-revealed-for-february-featuring-pikachu-ex-eevee-ex-and-mega-rayquaza-ex.157175/",
+   "priority": "minor",
+   "published_sast": "2026-12-02 14:31 SAST",
+   "published_ts": 1796214668.0,
+   "source": "PokeBeach Front Page News",
+   "summary": "The spring 2027 tins have been revealed! They will be named the \"Heroic Charge Tins\" and will release on February 12th for $26.99 each. They feature Pikachu ex, Eevee ex, and Mega Rayquaza ex. ... Click to expand... Read more",
+   "title": "\u201cHeroic Charge Tins\u201d Revealed for February Featuring Pikachu ex, Eevee ex, and Mega Rayquaza ex!"
+  },
   {
    "id": "https://www.gematsu.com/?p=1087165",
    "key": "88da04c47d72bd59",
@@ -476,6 +488,7 @@
   "669430e170a25d86": 1796115148,
   "66ab6bedecd5cf09": 1796160620,
   "67163446c680d290": 1796115148,
+  "6718389b2c107f69": 1796214919,
   "6764cfb3c22f81c0": 1796199258,
   "684f621ccfd3fc7a": 1796199258,
   "686d93dc207ac5f2": 1796115148,
@@ -725,6 +738,7 @@
   "L39c5aa0c0843bc0": 1796158749,
   "L3f2a222c884fffc": 1796214022,
   "L42e75c4eeacc3a3": 1796158749,
+  "L44ca69b277fa984": 1796214919,
   "L46f8b7cb3808aec": 1796189114,
   "L48390b1057c8a0a": 1796199258,
   "L48ae4939b3d82d1": 1796158749,
