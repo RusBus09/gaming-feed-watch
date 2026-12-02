@@ -1,5 +1,7 @@
 {
- "big_wakes": {},
+ "big_wakes": {
+  "2026-12-02": 1
+ },
  "initialized": [
   "https://store.steampowered.com/feeds/news.xml",
   "https://store.steampowered.com/feeds/news/group/4145017",
@@ -78,22 +80,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796211888,
- "last_sent": 1796209848,
- "pending": [
-  {
-   "id": "https://www.pocketgamer.biz/roblox-begins-public-beta-for-browser-based-game-access-on-chrome/",
-   "key": "18a2f7fb8463e124",
-   "kind": "secondary",
-   "link": "https://www.pocketgamer.biz/roblox-begins-public-beta-for-browser-based-game-access-on-chrome/",
-   "priority": "minor",
-   "published_sast": "2026-12-02 12:52 SAST",
-   "published_ts": 1796208720.0,
-   "source": "PocketGamer.biz",
-   "summary": "Roblox has begun releasing a public beta of a technology that lets users with an account play games through Chrome browsers on desktop and Android without downloading the app. The company said users will be able to click a link to launch Roblox games directly in their browser.\u2026",
-   "title": "Roblox begins public beta for browser-based game access on Chrome"
-  }
- ],
+ "last_run": 1796212229,
+ "last_sent": 1796212229,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -233,6 +222,7 @@
   "25f2b4020316e8fe": 1796115148,
   "26701ac29cd30492": 1796140893,
   "27806cb580f9be9b": 1796204124,
+  "27c254aa07aa273d": 1796212229,
   "2821d52b6171cc0d": 1796158749,
   "284684ccd935f0e2": 1796115148,
   "2858d635f8f66373": 1796115148,
@@ -403,6 +393,7 @@
   "56ebc9f741571cdb": 1796158749,
   "570837d636c6758b": 1796140893,
   "5719e4d38b966da0": 1796158749,
+  "57a31d953836b88b": 1796212229,
   "57a7b5a59fc76462": 1796115148,
   "57d9796c126b53a2": 1796115148,
   "57e07c2ffcc08f1e": 1796140893,
@@ -794,6 +785,7 @@
   "Le16f5a575d89517": 1796158749,
   "Le1c113cf7eac76a": 1796158749,
   "Le1c8d0c21e59642": 1796189114,
+  "Le48e6ecf0a4e778": 1796212229,
   "Le6ce1b5206c0433": 1796199258,
   "Le80673100088ff2": 1796158749,
   "Le9539fdf8e836f2": 1796158749,
@@ -804,6 +796,7 @@
   "Lee5ec50f1a239f1": 1796158749,
   "Lf17c2a8f484d399": 1796158749,
   "Lf3c240128ac0a36": 1796201823,
+  "Lf4ea782925ce726": 1796212229,
   "Lf577098dd0bad79": 1796189114,
   "Lf8eab44f349a7a1": 1796158749,
   "Lf95a414dae326ad": 1796158749,
