@@ -80,7 +80,7 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796224232,
+ "last_run": 1796224786,
  "last_sent": 1796223627,
  "pending": [
   {
@@ -94,6 +94,18 @@
    "source": "Unity Blog",
    "summary": "A web manager with no coding background built Corgi Caretaker with Unity Spark in two days. Here is how the build went, from mechanics to playtests.",
    "title": "How a web manager (and his corgi) built a game with Unity Spark"
+  },
+  {
+   "id": "https://www.gematsu.com/?p=1090278",
+   "key": "ef3578b278e2a4da",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/state-of-decay-3-launches-in-early-access-for-pc-on-march-2-2027",
+   "priority": "minor",
+   "published_sast": "2026-12-02 17:12 SAST",
+   "published_ts": 1796224359.0,
+   "source": "Gematsu",
+   "summary": "State of Decay 3 will launch in Early Access for PC via Steam and Microsoft \u2026",
+   "title": "State of Decay 3 launches in Early Access for PC on March 2, 2027"
   }
  ],
  "seen": {
@@ -856,6 +868,7 @@
   "Ledb895ec3c376ae": 1796158749,
   "Ledc6d3799d6043c": 1796158749,
   "Lee5ec50f1a239f1": 1796158749,
+  "Leeaeee19e1edfd6": 1796224786,
   "Lf17c2a8f484d399": 1796158749,
   "Lf3c240128ac0a36": 1796201823,
   "Lf4ea782925ce726": 1796212229,
@@ -1158,6 +1171,7 @@
   "eee0593c9f267961": 1796199258,
   "eefb3cccc4ae58db": 1796115148,
   "ef2a7206c61b20ee": 1796140893,
+  "ef3578b278e2a4da": 1796224786,
   "f0c6cbded3b3a07f": 1796115148,
   "f0f2c5c0f2dc7cc8": 1796115148,
   "f0f8b0d8db13b7dd": 1796158749,
