@@ -27,7 +27,7 @@ MAX_ITEMS = 15                        # items per POST
 MAX_AGE_H = 48                        # ignore items published longer ago than this
 PENDING_MAX_AGE_H = 36                # drop queued items that never got sent
 SEEN_KEEP_DAYS = 45
-REBASELINE_H = 3                      # if the poller has not run for this long, re-baseline instead of flooding
+REBASELINE_H = 14                     # idle longer than this: re-baseline instead of flooding. Must exceed the overnight gap (22:00-07:00) so overnight stories are kept when the box and GitHub cron both skip a night
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36 gaming-feed-watch"
 
 # Titles that are almost never worth a same-day take. Keep this list short: err toward sending.
