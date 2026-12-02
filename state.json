@@ -80,34 +80,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796230834,
- "last_sent": 1796229321,
- "pending": [
-  {
-   "id": "https://developer.nvidia.com/blog/?p=126046",
-   "key": "e308c01ad01a84eb",
-   "kind": "official",
-   "link": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/",
-   "priority": "minor",
-   "published_sast": "2026-12-02 19:00 SAST",
-   "published_ts": 1796230800.0,
-   "source": "NVIDIA Technical Blog (filtered)",
-   "summary": "Agentic AI is reshaping scientific research and innovation. Researchers communicate complex scientific hypotheses in natural language and let autonomous agents...",
-   "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain"
-  },
-  {
-   "id": "https://mistral.ai/news/glm-5-4/",
-   "key": "7dbfe064790b26a4",
-   "kind": "official",
-   "link": "https://mistral.ai/news/glm-5-4/",
-   "priority": "minor",
-   "published_sast": "2026-12-02 07:19 SAST",
-   "published_ts": 1796188759.0,
-   "source": "Mistral AI News",
-   "summary": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
-   "title": "GLM-5.4 is now available on Mistral Cloud, on day zero."
-  }
- ],
+ "last_run": 1796231120,
+ "last_sent": 1796231120,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
