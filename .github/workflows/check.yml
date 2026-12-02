@@ -2,11 +2,16 @@ name: check-feeds
 
 on:
   schedule:
-    # Every 5 minutes from 05:02 to 19:57 UTC (07:02 to 21:57 SAST), off the :00 and :05 minutes GitHub is busiest on.
-    - cron: "2-57/5 5-19 * * *"
-    # Overnight: hourly, queue only (nothing is sent outside 07:00 to 22:00 SAST). Keeps the poller from re-baselining
-    # at 07:00 and losing overnight stories.
-    - cron: "17 20-23,0-4 * * *"
+    # Every 5 minutes from 05:01 to 19:56 UTC (07:01 to 21:56 SAST).
+    # Minutes sit 1 minute after the box backstop (:00/:05/...) so that
+    # backstop's 150s skip window stands down once GitHub's cron is firing.
+    # Poller state is stored on the `state` branch, not main. The scheduler
+    # follows the default-branch tip; rewriting main with GITHUB_TOKEN on
+    # every run has coincided with zero schedule events on this repo.
+    - cron: "1-56/5 5-19 * * *"
+    # Overnight: hourly, queue only (nothing is sent outside 07:00 to 22:00 SAST).
+    # Keeps the poller from re-baselining at 07:00 and losing overnight stories.
+    - cron: "16 20-23,0-4 * * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -26,11 +31,22 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          path: repo
+      - name: Checkout state
+        uses: actions/checkout@v4
+        with:
+          ref: state
+          path: state-branch
+      - name: Load state
+        run: cp state-branch/state.json repo/state.json
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Poll feeds
+        working-directory: repo
         env:
           WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
           WEBHOOK_SECRET: ${{ secrets.WEBHOOK_SECRET }}
@@ -39,15 +55,16 @@ jobs:
       - name: Save state
         if: ${{ (github.event.inputs.mode || 'run') == 'run' || github.event.inputs.mode == 'seed' }}
         run: |
+          cp repo/state.json state-branch/state.json
+          cd state-branch
           if [ -n "$(git status --porcelain state.json)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add state.json
             git commit -q -m "state: $(date -u +%Y-%m-%dT%H:%MZ)"
-            # Runs are serialised by the concurrency group, but a code push can land in between: rebase and keep our state.json.
             for attempt in 1 2 3 4; do
               git push -q && exit 0
-              git pull -q --rebase -X theirs origin "${GITHUB_REF_NAME}" || { git rebase --abort 2>/dev/null; true; }
+              git pull -q --rebase -X theirs origin state || { git rebase --abort 2>/dev/null; true; }
               sleep 3
             done
             echo "state push failed after retries" && exit 1
