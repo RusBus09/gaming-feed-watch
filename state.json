@@ -78,9 +78,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796209848,
+ "last_run": 1796210457,
  "last_sent": 1796209848,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.pocketgamer.biz/roblox-begins-public-beta-for-browser-based-game-access-on-chrome/",
+   "key": "18a2f7fb8463e124",
+   "kind": "secondary",
+   "link": "https://www.pocketgamer.biz/roblox-begins-public-beta-for-browser-based-game-access-on-chrome/",
+   "priority": "minor",
+   "published_sast": "2026-12-02 12:52 SAST",
+   "published_ts": 1796208720.0,
+   "source": "PocketGamer.biz",
+   "summary": "Roblox has begun releasing a public beta of a technology that lets users with an account play games through Chrome browsers on desktop and Android without downloading the app. The company said users will be able to click a link to launch Roblox games directly in their browser.\u2026",
+   "title": "Roblox begins public beta for browser-based game access on Chrome"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -168,6 +181,7 @@
   "1860f2af2c7bc15f": 1796115148,
   "186517add034e519": 1796199258,
   "188bac4c9a31e716": 1796115148,
+  "18a2f7fb8463e124": 1796210457,
   "19b9896ae2871754": 1796115148,
   "19e65ad4553d13eb": 1796115148,
   "19eaea845ec472fd": 1796115148,
@@ -713,6 +727,7 @@
   "L603935f3027515d": 1796158749,
   "L60fe41273fb96e9": 1796199258,
   "L63c1a6bc3418100": 1796158749,
+  "L65e8596f5e576cc": 1796210457,
   "L699e4cb36e39fab": 1796158749,
   "L6b827ca8eb7ae3f": 1796209848,
   "L6c1f442dff00b5b": 1796158749,
