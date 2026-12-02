@@ -80,46 +80,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796235926,
- "last_sent": 1796234493,
- "pending": [
-  {
-   "id": "https://about.fb.com/?p=51139",
-   "key": "a09bd7c4836c5dad",
-   "kind": "official",
-   "link": "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/",
-   "priority": "minor",
-   "published_sast": "2026-12-02 20:00 SAST",
-   "published_ts": 1796234451.0,
-   "source": "Meta Newsroom (AI only)",
-   "summary": "You can now connect Instagram to your Facebook Dating Profile and get a more personalized experience from our AI dating assistant, so you get better matches from the start. The post Build Your Facebook Dating Profile With Instagram appeared first on Meta Newsroom .",
-   "title": "Build Your Facebook Dating Profile With Instagram"
-  },
-  {
-   "id": "urn:uuid:e4394fe4-129a-4797-89bf-3c194b4b8897",
-   "key": "9952365c957861ad",
-   "kind": "official",
-   "link": "https://blog.playstation.com/2026/12/02/how-one-ghost-sketch-became-waltz-and-jam-coming-to-ps5-on-december-3/",
-   "priority": "minor",
-   "published_sast": "2026-12-02 20:00 SAST",
-   "published_ts": 1796234405.0,
-   "source": "PlayStation Blog",
-   "summary": "Hello, PlayStation players! I\u2019m Hyojoeng Lee, working as the Art Director, at Flyway Games, a studio in Seoul, South Korea. Waltz and Jam arrives on PS5 on December 3, and before you head in, we want to open our sketchbook that contains the background story of Waltz and Jam\u2026",
-   "title": "How one ghost sketch became Waltz and Jam, coming to PS5 on December 3"
-  },
-  {
-   "id": "https://www.nintendolife.com/#article-209960",
-   "key": "7293ccc97046ab8c",
-   "kind": "secondary",
-   "link": "https://www.nintendolife.com/news/2026/12/nintendo-provides-statement-on-why-kirby-and-the-world-beyond-is-a-game-key-card",
-   "priority": "minor",
-   "published_sast": "2026-12-02 20:15 SAST",
-   "published_ts": 1796235300.0,
-   "source": "Nintendo Life",
-   "summary": "You won't like it, though. Nintendo ruffled more than a few feathers this week when it confirmed that Kirby and the World Beyond , the next mainline Kirby title, would be a Game-Key Card on Switch 2. Launching on 4th March 2027 , Kirby and the World Beyond's physical release\u2026",
-   "title": "Nintendo Provides Statement On Why Kirby And The World Beyond Is A Game-Key Card"
-  }
- ],
+ "last_run": 1796236230,
+ "last_sent": 1796236230,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
