@@ -1,6 +1,6 @@
 {
  "big_wakes": {
-  "2026-12-02": 1
+  "2026-12-02": 2
  },
  "initialized": [
   "https://store.steampowered.com/feeds/news.xml",
@@ -80,22 +80,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796213425,
- "last_sent": 1796212229,
- "pending": [
-  {
-   "id": "https://www.pocketgamer.biz/sciplay-names-matt-labbat-executive-vice-president-and-ceo/",
-   "key": "5be123e72f3b1454",
-   "kind": "secondary",
-   "link": "https://www.pocketgamer.biz/sciplay-names-matt-labbat-executive-vice-president-and-ceo/",
-   "priority": "minor",
-   "published_sast": "2026-12-02 13:31 SAST",
-   "published_ts": 1796211060.0,
-   "source": "PocketGamer.biz",
-   "summary": "SciPlay has named Matt Labbat as executive vice president and chief executive officer. He joined the company in early November and will lead its operations and continued growth. Labbat will focus on building games, strengthening the organisation and creating long-term value for\u2026",
-   "title": "SciPlay names Matt Labbat CEO and executive vice president"
-  }
- ],
+ "last_run": 1796213733,
+ "last_sent": 1796213733,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -239,6 +226,7 @@
   "2821d52b6171cc0d": 1796158749,
   "284684ccd935f0e2": 1796115148,
   "2858d635f8f66373": 1796115148,
+  "29ea8c7aa5f49097": 1796213733,
   "2a42bdf4d36fb2d0": 1796140893,
   "2a62f8a3ed8ba200": 1796115148,
   "2a8b34efc56922d5": 1796141513,
@@ -732,6 +720,7 @@
   "L5e0669f3a8b98f1": 1796199258,
   "L603935f3027515d": 1796158749,
   "L60fe41273fb96e9": 1796199258,
+  "L62342d2b06b2d58": 1796213733,
   "L63c1a6bc3418100": 1796158749,
   "L65e8596f5e576cc": 1796210457,
   "L699e4cb36e39fab": 1796158749,
@@ -775,6 +764,7 @@
   "Laaac8376bfd9f69": 1796158749,
   "Laaef28db37433ce": 1796189114,
   "Lae9602cbe038b07": 1796158749,
+  "Laec849008a95bc6": 1796213733,
   "Lb192e8a10eca46e": 1796189420,
   "Lb2153219f0bf4f3": 1796160620,
   "Lb3548c93e29ad48": 1796158749,
@@ -783,6 +773,7 @@
   "Lbc4d7480165cdda": 1796189114,
   "Lbcda3dbe0348822": 1796158749,
   "Lbdbb2ccf55cb29e": 1796189114,
+  "Lbde789e15b59aab": 1796213733,
   "Lbfe2889e22dfdef": 1796158749,
   "Lc437b78b869ed66": 1796189114,
   "Lc5b13f914dd2e66": 1796158749,
@@ -831,6 +822,7 @@
   "a28bb4ac6a703102": 1796115148,
   "a2a22834605a1226": 1796115148,
   "a2eb807bdda2f36a": 1796115148,
+  "a2edb779d9a999a2": 1796213733,
   "a2fc497cb4bac3a1": 1796195111,
   "a306d34fb6c7d7f2": 1796189114,
   "a31f883bb59e3c7b": 1796115148,
@@ -942,6 +934,7 @@
   "c564fd2ce2a1493a": 1796115148,
   "c56b0c68088a0880": 1796115148,
   "c5c7a0e704e1ba3d": 1796141513,
+  "c68198a75deef272": 1796213733,
   "c6aaa99dba2297fd": 1796115148,
   "c6c4c0164baf3269": 1796115148,
   "c6cd21e60208c19c": 1796115148,
