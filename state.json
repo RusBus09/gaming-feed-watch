@@ -80,9 +80,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796212849,
+ "last_run": 1796213122,
  "last_sent": 1796212229,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.pocketgamer.biz/sciplay-names-matt-labbat-executive-vice-president-and-ceo/",
+   "key": "5be123e72f3b1454",
+   "kind": "secondary",
+   "link": "https://www.pocketgamer.biz/sciplay-names-matt-labbat-executive-vice-president-and-ceo/",
+   "priority": "minor",
+   "published_sast": "2026-12-02 13:31 SAST",
+   "published_ts": 1796211060.0,
+   "source": "PocketGamer.biz",
+   "summary": "SciPlay has named Matt Labbat as executive vice president and chief executive officer. He joined the company in early November and will lead its operations and continued growth. Labbat will focus on building games, strengthening the organisation and creating long-term value for\u2026",
+   "title": "SciPlay names Matt Labbat CEO and executive vice president"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -412,6 +425,7 @@
   "5afbd24f68b7c234": 1796141513,
   "5b249d43b166ded5": 1796141513,
   "5b58423604fb13ab": 1796158749,
+  "5be123e72f3b1454": 1796213122,
   "5cffc7a1482daf4a": 1796141513,
   "5d91a4c06620f8f4": 1796115148,
   "5e0bc71e73d7cde4": 1796141513,
@@ -667,6 +681,7 @@
   "L0e28fd2de1a629d": 1796189114,
   "L0eb920c87099a6b": 1796158749,
   "L0f08def1c51f898": 1796158749,
+  "L103d29559877d10": 1796213122,
   "L10f14787b4d70be": 1796199258,
   "L11135ce8a11e2a4": 1796199258,
   "L113fb142166a364": 1796199258,
