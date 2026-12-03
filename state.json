@@ -81,9 +81,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796319031,
+ "last_run": 1796319432,
  "last_sent": 1796318612,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.nintendolife.com/#article-210023",
+   "key": "5be15bf393214cc3",
+   "kind": "secondary",
+   "link": "https://www.nintendolife.com/news/2026/12/star-wars-zero-company-switch-2-rating-surfaces-in-taiwan",
+   "priority": "big",
+   "published_sast": "2026-12-03 19:30 SAST",
+   "published_ts": 1796319000.0,
+   "source": "Nintendo Life",
+   "summary": "We'll be watching with great interest. Bit Reactor and Respawn Entertainment's Star Wars Zero Company was praised as one of the finest Star Wars games in years when it launched on other platforms earlier this year, and if the Taiwanese ratings board is to be believed, it might\u2026",
+   "title": "Star Wars Zero Company Switch 2 Rating Surfaces In Taiwan"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -486,6 +499,7 @@
   "5b249d43b166ded5": 1796141513,
   "5b58423604fb13ab": 1796158749,
   "5be123e72f3b1454": 1796213122,
+  "5be15bf393214cc3": 1796319432,
   "5cf7cde1e9bb1512": 1796299831,
   "5cffc7a1482daf4a": 1796141513,
   "5d91a4c06620f8f4": 1796115148,
@@ -854,6 +868,7 @@
   "L39c5aa0c0843bc0": 1796158749,
   "L3bec447056299fc": 1796234493,
   "L3c243215635d660": 1796225901,
+  "L3cc55d674d4d952": 1796319432,
   "L3f2a222c884fffc": 1796214022,
   "L4154a0770a40ce9": 1796310226,
   "L41cf011c03deaf6": 1796223935,
