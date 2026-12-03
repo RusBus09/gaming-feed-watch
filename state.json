@@ -81,9 +81,21 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796303422,
+ "last_run": 1796303726,
  "last_sent": 1796303182,
  "pending": [
+  {
+   "id": "https://www.gematsu.com/?p=1090029",
+   "key": "2da23ad3c4f35848",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/famitsu-sales-11-23-26-11-29-26",
+   "priority": "minor",
+   "published_sast": "2026-12-03 15:11 SAST",
+   "published_ts": 1796303510.0,
+   "source": "Gematsu",
+   "summary": "Famitsu has published its estimated physical game software data for Japan for the week of \u2026",
+   "title": "Famitsu Sales: 11/23/26 \u2013 11/29/26"
+  },
   {
    "id": "https://www.pocketgamer.biz/miniclip-ceo-saad-choudri-confirmed-for-pgc-london/",
    "key": "dea2e91cadd90d1b",
@@ -278,6 +290,7 @@
   "2cffcefa31623870": 1796158749,
   "2d22ce02a356e75e": 1796140893,
   "2d436636ea8dd4a1": 1796141513,
+  "2da23ad3c4f35848": 1796303726,
   "2df0b24d1e4145b4": 1796115148,
   "2dfdc63c5852485c": 1796195111,
   "2e0750afb4fddd16": 1796227733,
@@ -854,6 +867,7 @@
   "L56908c917165269": 1796230834,
   "L56ed04547c658dc": 1796158749,
   "L574d73863e278ec": 1796158749,
+  "L575c8bf523faaec": 1796303726,
   "L57c69ea9273db2e": 1796158749,
   "L57d40c1feddb645": 1796158749,
   "L5891eab037e89f4": 1796227733,
