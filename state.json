@@ -81,94 +81,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796275522,
- "last_sent": 1796274030,
- "pending": [
-  {
-   "id": "https://openai.com/index/expanding-our-salesforce-partnership",
-   "key": "a87264198f1ce129",
-   "kind": "official",
-   "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-   "priority": "minor",
-   "published_sast": "2026-12-02 03:05 SAST",
-   "published_ts": 1796173500.0,
-   "source": "OpenAI News",
-   "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots"
-  },
-  {
-   "id": "https://openai.com/business/customer-stories/godaddy",
-   "key": "38c64e7ec11d0ff6",
-   "kind": "official",
-   "link": "https://openai.com/business/customer-stories/godaddy",
-   "priority": "minor",
-   "published_sast": "2026-12-02 02:00 SAST",
-   "published_ts": 1796169600.0,
-   "source": "OpenAI News",
-   "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work"
-  },
-  {
-   "id": "https://openai.com/business/customer-stories/momentic",
-   "key": "3805c55f34edc279",
-   "kind": "official",
-   "link": "https://openai.com/business/customer-stories/momentic",
-   "priority": "minor",
-   "published_sast": "2026-12-02 02:00 SAST",
-   "published_ts": 1796169600.0,
-   "source": "OpenAI News",
-   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic\u2019s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-   "title": "Momentic builds software tests that adapt as products change"
-  },
-  {
-   "id": "https://www.nintendolife.com/#article-209973",
-   "key": "53e2dc5840ffe5d8",
-   "kind": "secondary",
-   "link": "https://www.nintendolife.com/news/2026/12/nintendo-mobile-game-pictonico-adds-game-pack-vol-3-and-pet-face-support",
-   "priority": "minor",
-   "published_sast": "2026-12-03 06:30 SAST",
-   "published_ts": 1796272200.0,
-   "source": "Nintendo Life",
-   "summary": "Put your pets in the game! As you might recall, Nintendo surprised fans earlier this year with the release of its new WarioWare -like title, Pictonico! on mobile. This free-to-play started with two paid volumes of minigames, and in an update this week, it's added a third\u2026",
-   "title": "Nintendo Mobile Game 'Pictonico' Adds Game Pack Vol. 3 And Pet Face Support"
-  },
-  {
-   "id": "https://www.gematsu.com/?p=1090363",
-   "key": "166d3c78d977fd30",
-   "kind": "secondary",
-   "link": "https://www.gematsu.com/2026/12/kuro-games-announces-multiplayer-action-game-burn-nor-blaze",
-   "priority": "minor",
-   "published_sast": "2026-12-03 04:53 SAST",
-   "published_ts": 1796266421.0,
-   "source": "Gematsu",
-   "summary": "Wuthering Waves developer Kuro Games has announced Burn Nor Blaze, its first internally developed multiplayer \u2026",
-   "title": "Kuro Games announces multiplayer action game Burn Nor Blaze"
-  },
-  {
-   "id": "https://www.nintendolife.com/#article-209971",
-   "key": "ec9a9d1ddbdd20c2",
-   "kind": "secondary",
-   "link": "https://www.nintendolife.com/news/2026/12/the-first-review-for-professor-layton-and-the-new-world-of-steam-is-in",
-   "priority": "minor",
-   "published_sast": "2026-12-03 03:55 SAST",
-   "published_ts": 1796262900.0,
-   "source": "Nintendo Life",
-   "summary": "Famitsu delivers its final verdict. Well, after a long wait and some delays, Level-5's new title Professor Layton and The New World of Steam is finally here! The very first review from the famous Japanese outlet Famitsu has now officially gone live, and as usual it's delivered\u2026",
-   "title": "The First Review For Professor Layton And The New World Of Steam Is In"
-  },
-  {
-   "id": "https://www.siliconera.com/?p=1128140",
-   "key": "d526facd9e9d35c2",
-   "kind": "secondary",
-   "link": "https://www.siliconera.com/7-3-genshin-impact-special-program-shows-tsaritsa-on-friday/",
-   "priority": "minor",
-   "published_sast": "2026-12-02 22:00 SAST",
-   "published_ts": 1796241600.0,
-   "source": "Siliconera (gacha and JP games)",
-   "summary": "The 7.3 Genshin Impact Special Program will air this week and go over the new Archon Quests and playable Tsaritsa.",
-   "title": "7.3 Genshin Impact Special Program Shows Tsaritsa on Friday"
-  }
- ],
+ "last_run": 1796275824,
+ "last_sent": 1796275824,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
