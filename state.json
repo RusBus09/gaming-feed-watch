@@ -81,22 +81,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796291427,
- "last_sent": 1796288881,
- "pending": [
-  {
-   "id": "https://licensing.biz/?p=255148",
-   "key": "493863f49588ddcc",
-   "kind": "secondary",
-   "link": "https://licensing.biz/hasbro-announces-film-inspired-voltron-collectibles/",
-   "priority": "minor",
-   "published_sast": "2026-12-03 11:25 SAST",
-   "published_ts": 1796289957.0,
-   "source": "Licensing.biz",
-   "summary": "Hasbro\u2019s Voltron collectibles line-up captures the film\u2019s action-packed sequences and is available to pre-order now on Amazon. In collaboration with Amazon MGM Studios, Hasbro has unveiled new collectibles inspired by the upcoming live-action Voltron film, streaming globally on\u2026",
-   "title": "Hasbro announces film-inspired Voltron collectibles"
-  }
- ],
+ "last_run": 1796292217,
+ "last_sent": 1796292217,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -308,6 +295,7 @@
   "3805c55f34edc279": 1796272944,
   "3817ab9e4cc8b51c": 1796115148,
   "382973dd2e2e3f42": 1796141513,
+  "3848c65154672b67": 1796292217,
   "387e951e056bc083": 1796115148,
   "38c64e7ec11d0ff6": 1796272944,
   "38ff87180eab02d2": 1796115148,
@@ -824,6 +812,7 @@
   "L59becb8dd597251": 1796158749,
   "L59cae28ccfbd240": 1796272944,
   "L5b8d0148e80077b": 1796199258,
+  "L5bf3d0233b7571b": 1796292217,
   "L5dfbf81588ab8e2": 1796199258,
   "L5e0669f3a8b98f1": 1796199258,
   "L60049226b7e56a9": 1796220328,
@@ -904,6 +893,7 @@
   "La404d4615ff2ffe": 1796158749,
   "La61a4052b7b3cbc": 1796199258,
   "La6b0142521dbd36": 1796195111,
+  "La701e56f22c5b31": 1796292217,
   "La7ba952ed867e5a": 1796272944,
   "La96aaa8dcd12125": 1796158749,
   "Laa3dd8a8ef449cc": 1796158749,
@@ -1236,6 +1226,7 @@
   "dc351cd082d5acb4": 1796115148,
   "dc5326ed4943f2ec": 1796115148,
   "dcfc61b27b23c4b6": 1796214637,
+  "dd0c046bdcf9f407": 1796292217,
   "dd35ac9be0d7dc62": 1796158749,
   "dd96467d02340dc4": 1796158749,
   "dd9f6ecdd20c4b81": 1796115148,
