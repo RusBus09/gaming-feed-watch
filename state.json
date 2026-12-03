@@ -81,7 +81,7 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796313930,
+ "last_run": 1796314221,
  "last_sent": 1796313433,
  "pending": [
   {
@@ -131,6 +131,30 @@
    "source": "Unreal Engine (Epic Games)",
    "summary": "Small teams are reaching Fortnite\u2019s audience of millions of connected players with tools you already use. Here\u2019s what\u2019s changed in UEFN, and how it sets you up for Unreal Engine 6.",
    "title": "UEFN for Unreal Engine developers: your UE skills, a whole new audience"
+  },
+  {
+   "id": "https://www.pocketgamer.biz/chris-evans-and-scarlett-johansson-reunite-for-new-monopoly-go-campaign/",
+   "key": "08b3776817c0f767",
+   "kind": "secondary",
+   "link": "https://www.pocketgamer.biz/chris-evans-and-scarlett-johansson-reunite-for-new-monopoly-go-campaign/",
+   "priority": "minor",
+   "published_sast": "2026-12-03 18:10 SAST",
+   "published_ts": 1796314200.0,
+   "source": "PocketGamer.biz",
+   "summary": "Scopely has reunited longtime friends Chris Evans and Scarlett Johansson for the latest chapter of Monopoly Go!\u2019s global \u201cFriendship Pays\u201d campaign celebrating the social side of the mobile game. Featuring more than 30 original videos, the campaign also sees Will Ferrell return\u2026",
+   "title": "Chris Evans and Scarlett Johansson reunite for new Monopoly Go! campaign"
+  },
+  {
+   "id": "https://www.gematsu.com/?p=1090308",
+   "key": "f279c792eb921ca6",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/marvels-iron-man-launches-in-2027-debut-trailer",
+   "priority": "minor",
+   "published_sast": "2026-12-03 18:07 SAST",
+   "published_ts": 1796314068.0,
+   "source": "Gematsu",
+   "summary": "Marvel\u2019s Iron Man will launch for PlayStation 5, Xbox Series, and PC in 2027, publisher \u2026",
+   "title": "Marvel\u2019s Iron Man launches in 2027, debut trailer"
   }
  ],
  "seen": {
@@ -164,6 +188,7 @@
   "07f9783739adaf29": 1796115148,
   "0871b418f4c7e3e5": 1796272944,
   "08968e3940a06e59": 1796141513,
+  "08b3776817c0f767": 1796314221,
   "08f97546f975e2fa": 1796115148,
   "0946edc33daa7506": 1796115148,
   "095d4b9a93f819ee": 1796141513,
@@ -824,6 +849,7 @@
   "L0ac21d13428eda1": 1796158749,
   "L0afd54ef0f74828": 1796189114,
   "L0b410e9e89bbf0e": 1796158749,
+  "L0b8140178d7c5ad": 1796314221,
   "L0bc637d93d756fd": 1796240168,
   "L0c3440f768d915f": 1796158853,
   "L0ccd23ccfa1e4a2": 1796281529,
@@ -879,6 +905,7 @@
   "L32920e192030674": 1796272944,
   "L32c35f2473838e8": 1796272944,
   "L32f300015a9033f": 1796158749,
+  "L337534ad422aa61": 1796314221,
   "L33966744854236b": 1796272944,
   "L35e21d72e3f1e8c": 1796158749,
   "L369199533ff4d18": 1796158749,
@@ -1496,6 +1523,7 @@
   "f2143c565dff9d04": 1796199258,
   "f2147fb609b13c4f": 1796115148,
   "f26ef82505160b21": 1796299831,
+  "f279c792eb921ca6": 1796314221,
   "f28d9a018e8e4c06": 1796140893,
   "f316de8383189ecd": 1796158749,
   "f31cf0b51fc954fa": 1796141513,
