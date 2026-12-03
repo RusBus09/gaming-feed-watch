@@ -81,34 +81,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796311049,
- "last_sent": 1796309423,
- "pending": [
-  {
-   "id": "https://news.xbox.com/en-us/?p=228715",
-   "key": "be65c49b5d246ece",
-   "kind": "official",
-   "link": "https://news.xbox.com/en-us/2026/12/03/arc-raiders-game-pass/",
-   "priority": "minor",
-   "published_sast": "2026-12-03 17:00 SAST",
-   "published_ts": 1796310000.0,
-   "source": "Xbox Wire",
-   "summary": "Raiders, your ride Topside has arrived! Starting today, December 3, ARC Raiders is available with XBOX Game Pass on XBOX Series X|S and PC. ARC Raiders is the third-person extraction adventure from Embark Studios. Machines known as ARC have taken over the planet\u2019s surface and\u2026",
-   "title": "ARC Raiders Drops Into XBOX Game Pass on December 3"
-  },
-  {
-   "id": "https://www.gamesindustry.biz/dino-patti-playdeads-lawyers-were-ruthless-bulldogs-and-i-have-a-notebook-full-of-lies-exaggerations-and-attempts-to-confuse-the-judge",
-   "key": "80967fcb677a409a",
-   "kind": "secondary",
-   "link": "https://www.gamesindustry.biz/dino-patti-playdeads-lawyers-were-ruthless-bulldogs-and-i-have-a-notebook-full-of-lies-exaggerations-and-attempts-to-confuse-the-judge",
-   "priority": "minor",
-   "published_sast": "2026-12-03 16:58 SAST",
-   "published_ts": 1796309900.0,
-   "source": "GamesIndustry.biz",
-   "summary": "After three days in court last week, Playdead co-founder Dino Patti shared his account of the IP lawsuit brought against him by co-founder and creative director Arnt Jensen. Read more",
-   "title": "Dino Patti: \"Playdead's lawyers were ruthless bulldogs, and I have a notebook full of lies, exaggerations and attempts to confuse the judge\""
-  }
- ],
+ "last_run": 1796311734,
+ "last_sent": 1796311734,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -281,6 +256,7 @@
   "2a42bdf4d36fb2d0": 1796140893,
   "2a62f8a3ed8ba200": 1796115148,
   "2a8b34efc56922d5": 1796141513,
+  "2b263ecc5edf75ee": 1796311734,
   "2b4b4e2b5d1327f4": 1796141513,
   "2b84a8da36a1023d": 1796158749,
   "2b974d2be08cfcc2": 1796115148,
@@ -1004,6 +980,7 @@
   "Lae9602cbe038b07": 1796158749,
   "Laec849008a95bc6": 1796213733,
   "Laf64d10b77a91f5": 1796223935,
+  "Lafc8a7d8b522017": 1796311734,
   "Lb001d8575963375": 1796305824,
   "Lb192e8a10eca46e": 1796189420,
   "Lb2153219f0bf4f3": 1796160620,
