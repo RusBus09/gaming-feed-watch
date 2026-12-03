@@ -81,7 +81,7 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796321730,
+ "last_run": 1796322030,
  "last_sent": 1796320593,
  "pending": [
   {
@@ -119,6 +119,18 @@
    "source": "Unity Blog",
    "summary": "Free Unity Certified Associate training for aspiring game developers in Nigeria, South Africa and Kenya, from Unity and Google Play. Apply by December 13, 2026.",
    "title": "Unity and Google Play launch free game developer training in Nigeria, South Africa, and Kenya"
+  },
+  {
+   "id": "https://www.nintendolife.com/#article-210031",
+   "key": "cbdc50ad200472fa",
+   "kind": "secondary",
+   "link": "https://www.nintendolife.com/news/2026/12/grave-seasons-physical-release-launches-alongside-the-cutest-roundest-merch",
+   "priority": "minor",
+   "published_sast": "2026-12-03 20:15 SAST",
+   "published_ts": 1796321700.0,
+   "source": "Nintendo Life",
+   "summary": "Chicken balls. The cosy horror farm sim, Grave Seasons , sure has felt like a long time coming, eh? It was delayed last month to its new 9th March 2027 release date, and now, iam8bit has left us wanting it even more with the announcement of its upcoming physical edition and\u2026",
+   "title": "Grave Seasons Physical Release Launches Alongside The Cutest, Roundest Merch"
   }
  ],
  "seen": {
@@ -847,6 +859,7 @@
   "L11a903a7366b2af": 1796238330,
   "L13f4e5b51873f31": 1796189114,
   "L142d6562c4a01cf": 1796229321,
+  "L1511b9d1b7cd522": 1796322030,
   "L1592708918a8d31": 1796189114,
   "L162529d0068e16b": 1796299831,
   "L162bfde321bc4ac": 1796279436,
@@ -1351,6 +1364,7 @@
   "cb30500c7bdedb21": 1796115148,
   "cb448f8dfc866368": 1796115148,
   "cb86944b4642fabb": 1796199258,
+  "cbdc50ad200472fa": 1796322030,
   "cc36d9c6367ab310": 1796158749,
   "cc392bddbbacdba1": 1796115148,
   "cc3e07609b7a26bf": 1796288881,
