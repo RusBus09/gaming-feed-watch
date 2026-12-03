@@ -81,9 +81,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796289925,
+ "last_run": 1796290235,
  "last_sent": 1796288881,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://licensing.biz/?p=255148",
+   "key": "493863f49588ddcc",
+   "kind": "secondary",
+   "link": "https://licensing.biz/hasbro-announces-film-inspired-voltron-collectibles/",
+   "priority": "minor",
+   "published_sast": "2026-12-03 11:25 SAST",
+   "published_ts": 1796289957.0,
+   "source": "Licensing.biz",
+   "summary": "Hasbro\u2019s Voltron collectibles line-up captures the film\u2019s action-packed sequences and is available to pre-order now on Amazon. In collaboration with Amazon MGM Studios, Hasbro has unveiled new collectibles inspired by the upcoming live-action Voltron film, streaming globally on\u2026",
+   "title": "Hasbro announces film-inspired Voltron collectibles"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -372,6 +385,7 @@
   "48b70ab601553788": 1796115148,
   "48ca6b619aaf39f5": 1796115148,
   "48d2a729669f17b9": 1796115148,
+  "493863f49588ddcc": 1796290235,
   "49792013473b6305": 1796115148,
   "49d6bc0aeefeab21": 1796158749,
   "4a0e2e51b71f51b4": 1796115148,
@@ -751,6 +765,7 @@
   "L21ad8f25a0ee683": 1796158749,
   "L21ef70611f48be2": 1796189114,
   "L22383b6ebf4ce35": 1796158749,
+  "L225f02568c02d49": 1796290235,
   "L23fd6148704139b": 1796189114,
   "L24416d2f30db07b": 1796189114,
   "L24a476355ea5205": 1796229040,
