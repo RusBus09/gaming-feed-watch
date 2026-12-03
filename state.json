@@ -81,9 +81,21 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796298323,
+ "last_run": 1796298633,
  "last_sent": 1796293830,
  "pending": [
+  {
+   "id": "https://www.pocketgamer.biz/twitch-ceo-dan-clancy-to-step-down-after-nearly-four-years/",
+   "key": "0725f94c341b65f8",
+   "kind": "secondary",
+   "link": "https://www.pocketgamer.biz/twitch-ceo-dan-clancy-to-step-down-after-nearly-four-years/",
+   "priority": "minor",
+   "published_sast": "2026-12-03 13:10 SAST",
+   "published_ts": 1796296200.0,
+   "source": "PocketGamer.biz",
+   "summary": "Twitch CEO Dan Clancy has announced he will step down from his role after nearly four years in charge of the livestreaming platform and seven years at the company. Clancy shared the news in a blog post addressed to the Twitch community, saying he would remain CEO until his\u2026",
+   "title": "Twitch CEO Dan Clancy to step down after nearly four years"
+  },
   {
    "id": "https://www.gamesindustry.biz/does-ai-cloning-mean-the-end-of-simple-games-opinion",
    "key": "7d30b67dabb685cd",
@@ -134,6 +146,7 @@
   "067369a6400d784b": 1796272944,
   "06af9fba910f0e55": 1796158749,
   "06ba46a1a4dfed03": 1796115148,
+  "0725f94c341b65f8": 1796298633,
   "076a025977d26ea6": 1796115148,
   "07f9783739adaf29": 1796115148,
   "0871b418f4c7e3e5": 1796272944,
@@ -959,6 +972,7 @@
   "Lcb4e21693d08079": 1796234724,
   "Lccc393837954ebe": 1796209848,
   "Lcf0a53b768bbb60": 1796158749,
+  "Lcf314850505d219": 1796298633,
   "Lcf595a66d6cd58a": 1796189114,
   "Ld05dadd86b332b6": 1796204124,
   "Ld0ca606b6df5e7a": 1796222123,
