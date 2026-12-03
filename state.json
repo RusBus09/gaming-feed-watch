@@ -81,7 +81,7 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796303726,
+ "last_run": 1796304187,
  "last_sent": 1796303182,
  "pending": [
   {
@@ -107,6 +107,18 @@
    "source": "PocketGamer.biz",
    "summary": "Miniclip CEO Saad Choudri will speak at Pocket Gamer Connects London in January, adding another luminary to our star-studded roster of speakers. Since becoming CEO in late 2021, Choudri has taken Miniclip beyond mobile into PC, console and hybrid casual games, and led major\u2026",
    "title": "Miniclip CEO Saad Choudri confirmed for PGC London"
+  },
+  {
+   "id": "https://www.pocketgamer.biz/angry-birds-expands-to-fortnite-roblox-and-more-ahead-of-third-movie/",
+   "key": "ff35475f02f1e7a5",
+   "kind": "secondary",
+   "link": "https://www.pocketgamer.biz/angry-birds-expands-to-fortnite-roblox-and-more-ahead-of-third-movie/",
+   "priority": "minor",
+   "published_sast": "2026-12-03 14:23 SAST",
+   "published_ts": 1796300580.0,
+   "source": "PocketGamer.biz",
+   "summary": "Rovio Entertainment is bringing Angry Birds to more games platforms with new experiences planned for Fortnite, Roblox, Nex Playground and Imagine Island. The move comes as the franchise prepares for the release of its third movie, which is set to hit theatres on December 23rd\u2026",
+   "title": "Angry Birds expands to Fortnite, Roblox and more ahead of third movie"
   }
  ],
  "seen": {
@@ -954,6 +966,7 @@
   "L9b9cc8eb02cb374": 1796303182,
   "L9e1fb038ff449de": 1796272944,
   "L9e3f37293507f97": 1796238625,
+  "L9e93390eb342074": 1796304187,
   "L9eb43a99ef0c92c": 1796158749,
   "L9f7d545619defc0": 1796228134,
   "La08a45f76494355": 1796299831,
@@ -1457,6 +1470,7 @@
   "fec00ceed2bf43ec": 1796115148,
   "fee63a7da734e527": 1796115148,
   "feff834463fe50f4": 1796115148,
+  "ff35475f02f1e7a5": 1796304187,
   "ff574ea67a934c7b": 1796115148,
   "ff645f7f04094d67": 1796140893,
   "fff25420973a3421": 1796141513
