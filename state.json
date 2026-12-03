@@ -81,58 +81,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796322030,
- "last_sent": 1796320593,
- "pending": [
-  {
-   "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/",
-   "key": "a580fc561fa8c689",
-   "kind": "official",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/",
-   "priority": "minor",
-   "published_sast": "2026-12-03 20:00 SAST",
-   "published_ts": 1796320800.0,
-   "source": "Google AI (Keyword)",
-   "summary": "Mid-conversation instruction and tool changes preview",
-   "title": "Introducing mid-conversation instructions in the Gemini API"
-  },
-  {
-   "id": "https://openai.com/index/how-we-measure-alignment",
-   "key": "72873dfee58ae6b2",
-   "kind": "official",
-   "link": "https://openai.com/index/how-we-measure-alignment",
-   "priority": "minor",
-   "published_sast": "2026-12-03 14:00 SAST",
-   "published_ts": 1796299200.0,
-   "source": "OpenAI News",
-   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-   "title": "How we measure alignment"
-  },
-  {
-   "id": "https://unity.com/blog/google-play-unity-program",
-   "key": "eb2603e2b4286c5a",
-   "kind": "official",
-   "link": "https://unity.com/blog/google-play-unity-program",
-   "priority": "minor",
-   "published_sast": "2026-12-03 02:00 SAST",
-   "published_ts": 1796256000.0,
-   "source": "Unity Blog",
-   "summary": "Free Unity Certified Associate training for aspiring game developers in Nigeria, South Africa and Kenya, from Unity and Google Play. Apply by December 13, 2026.",
-   "title": "Unity and Google Play launch free game developer training in Nigeria, South Africa, and Kenya"
-  },
-  {
-   "id": "https://www.nintendolife.com/#article-210031",
-   "key": "cbdc50ad200472fa",
-   "kind": "secondary",
-   "link": "https://www.nintendolife.com/news/2026/12/grave-seasons-physical-release-launches-alongside-the-cutest-roundest-merch",
-   "priority": "minor",
-   "published_sast": "2026-12-03 20:15 SAST",
-   "published_ts": 1796321700.0,
-   "source": "Nintendo Life",
-   "summary": "Chicken balls. The cosy horror farm sim, Grave Seasons , sure has felt like a long time coming, eh? It was delayed last month to its new 9th March 2027 release date, and now, iam8bit has left us wanting it even more with the announcement of its upcoming physical edition and\u2026",
-   "title": "Grave Seasons Physical Release Launches Alongside The Cutest, Roundest Merch"
-  }
- ],
+ "last_run": 1796322427,
+ "last_sent": 1796322427,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -455,6 +406,7 @@
   "48ca6b619aaf39f5": 1796115148,
   "48d2a729669f17b9": 1796115148,
   "493863f49588ddcc": 1796290235,
+  "49533aedd4cc013d": 1796322427,
   "49792013473b6305": 1796115148,
   "49d6bc0aeefeab21": 1796158749,
   "4a0e2e51b71f51b4": 1796115148,
@@ -904,6 +856,7 @@
   "L33966744854236b": 1796272944,
   "L35e21d72e3f1e8c": 1796158749,
   "L369199533ff4d18": 1796158749,
+  "L36c7f1e7a273fa4": 1796322427,
   "L37a195ebfe2cccc": 1796300429,
   "L3897c1144ca2cdd": 1796158749,
   "L39662aff39c85ae": 1796158749,
