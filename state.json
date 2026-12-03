@@ -81,9 +81,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796287522,
+ "last_run": 1796287827,
  "last_sent": 1796286694,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.gamesindustry.biz/twitch-ceo-dan-clancy-steps-down-wants-time-to-explore-other-ventures",
+   "key": "d3e31dc6e433d5c4",
+   "kind": "secondary",
+   "link": "https://www.gamesindustry.biz/twitch-ceo-dan-clancy-steps-down-wants-time-to-explore-other-ventures",
+   "priority": "minor",
+   "published_sast": "2026-12-03 10:46 SAST",
+   "published_ts": 1796287590.0,
+   "source": "GamesIndustry.biz",
+   "summary": "Dan Clancy is stepping down as Twitch CEO three years after succeeding company co-founder Emmett Shear . Read more",
+   "title": "Twitch CEO Dan Clancy steps down, wants \"time to explore\" other ventures"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -924,6 +937,7 @@
   "Ld2997beb392effd": 1796158853,
   "Ld29c770a3f0d886": 1796158749,
   "Ld477ee79a8a9d96": 1796272944,
+  "Ldb5df2a372e56d0": 1796287827,
   "Ldd9749d3d6c618a": 1796227733,
   "Ldf7978377c0c98a": 1796158749,
   "Ldf801e41470e63d": 1796240168,
@@ -1177,6 +1191,7 @@
   "d36abb53f64c2cb2": 1796115148,
   "d3789743e564eb54": 1796115148,
   "d38bdd13292e87a8": 1796115148,
+  "d3e31dc6e433d5c4": 1796287827,
   "d47da3265ca913ae": 1796141513,
   "d488aa16dd26859f": 1796115148,
   "d48f27469d7e3fb4": 1796272944,
