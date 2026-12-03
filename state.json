@@ -81,9 +81,34 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796295329,
+ "last_run": 1796295627,
  "last_sent": 1796293830,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.gamesindustry.biz/does-ai-cloning-mean-the-end-of-simple-games-opinion",
+   "key": "7d30b67dabb685cd",
+   "kind": "secondary",
+   "link": "https://www.gamesindustry.biz/does-ai-cloning-mean-the-end-of-simple-games-opinion",
+   "priority": "minor",
+   "published_sast": "2026-12-03 13:00 SAST",
+   "published_ts": 1796295600.0,
+   "source": "GamesIndustry.biz",
+   "summary": "Indie games have been disrupted. The discussion is raging about how AI cloning is changing the way these games are marketed and launched . Read more",
+   "title": "Does AI cloning mean the end of simple games? | Opinion"
+  },
+  {
+   "id": "https://www.pocketgamer.biz/exel-by-merak-opens-applications-for-fourth-gaming-accelerator-cohort/",
+   "key": "78f806d7e2630e5c",
+   "kind": "secondary",
+   "link": "https://www.pocketgamer.biz/exel-by-merak-opens-applications-for-fourth-gaming-accelerator-cohort/",
+   "priority": "minor",
+   "published_sast": "2026-12-03 12:39 SAST",
+   "published_ts": 1796294340.0,
+   "source": "PocketGamer.biz",
+   "summary": "Saudi-based gaming accelerator Exel by Merak has opened applications for its fourth cohort just days after 21 startups graduated from its third. Applications close on December 31st, and selected startups can receive up to $150,000 in cash investment and $150,000 in strategic\u2026",
+   "title": "Exel by Merak opens applications for fourth gaming accelerator cohort"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -561,6 +586,7 @@
   "7822edb9c869f241": 1796115148,
   "782c070a391e7a20": 1796115148,
   "78c87bd6956f8da0": 1796189114,
+  "78f806d7e2630e5c": 1796295627,
   "791f07ba43dd6a06": 1796115148,
   "7944e14ad38d5a09": 1796199258,
   "79698da1ad9138a5": 1796158749,
@@ -583,6 +609,7 @@
   "7cef8c8f218fa6c0": 1796115148,
   "7cf6f0b0c0f7c101": 1796115148,
   "7d24ec5de8554ff0": 1796115148,
+  "7d30b67dabb685cd": 1796295627,
   "7dafde9bee6e4f72": 1796115148,
   "7dbfe064790b26a4": 1796230834,
   "7dd526041768cacc": 1796115148,
@@ -926,6 +953,7 @@
   "Lc70ec4733d79bd8": 1796238330,
   "Lc775b7f3fcc09f7": 1796199258,
   "Lc7843323e8c3d1c": 1796220328,
+  "Lc9097dba8c0254a": 1796295627,
   "Lcb3a3f7139be7c2": 1796199258,
   "Lcb4ae5c83a985e5": 1796272944,
   "Lcb4e21693d08079": 1796234724,
@@ -937,6 +965,7 @@
   "Ld1e5c84e59e957f": 1796158749,
   "Ld2997beb392effd": 1796158853,
   "Ld29c770a3f0d886": 1796158749,
+  "Ld36747ff3722d78": 1796295627,
   "Ld477ee79a8a9d96": 1796272944,
   "Ldb5df2a372e56d0": 1796287827,
   "Ldd9749d3d6c618a": 1796227733,
