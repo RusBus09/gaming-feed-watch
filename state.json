@@ -81,22 +81,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796324164,
- "last_sent": 1796322427,
- "pending": [
-  {
-   "id": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort",
-   "key": "1f2799eb368d8da2",
-   "kind": "secondary",
-   "link": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort",
-   "priority": "minor",
-   "published_sast": "2026-12-03 17:55 SAST",
-   "published_ts": 1796313313.0,
-   "source": "Game Developer",
-   "summary": "Google's new 'experimental game creation tool,' called Pillowfort, is pitched as allowing developers to 'shape a playable 2D or 3D game within minutes.'",
-   "title": "Ustwo Games among first studios to make games with Google's new AI game dev tool"
-  }
- ],
+ "last_run": 1796324431,
+ "last_sent": 1796324431,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -932,6 +919,7 @@
   "L61bdca77e27bf8a": 1796272944,
   "L622a06fa28d8091": 1796227733,
   "L62342d2b06b2d58": 1796213733,
+  "L62820b412c1173c": 1796324431,
   "L63c1a6bc3418100": 1796158749,
   "L63f53dd3e2db254": 1796299831,
   "L64cff47a11cc6ef": 1796224232,
@@ -1275,6 +1263,7 @@
   "bcc598f3dfe8e3b6": 1796229040,
   "bd450485bd494d1c": 1796115148,
   "bd54daf9f81bd740": 1796115148,
+  "bd9795ddfcb8f124": 1796324431,
   "bde392fbcb247212": 1796115148,
   "be0d4a25f598937c": 1796115148,
   "be59b7cc9630555f": 1796140893,
