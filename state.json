@@ -1,7 +1,7 @@
 {
  "big_wakes": {
   "2026-12-02": 3,
-  "2026-12-03": 7
+  "2026-12-03": 8
  },
  "initialized": [
   "https://store.steampowered.com/feeds/news.xml",
@@ -81,22 +81,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796318266,
- "last_sent": 1796317237,
- "pending": [
-  {
-   "id": "https://www.gematsu.com/?p=1090629",
-   "key": "9f30c62963a43e64",
-   "kind": "secondary",
-   "link": "https://www.gematsu.com/2026/12/europa-coming-to-ps5-xbox-series",
-   "priority": "minor",
-   "published_sast": "2026-12-03 19:05 SAST",
-   "published_ts": 1796317557.0,
-   "source": "Gematsu",
-   "summary": "Publishers Future Friends Games and Seashell Studio, and developer Helder Pinto will release adventure game \u2026",
-   "title": "Europa coming to PS5, Xbox Series"
-  }
- ],
+ "last_run": 1796318612,
+ "last_sent": 1796318612,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -301,6 +288,7 @@
   "2ff7a9d9a6d87b80": 1796140893,
   "30086bd178a730ae": 1796141513,
   "30949c7cf2f4cbad": 1796141513,
+  "309d40fff08fc82a": 1796318612,
   "3245bcdc364b0565": 1796115148,
   "3271d2c293c331e5": 1796230834,
   "32b5b865b953847e": 1796218568,
@@ -748,6 +736,7 @@
   "97448f7ceeeb6c89": 1796158749,
   "9757346e6398f8a8": 1796308511,
   "97dbfdfad05e6b4c": 1796314528,
+  "988a469bb59a5231": 1796318612,
   "9952365c957861ad": 1796234724,
   "99981ef9d437d33b": 1796141513,
   "99dd94a870ed16d7": 1796115148,
@@ -939,6 +928,7 @@
   "L7983034b5998380": 1796199258,
   "L7a06834cd28ce19": 1796230834,
   "L7ac3b9b814c50b1": 1796158749,
+  "L7b3945acfe096ba": 1796318612,
   "L7ba18e944499da7": 1796299831,
   "L7d77beb0e8aa61b": 1796272944,
   "L7d7eb34023adc4e": 1796313930,
@@ -1037,6 +1027,7 @@
   "Lb7fa0d02475c196": 1796158749,
   "Lb977f57d3763a1d": 1796300724,
   "Lba3f49c2976cdc9": 1796317646,
+  "Lbb287fbc0878b6a": 1796318612,
   "Lbbca05154a6fe4d": 1796313930,
   "Lbc03e88ddc9c60d": 1796158749,
   "Lbc4d7480165cdda": 1796189114,
