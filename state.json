@@ -81,9 +81,34 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796315425,
+ "last_run": 1796315737,
  "last_sent": 1796315131,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.gamedeveloper.com/console/xbox-outlines-new-developer-initiatives-including-an-overhauled-review-process",
+   "key": "af55e9bac76c2079",
+   "kind": "secondary",
+   "link": "https://www.gamedeveloper.com/console/xbox-outlines-new-developer-initiatives-including-an-overhauled-review-process",
+   "priority": "minor",
+   "published_sast": "2026-12-03 18:33 SAST",
+   "published_ts": 1796315609.0,
+   "source": "Game Developer",
+   "summary": "Xbox is making changes to its developer pipeline that promises major technical and logistical improvements.",
+   "title": "Xbox outlines new developer initiatives, including an overhauled review process"
+  },
+  {
+   "id": "https://www.nintendolife.com/#article-209966",
+   "key": "20d8070f48d5153c",
+   "kind": "secondary",
+   "link": "https://www.nintendolife.com/news/2026/12/nearly-50-games-are-coming-to-switch-eshop-this-week-north-america",
+   "priority": "minor",
+   "published_sast": "2026-12-03 18:30 SAST",
+   "published_ts": 1796315400.0,
+   "source": "Nintendo Life",
+   "summary": "Of Mice and Monsters. It's time for North America's Nintendo Download update and our Switch eShop round-up for December 3rd . Xenoblade Chronicles 3 's Switch 2 Edition marks Nintendo's final physical release of the year, and it looks to be worth the upgrade . Elsewhere, Mouse\u2026",
+   "title": "Nearly 50 Games Are Coming To Switch eShop This Week (North America)"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -231,6 +256,7 @@
   "209727060a07efca": 1796288881,
   "20b84fe0663185b6": 1796115148,
   "20ca0cfe71390509": 1796115148,
+  "20d8070f48d5153c": 1796315737,
   "21519cc923229d08": 1796141513,
   "217c62210612661d": 1796158749,
   "218d8864c74bce15": 1796141513,
@@ -944,6 +970,7 @@
   "L8da575ec893de4f": 1796272944,
   "L8e7117b3e438ceb": 1796272944,
   "L8ea91f5f15949e7": 1796299831,
+  "L8f0474bad30bc38": 1796315737,
   "L8faebbe2a7da701": 1796199258,
   "L908f393e74c02db": 1796199258,
   "L91992ed9f82d746": 1796189114,
@@ -1028,6 +1055,7 @@
   "Lc45cba7143ef2ad": 1796308511,
   "Lc48d93cb27e5f26": 1796313930,
   "Lc5b13f914dd2e66": 1796158749,
+  "Lc5eb892076f73ef": 1796315737,
   "Lc70ec4733d79bd8": 1796238330,
   "Lc775b7f3fcc09f7": 1796199258,
   "Lc7843323e8c3d1c": 1796220328,
@@ -1168,6 +1196,7 @@
   "ad1a32011f408e30": 1796115148,
   "ae5251ef1471bf00": 1796115148,
   "aeb7f7a6a2eeb5f4": 1796272944,
+  "af55e9bac76c2079": 1796315737,
   "af637c37c7f3941f": 1796227733,
   "af70c76988bf704c": 1796158749,
   "afbdd4bafee65403": 1796115148,
