@@ -81,9 +81,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796300127,
+ "last_run": 1796300429,
  "last_sent": 1796300127,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.pocketgamer.biz/candy-crush-saga-crosses-15bn-in-lifetime-in-app-revenue/",
+   "key": "c5412e6258cee4a4",
+   "kind": "secondary",
+   "link": "https://www.pocketgamer.biz/candy-crush-saga-crosses-15bn-in-lifetime-in-app-revenue/",
+   "priority": "minor",
+   "published_sast": "2026-12-03 13:39 SAST",
+   "published_ts": 1796297940.0,
+   "source": "PocketGamer.biz",
+   "summary": "Candy Crush Saga has generated an estimated $15 billion in lifetime gross in-app purchase revenue on the App Store and Google Play. That's according to estimates by market intelligence firm Sensor Tower, with lead gaming insights analyst Sam Aune revealing that the title\u2026",
+   "title": "Candy Crush Saga crosses $15bn in lifetime in-app revenue"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -800,6 +813,7 @@
   "L33966744854236b": 1796272944,
   "L35e21d72e3f1e8c": 1796158749,
   "L369199533ff4d18": 1796158749,
+  "L37a195ebfe2cccc": 1796300429,
   "L3897c1144ca2cdd": 1796158749,
   "L39662aff39c85ae": 1796158749,
   "L39c5aa0c0843bc0": 1796158749,
@@ -1171,6 +1185,7 @@
   "c47b874cd143501a": 1796115148,
   "c495aaa7d6ca24b0": 1796220049,
   "c5252dc608a3068e": 1796115148,
+  "c5412e6258cee4a4": 1796300429,
   "c564fd2ce2a1493a": 1796115148,
   "c56b0c68088a0880": 1796115148,
   "c5c7a0e704e1ba3d": 1796141513,
