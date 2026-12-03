@@ -81,9 +81,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796303182,
+ "last_run": 1796303422,
  "last_sent": 1796303182,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.pocketgamer.biz/miniclip-ceo-saad-choudri-confirmed-for-pgc-london/",
+   "key": "dea2e91cadd90d1b",
+   "kind": "secondary",
+   "link": "https://www.pocketgamer.biz/miniclip-ceo-saad-choudri-confirmed-for-pgc-london/",
+   "priority": "minor",
+   "published_sast": "2026-12-03 15:03 SAST",
+   "published_ts": 1796302980.0,
+   "source": "PocketGamer.biz",
+   "summary": "Miniclip CEO Saad Choudri will speak at Pocket Gamer Connects London in January, adding another luminary to our star-studded roster of speakers. Since becoming CEO in late 2021, Choudri has taken Miniclip beyond mobile into PC, console and hybrid casual games, and led major\u2026",
+   "title": "Miniclip CEO Saad Choudri confirmed for PGC London"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -830,6 +843,7 @@
   "L4c2f3d837df99e5": 1796158749,
   "L4d6631905084aae": 1796276722,
   "L4d8faee0eff4604": 1796158749,
+  "L4ec2f98c54169f8": 1796303422,
   "L5003e768eed33ae": 1796158749,
   "L50123688099b85a": 1796158749,
   "L5048f3e91f2982b": 1796201823,
@@ -1294,6 +1308,7 @@
   "dd9f6ecdd20c4b81": 1796115148,
   "de4c45ce80e2156d": 1796115148,
   "de60091b09b86447": 1796115148,
+  "dea2e91cadd90d1b": 1796303422,
   "decc54c2047fe4a8": 1796141513,
   "ded488ee57d302c3": 1796115148,
   "ded8dba2170c823d": 1796272944,
