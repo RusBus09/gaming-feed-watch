@@ -1,7 +1,7 @@
 {
  "big_wakes": {
   "2026-12-02": 3,
-  "2026-12-03": 3
+  "2026-12-03": 4
  },
  "initialized": [
   "https://store.steampowered.com/feeds/news.xml",
@@ -81,46 +81,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796301744,
- "last_sent": 1796300127,
- "pending": [
-  {
-   "id": "https://www.pocketgamer.biz/candy-crush-saga-crosses-15bn-in-lifetime-in-app-revenue/",
-   "key": "c5412e6258cee4a4",
-   "kind": "secondary",
-   "link": "https://www.pocketgamer.biz/candy-crush-saga-crosses-15bn-in-lifetime-in-app-revenue/",
-   "priority": "minor",
-   "published_sast": "2026-12-03 13:39 SAST",
-   "published_ts": 1796297940.0,
-   "source": "PocketGamer.biz",
-   "summary": "Candy Crush Saga has generated an estimated $15 billion in lifetime gross in-app purchase revenue on the App Store and Google Play. That's according to estimates by market intelligence firm Sensor Tower, with lead gaming insights analyst Sam Aune revealing that the title\u2026",
-   "title": "Candy Crush Saga crosses $15bn in lifetime in-app revenue"
-  },
-  {
-   "id": "https://www.gematsu.com/?p=1090527",
-   "key": "96225e348c630f99",
-   "kind": "secondary",
-   "link": "https://www.gematsu.com/2026/12/fate-extra-record-characters-trailer-leo-faction",
-   "priority": "minor",
-   "published_sast": "2026-12-03 13:05 SAST",
-   "published_ts": 1796295945.0,
-   "source": "Gematsu",
-   "summary": "Publisher Aniplex and developers Meteorise and TYPE-MOON have released a new trailer for Fate/EXTRA Record, \u2026",
-   "title": "Fate/EXTRA Record characters trailer \u2013 Leo Faction"
-  },
-  {
-   "id": "https://www.gematsu.com/?p=1090390",
-   "key": "9260934e5ec49255",
-   "kind": "secondary",
-   "link": "https://www.gematsu.com/2026/12/playstation-partner-awards-2026-japan-asia-winners-announced",
-   "priority": "minor",
-   "published_sast": "2026-12-03 12:05 SAST",
-   "published_ts": 1796292348.0,
-   "source": "Gematsu",
-   "summary": "Sony Interactive Entertainment Japan Asia has announced the winners of PlayStation Partner Awards 2026 Japan \u2026",
-   "title": "PlayStation Partner Awards 2026 Japan Asia winners announced"
-  }
- ],
+ "last_run": 1796303182,
+ "last_sent": 1796303182,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -373,6 +336,7 @@
   "4053ad3cf8a15620": 1796115148,
   "4060e3cdfec02674": 1796115148,
   "40755ed1268371f8": 1796115148,
+  "40ac3fc972a5b0a6": 1796303182,
   "40d1543476d95edc": 1796115148,
   "40e6bd3b609b588f": 1796115148,
   "40f3b5fc9d528919": 1796141513,
@@ -380,6 +344,7 @@
   "4134d36d53a505b0": 1796115148,
   "41708fdbd1dc3c75": 1796199258,
   "4175eada6a946197": 1796115148,
+  "41dda29a70158bd3": 1796303182,
   "41e654fc5b7b76f6": 1796272944,
   "41f5356cc9e963f9": 1796115148,
   "426a63d02fbfe910": 1796115148,
@@ -425,6 +390,7 @@
   "49d6bc0aeefeab21": 1796158749,
   "4a0e2e51b71f51b4": 1796115148,
   "4a330c2449fe7fb1": 1796199258,
+  "4a42e4d9bf8b47b4": 1796303182,
   "4b1591a49798efcc": 1796115148,
   "4b61c7ea6481fd5a": 1796115148,
   "4bd95aa2eb91f9a0": 1796115148,
@@ -941,6 +907,7 @@
   "L91fae2cb0a63160": 1796189114,
   "L93a316281070b3a": 1796158749,
   "L93f836c1340b128": 1796189114,
+  "L9408e5e6b920ee7": 1796303182,
   "L942f84bdf02473a": 1796199258,
   "L9481c9bad7bc522": 1796158749,
   "L94e1925493f4c6d": 1796272944,
@@ -956,6 +923,7 @@
   "L99aed25c35676b2": 1796217050,
   "L99e62615e9a070d": 1796158749,
   "L9ab0095babc75cb": 1796199258,
+  "L9b9cc8eb02cb374": 1796303182,
   "L9e1fb038ff449de": 1796272944,
   "L9e3f37293507f97": 1796238625,
   "L9eb43a99ef0c92c": 1796158749,
@@ -990,6 +958,7 @@
   "Lb4f3ea3ffc8ad31": 1796299831,
   "Lb523de3dc7ad008": 1796233118,
   "Lb56a9e8d841aa36": 1796221529,
+  "Lb661ee82f8443b2": 1796303182,
   "Lb7fa0d02475c196": 1796158749,
   "Lb977f57d3763a1d": 1796300724,
   "Lbc03e88ddc9c60d": 1796158749,
