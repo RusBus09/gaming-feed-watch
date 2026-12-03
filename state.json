@@ -81,7 +81,7 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796314221,
+ "last_run": 1796314528,
  "last_sent": 1796313433,
  "pending": [
   {
@@ -95,6 +95,18 @@
    "source": "Battlefield 6 (Steam)",
    "summary": "Hey everyone, Our final phase for Season 5 goes live on December 8 with Frozen Aces. Before we wrap up the year, we are rolling out the community-driven map updates for Blackwell Fields and New Sobek City, linking Vegas Strip and Area 51 in a new Operations experience, bringing\u2026",
    "title": "Battlefield 6 - Community Update - Snow Hits the Strip"
+  },
+  {
+   "id": "https://blogs.nvidia.com/?p=100431",
+   "key": "65e792bc5cba63ae",
+   "kind": "official",
+   "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+   "priority": "minor",
+   "published_sast": "2026-12-03 18:00 SAST",
+   "published_ts": 1796313633.0,
+   "source": "NVIDIA Blog",
+   "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA\u2019s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC\u2026",
+   "title": "NVIDIA\u2019s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench"
   },
   {
    "id": "https://store.steampowered.com/news/app/3065800/view/710041502255942318",
@@ -131,6 +143,18 @@
    "source": "Unreal Engine (Epic Games)",
    "summary": "Small teams are reaching Fortnite\u2019s audience of millions of connected players with tools you already use. Here\u2019s what\u2019s changed in UEFN, and how it sets you up for Unreal Engine 6.",
    "title": "UEFN for Unreal Engine developers: your UE skills, a whole new audience"
+  },
+  {
+   "id": "https://www.gamesindustry.biz/media-publisher-future-says-its-gaming-brands-are-in-transition-as-it-posts-202m-loss",
+   "key": "97dbfdfad05e6b4c",
+   "kind": "secondary",
+   "link": "https://www.gamesindustry.biz/media-publisher-future-says-its-gaming-brands-are-in-transition-as-it-posts-202m-loss",
+   "priority": "minor",
+   "published_sast": "2026-12-03 18:11 SAST",
+   "published_ts": 1796314280.0,
+   "source": "GamesIndustry.biz",
+   "summary": "Future PLC, the publisher of PC Gamer, GamesRadar+, Edge and Retro Gamer, has classified those brands as \"in transition\" as it announced a \u00a3202.2m loss in its full-year results and divested its B2B business. It highlighted PC Gamer as an exemplar of its updated strategy of\u2026",
+   "title": "Media publisher Future says its gaming brands are \"in transition\" as it posts \u00a3202m loss"
   },
   {
    "id": "https://www.pocketgamer.biz/chris-evans-and-scarlett-johansson-reunite-for-new-monopoly-go-campaign/",
@@ -592,6 +616,7 @@
   "649bf4280893853c": 1796141513,
   "64a5a8f4b8bf37cd": 1796272944,
   "65ba88042dfca2af": 1796141513,
+  "65e792bc5cba63ae": 1796314528,
   "663dc6409d0f0ed6": 1796140893,
   "669430e170a25d86": 1796115148,
   "66ab6bedecd5cf09": 1796160620,
@@ -803,6 +828,7 @@
   "971f51a97366a74e": 1796115148,
   "97448f7ceeeb6c89": 1796158749,
   "9757346e6398f8a8": 1796308511,
+  "97dbfdfad05e6b4c": 1796314528,
   "9952365c957861ad": 1796234724,
   "99981ef9d437d33b": 1796141513,
   "99dd94a870ed16d7": 1796115148,
@@ -843,6 +869,7 @@
   "L03e95faec302ff6": 1796158749,
   "L04d0013221aae4e": 1796158749,
   "L081ec4194aaea72": 1796221082,
+  "L089844061e017c9": 1796314528,
   "L089aa4874a185ea": 1796158749,
   "L0979c51ed630e77": 1796313433,
   "L097fa5086c90859": 1796158749,
@@ -1030,6 +1057,7 @@
   "L97eeb16efc6f3bb": 1796272944,
   "L980f5a5347002d7": 1796158749,
   "L982fc4e840eff8e": 1796272944,
+  "L9852c33a8eb3a30": 1796314528,
   "L98b88abc846bd48": 1796288881,
   "L98d880f31650c4b": 1796199258,
   "L992a0836f1b0412": 1796227733,
