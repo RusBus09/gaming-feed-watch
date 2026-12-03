@@ -81,22 +81,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796325921,
- "last_sent": 1796324431,
- "pending": [
-  {
-   "id": "https://openai.com/business/customer-stories/pillsbury",
-   "key": "d34f5b03a027377e",
-   "kind": "official",
-   "link": "https://openai.com/business/customer-stories/pillsbury",
-   "priority": "minor",
-   "published_sast": "2026-12-03 10:00 SAST",
-   "published_ts": 1796284800.0,
-   "source": "OpenAI News",
-   "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm\u2019s prior work while keeping legal judgment in their hands.",
-   "title": "Pillsbury is rethinking access to its collective legal knowledge"
-  }
- ],
+ "last_run": 1796326223,
+ "last_sent": 1796326223,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -793,6 +780,7 @@
   "9f9788309a6e5379": 1796115148,
   "9ffb75edaf1be604": 1796238330,
   "L00974c847642968": 1796230834,
+  "L015494f31140d08": 1796326223,
   "L03760993d0e367e": 1796158749,
   "L038349ef49672a7": 1796158749,
   "L03e95faec302ff6": 1796158749,
@@ -1332,6 +1320,7 @@
   "ca9720b7503503c8": 1796115148,
   "ca9882d064cb882e": 1796115148,
   "cab1b5a1803fce30": 1796313930,
+  "cb0285e4a775b59d": 1796326223,
   "cb2b12ce2c743d51": 1796115148,
   "cb30500c7bdedb21": 1796115148,
   "cb448f8dfc866368": 1796115148,
