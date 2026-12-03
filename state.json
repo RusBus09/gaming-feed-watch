@@ -81,9 +81,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796276429,
+ "last_run": 1796276722,
  "last_sent": 1796275824,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://cardlines.com/?p=370519",
+   "key": "c5d7bcc6e0fff13c",
+   "kind": "secondary",
+   "link": "https://cardlines.com/sealed-1st-edition-pokemon-base-set-booster-box-sells-for-record-1-17-million/",
+   "priority": "minor",
+   "published_sast": "2026-12-03 04:55 SAST",
+   "published_ts": 1796266500.0,
+   "source": "Cardlines (TCG and collectibles industry)",
+   "summary": "A sealed 1999 1st Edition Pok\u00e9mon Base Set booster box sold for $1.17 million at Goldin, setting a new record for sealed Pok\u00e9mon products.The post Sealed 1st Edition Pok\u00e9mon Base Set Booster Box Sells For Record $1.17 Million appeared first on Cardlines",
+   "title": "Sealed 1st Edition Pok\u00e9mon Base Set Booster Box Sells For Record $1.17 Million"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -785,6 +798,7 @@
   "L4a635802960ad79": 1796204124,
   "L4b36df9a5638712": 1796216608,
   "L4c2f3d837df99e5": 1796158749,
+  "L4d6631905084aae": 1796276722,
   "L4d8faee0eff4604": 1796158749,
   "L5003e768eed33ae": 1796158749,
   "L50123688099b85a": 1796158749,
@@ -1104,6 +1118,7 @@
   "c564fd2ce2a1493a": 1796115148,
   "c56b0c68088a0880": 1796115148,
   "c5c7a0e704e1ba3d": 1796141513,
+  "c5d7bcc6e0fff13c": 1796276722,
   "c68198a75deef272": 1796213733,
   "c6aaa99dba2297fd": 1796115148,
   "c6c4c0164baf3269": 1796115148,
