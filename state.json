@@ -81,7 +81,7 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796308822,
+ "last_run": 1796309202,
  "last_sent": 1796308511,
  "pending": [
   {
@@ -95,6 +95,18 @@
    "source": "OpenAI News",
    "summary": "NightFalcon combines Intuit\u2019s business context with OpenAI\u2019s cyber capabilities to automate investigations and guide remediation.",
    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows"
+  },
+  {
+   "id": "https://unity.com/blog/greak-2-unity-solo-local-online-co-op",
+   "key": "d56e5b6c7e7910eb",
+   "kind": "official",
+   "link": "https://unity.com/blog/greak-2-unity-solo-local-online-co-op",
+   "priority": "minor",
+   "published_sast": "2026-12-03 02:00 SAST",
+   "published_ts": 1796256000.0,
+   "source": "Unity Blog",
+   "summary": "Discover how Navegante uses Unity and Photon Fusion to build Greak 2 for solo, local, and online co-op, with shared systems and optimized performance.",
+   "title": "Designing Greak 2: Alliance of the Storms for solo, local, and online co-op"
   }
  ],
  "seen": {
@@ -782,6 +794,7 @@
   "L0eb920c87099a6b": 1796158749,
   "L0f08def1c51f898": 1796158749,
   "L0f424c1f7615787": 1796227733,
+  "L0f8a692ac7a60e4": 1796309202,
   "L103d29559877d10": 1796213122,
   "L10a500c2bf49584": 1796299831,
   "L10d6440ba1f2e40": 1796306434,
@@ -1305,6 +1318,7 @@
   "d4a92825ff425a83": 1796115148,
   "d526facd9e9d35c2": 1796272944,
   "d53509e9d997612a": 1796158749,
+  "d56e5b6c7e7910eb": 1796309202,
   "d612c6f0ce6ab01d": 1796141513,
   "d62281d6d0236317": 1796272944,
   "d62f75ccf9b260d0": 1796115148,
