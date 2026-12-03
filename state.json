@@ -81,7 +81,7 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796300429,
+ "last_run": 1796300724,
  "last_sent": 1796300127,
  "pending": [
   {
@@ -95,6 +95,30 @@
    "source": "PocketGamer.biz",
    "summary": "Candy Crush Saga has generated an estimated $15 billion in lifetime gross in-app purchase revenue on the App Store and Google Play. That's according to estimates by market intelligence firm Sensor Tower, with lead gaming insights analyst Sam Aune revealing that the title\u2026",
    "title": "Candy Crush Saga crosses $15bn in lifetime in-app revenue"
+  },
+  {
+   "id": "https://www.gematsu.com/?p=1090527",
+   "key": "96225e348c630f99",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/fate-extra-record-characters-trailer-leo-faction",
+   "priority": "minor",
+   "published_sast": "2026-12-03 13:05 SAST",
+   "published_ts": 1796295945.0,
+   "source": "Gematsu",
+   "summary": "Publisher Aniplex and developers Meteorise and TYPE-MOON have released a new trailer for Fate/EXTRA Record, \u2026",
+   "title": "Fate/EXTRA Record characters trailer \u2013 Leo Faction"
+  },
+  {
+   "id": "https://www.gematsu.com/?p=1090390",
+   "key": "9260934e5ec49255",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/playstation-partner-awards-2026-japan-asia-winners-announced",
+   "priority": "minor",
+   "published_sast": "2026-12-03 12:05 SAST",
+   "published_ts": 1796292348.0,
+   "source": "Gematsu",
+   "summary": "Sony Interactive Entertainment Japan Asia has announced the winners of PlayStation Partner Awards 2026 Japan \u2026",
+   "title": "PlayStation Partner Awards 2026 Japan Asia winners announced"
   }
  ],
  "seen": {
@@ -698,6 +722,7 @@
   "91a880599f4ba651": 1796115148,
   "91c355d04854ffc4": 1796141513,
   "9247613605dcf3b6": 1796189114,
+  "9260934e5ec49255": 1796300724,
   "92787e1db3a4b774": 1796115148,
   "927a10538990a2a5": 1796158749,
   "92e5bde342723364": 1796115148,
@@ -710,6 +735,7 @@
   "952515fc277390f9": 1796141513,
   "95a67c58a887bd90": 1796115148,
   "95b75083908a2e66": 1796115148,
+  "96225e348c630f99": 1796300724,
   "971f51a97366a74e": 1796115148,
   "97448f7ceeeb6c89": 1796158749,
   "9952365c957861ad": 1796234724,
@@ -965,6 +991,7 @@
   "Lb523de3dc7ad008": 1796233118,
   "Lb56a9e8d841aa36": 1796221529,
   "Lb7fa0d02475c196": 1796158749,
+  "Lb977f57d3763a1d": 1796300724,
   "Lbc03e88ddc9c60d": 1796158749,
   "Lbc4d7480165cdda": 1796189114,
   "Lbcda3dbe0348822": 1796158749,
@@ -984,6 +1011,7 @@
   "Lcb4ae5c83a985e5": 1796272944,
   "Lcb4e21693d08079": 1796234724,
   "Lccc393837954ebe": 1796209848,
+  "Lce184e5bb2ab5cb": 1796300724,
   "Lce5ce19fbb512af": 1796299831,
   "Lcf0a53b768bbb60": 1796158749,
   "Lcf314850505d219": 1796298633,
