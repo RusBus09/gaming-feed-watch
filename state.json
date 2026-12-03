@@ -1,7 +1,7 @@
 {
  "big_wakes": {
   "2026-12-02": 3,
-  "2026-12-03": 5
+  "2026-12-03": 6
  },
  "initialized": [
   "https://store.steampowered.com/feeds/news.xml",
@@ -81,34 +81,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796309202,
- "last_sent": 1796308511,
- "pending": [
-  {
-   "id": "https://openai.com/business/customer-stories/intuit",
-   "key": "2727df470ab0b6e6",
-   "kind": "official",
-   "link": "https://openai.com/business/customer-stories/intuit",
-   "priority": "minor",
-   "published_sast": "2026-12-03 16:00 SAST",
-   "published_ts": 1796306400.0,
-   "source": "OpenAI News",
-   "summary": "NightFalcon combines Intuit\u2019s business context with OpenAI\u2019s cyber capabilities to automate investigations and guide remediation.",
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows"
-  },
-  {
-   "id": "https://unity.com/blog/greak-2-unity-solo-local-online-co-op",
-   "key": "d56e5b6c7e7910eb",
-   "kind": "official",
-   "link": "https://unity.com/blog/greak-2-unity-solo-local-online-co-op",
-   "priority": "minor",
-   "published_sast": "2026-12-03 02:00 SAST",
-   "published_ts": 1796256000.0,
-   "source": "Unity Blog",
-   "summary": "Discover how Navegante uses Unity and Photon Fusion to build Greak 2 for solo, local, and online co-op, with shared systems and optimized performance.",
-   "title": "Designing Greak 2: Alliance of the Storms for solo, local, and online co-op"
-  }
- ],
+ "last_run": 1796309423,
+ "last_sent": 1796309423,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -649,6 +624,7 @@
   "7ef7476d7e2c4754": 1796141513,
   "7f3f595df5291c0f": 1796115148,
   "7f4473dc98da71d3": 1796115148,
+  "7f4fd8ee1cbdb54e": 1796309423,
   "806853ed3d9a664a": 1796141513,
   "810dd7fa1dd02910": 1796141513,
   "8143e5f25785ca4e": 1796115148,
@@ -1041,6 +1017,7 @@
   "Ld092c266e4dc877": 1796299831,
   "Ld0ca606b6df5e7a": 1796222123,
   "Ld1e5c84e59e957f": 1796158749,
+  "Ld23c2abdb23f84b": 1796309423,
   "Ld2997beb392effd": 1796158853,
   "Ld29c770a3f0d886": 1796158749,
   "Ld36747ff3722d78": 1796295627,
