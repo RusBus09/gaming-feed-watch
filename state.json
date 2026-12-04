@@ -82,9 +82,21 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796361025,
+ "last_run": 1796361323,
  "last_sent": 1796360427,
  "pending": [
+  {
+   "id": "https://store.steampowered.com/news/app/3557620/view/703286737531569069",
+   "key": "f5fafbfda786f7a5",
+   "kind": "official",
+   "link": "https://store.steampowered.com/news/app/3557620/view/703286737531569069",
+   "priority": "minor",
+   "published_sast": "2026-12-04 07:10 SAST",
+   "published_ts": 1796361039.0,
+   "source": "Blue Archive (Steam)",
+   "summary": "Reported Issues of December",
+   "title": "Reported Issues of December"
+  },
   {
    "id": "https://www.gematsu.com/?p=1090850",
    "key": "62ee4707284dc985",
@@ -1489,6 +1501,7 @@
   "Ld36747ff3722d78": 1796295627,
   "Ld477ee79a8a9d96": 1796272944,
   "Ld5260aa3acaa831": 1796328031,
+  "Ld9ed25f6614d58d": 1796361323,
   "Ldb5df2a372e56d0": 1796287827,
   "Ldbb2285f26a4166": 1796359249,
   "Ldd9749d3d6c618a": 1796227733,
@@ -1948,6 +1961,7 @@
   "f4a677119b7848cb": 1796115148,
   "f4ed99925cc69fcb": 1796158749,
   "f530d63b0ca454c7": 1796115148,
+  "f5fafbfda786f7a5": 1796361323,
   "f5fb197967fbcea7": 1796140893,
   "f71eb16c0f5920ff": 1796141513,
   "f732d9f2fc788a0c": 1796115148,
