@@ -83,9 +83,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796497862,
+ "last_run": 1796499061,
  "last_sent": 1796493919,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.gematsu.com/?p=1091079",
+   "key": "edf85cd52a1c2487",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/rhythm-platformer-dating-simulation-game-velvet-borrowed-light-announced-for-pc",
+   "priority": "minor",
+   "published_sast": "2026-12-05 21:30 SAST",
+   "published_ts": 1796499006.0,
+   "source": "Gematsu",
+   "summary": "The Good Stuff has announced Velvet: Borrowed Light, a Guitar Hero meets \u201caction-packed movement platformer \u2026",
+   "title": "Rhythm platformer dating simulation game Velvet: Borrowed Light announced for PC"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -1214,6 +1227,7 @@
   "L9c6b57554732e5e": 1796359249,
   "L9d2088865661572": 1796402045,
   "L9d249009f4cc6fd": 1796427092,
+  "L9d465bb4eea2860": 1796499061,
   "L9e1fb038ff449de": 1796272944,
   "L9e3f37293507f97": 1796238625,
   "L9e93390eb342074": 1796304187,
@@ -1800,6 +1814,7 @@
   "ed7a5b7adf40c464": 1796115148,
   "ed7c09940c079818": 1796199258,
   "ed82f24691dfffca": 1796115148,
+  "edf85cd52a1c2487": 1796499061,
   "ee307495d084be93": 1796115148,
   "ee3ca97ba03125d3": 1796115148,
   "ee4a45cc1f9bca67": 1796299831,
