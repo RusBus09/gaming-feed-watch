@@ -83,58 +83,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796493622,
- "last_sent": 1796492127,
- "pending": [
-  {
-   "id": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-   "key": "a64b7cf18b453f16",
-   "kind": "official",
-   "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-   "priority": "minor",
-   "published_sast": "2026-12-05 11:00 SAST",
-   "published_ts": 1796461200.0,
-   "source": "OpenAI News",
-   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST\u2019s post-quantum standards, which are unaffected.",
-   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
-  },
-  {
-   "id": "https://www.gematsu.com/?p=1091102",
-   "key": "6a6f2e95f0dfd194",
-   "kind": "secondary",
-   "link": "https://www.gematsu.com/2026/12/the-regreening-now-available",
-   "priority": "minor",
-   "published_sast": "2026-12-05 19:35 SAST",
-   "published_ts": 1796492101.0,
-   "source": "Gematsu",
-   "summary": "Cozy restoration adventure game The Regreening is now available for PC via Steam, two days ahead \u2026",
-   "title": "The Regreening now available"
-  },
-  {
-   "id": "https://www.gematsu.com/?p=1091000",
-   "key": "7c6643e85d8b7770",
-   "kind": "secondary",
-   "link": "https://www.gematsu.com/2026/12/everbloom-adds-ps5-xbox-series-versions",
-   "priority": "minor",
-   "published_sast": "2026-12-05 19:27 SAST",
-   "published_ts": 1796491669.0,
-   "source": "Gematsu",
-   "summary": "Cozy social farming simulation game Everbloom will launch for PlayStation 5 and Xbox Series alongside \u2026",
-   "title": "Everbloom adds PS5, Xbox Series versions"
-  },
-  {
-   "id": "https://www.gematsu.com/?p=1091097",
-   "key": "de927c1b23d601bf",
-   "kind": "secondary",
-   "link": "https://www.gematsu.com/2026/12/kitaria-fables-2-launches-april-22-2027",
-   "priority": "minor",
-   "published_sast": "2026-12-05 19:20 SAST",
-   "published_ts": 1796491212.0,
-   "source": "Gematsu",
-   "summary": "Action RPG sequel Kitaria Fables 2 will launch for PlayStation 5, Xbox Series, Switch 2, \u2026",
-   "title": "Kitaria Fables 2 launches April 22, 2027"
-  }
- ],
+ "last_run": 1796493919,
+ "last_sent": 1796493919,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
