@@ -83,9 +83,21 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796489971,
+ "last_run": 1796490329,
  "last_sent": 1796484973,
  "pending": [
+  {
+   "id": "https://www.gematsu.com/?p=1091049",
+   "key": "3ad3d586c8a634c6",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/yokai-inn-restoration-game-mononoke-inn-announced-for-pc",
+   "priority": "minor",
+   "published_sast": "2026-12-05 19:03 SAST",
+   "published_ts": 1796490237.0,
+   "source": "Gematsu",
+   "summary": "Publisher No More Robots and Little Rocket Lab developer Teenage Astronauts have announced Mononoke Inn, \u2026",
+   "title": "Yokai inn restoration game Mononoke Inn announced for PC"
+  },
   {
    "id": "https://www.gematsu.com/?p=1091019",
    "key": "22f2be98037db43b",
@@ -378,6 +390,7 @@
   "3a071608142452d8": 1796115148,
   "3a17fdfb124f5999": 1796158749,
   "3ad211aa9cf5c22f": 1796140893,
+  "3ad3d586c8a634c6": 1796490329,
   "3ad8b7429cab3e63": 1796308511,
   "3aeffc66c7dd6dcc": 1796299831,
   "3af8c98ff856dfa1": 1796115148,
@@ -1278,6 +1291,7 @@
   "Lb7d1f30bf18db1b": 1796402045,
   "Lb7fa0d02475c196": 1796158749,
   "Lb83c49a1e9bb1ed": 1796320842,
+  "Lb977c0e63bc4beb": 1796490329,
   "Lb977f57d3763a1d": 1796300724,
   "Lb97f6a5d14a2491": 1796427092,
   "Lba3f49c2976cdc9": 1796317646,
