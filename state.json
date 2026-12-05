@@ -83,9 +83,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796485858,
+ "last_run": 1796486463,
  "last_sent": 1796484973,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.gematsu.com/?p=1091019",
+   "key": "22f2be98037db43b",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/silver-palace-version-1-0-burned-to-cinders-launch-trailer-details",
+   "priority": "minor",
+   "published_sast": "2026-12-05 14:45 SAST",
+   "published_ts": 1796474731.0,
+   "source": "Gematsu",
+   "summary": "Publisher Elementa and developer Silver Studio shared the official launch trailer and new information for \u2026",
+   "title": "Silver Palace version 1.0 \u2018Burned to Cinders\u2019 launch trailer, details"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -269,6 +282,7 @@
   "2286e2df509221d9": 1796115148,
   "22dcd65679847f9d": 1796470359,
   "22ea530980f4a463": 1796115148,
+  "22f2be98037db43b": 1796486463,
   "2300432c47a7af48": 1796217050,
   "2356d45dec51e5a2": 1796189114,
   "2371292794f5b9a9": 1796115148,
@@ -1138,6 +1152,7 @@
   "L82724975fde502f": 1796300127,
   "L828417adb7b8d28": 1796299831,
   "L82aa319d01ffd80": 1796235620,
+  "L838004a4783dff6": 1796486463,
   "L840ff7f8790ee55": 1796359249,
   "L846671be20a8288": 1796402045,
   "L84de069a9dcff68": 1796238330,
