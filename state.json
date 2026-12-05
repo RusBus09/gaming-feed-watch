@@ -83,82 +83,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796484664,
- "last_sent": 1796477724,
- "pending": [
-  {
-   "id": "https://www.nintendolife.com/#article-210060",
-   "key": "8c79c2b62e701b93",
-   "kind": "secondary",
-   "link": "https://www.nintendolife.com/news/2026/12/resident-evil-requiems-dlc-expansion-is-progressing-smoothly",
-   "priority": "minor",
-   "published_sast": "2026-12-04 13:45 SAST",
-   "published_ts": 1796384700.0,
-   "source": "Nintendo Life",
-   "summary": "Could it appear at The Game Awards? It's been such an exceptionally busy year, it's easy to forget that Resident Evil Requiem hit shelves back in February. Yet as we gradually approach the game's one year anniversary, there's still no sign of its upcoming DLC expansion. In a\u2026",
-   "title": "Resident Evil Requiem's DLC Expansion Is \"Progressing Smoothly\""
-  },
-  {
-   "id": "https://www.gamesindustry.biz/godot-partner-firm-w4-games-donates-commercial-console-porting-technology-to-godot-foundation",
-   "key": "671982f967ae8e00",
-   "kind": "secondary",
-   "link": "https://www.gamesindustry.biz/godot-partner-firm-w4-games-donates-commercial-console-porting-technology-to-godot-foundation",
-   "priority": "minor",
-   "published_sast": "2026-12-04 13:14 SAST",
-   "published_ts": 1796382840.0,
-   "source": "GamesIndustry.biz",
-   "summary": "W4 Games, a partner of the open-source Godot game engine, has donated its commercial console porting technology to the Godot Foundation. Read more",
-   "title": "Godot partner firm W4 Games donates commercial console porting technology to Godot Foundation"
-  },
-  {
-   "id": "https://www.gamesindustry.biz/steams-slop-problem-wont-be-solved-by-an-algorithm-opinion",
-   "key": "891c28372f3bd124",
-   "kind": "secondary",
-   "link": "https://www.gamesindustry.biz/steams-slop-problem-wont-be-solved-by-an-algorithm-opinion",
-   "priority": "minor",
-   "published_sast": "2026-12-04 13:10 SAST",
-   "published_ts": 1796382600.0,
-   "source": "GamesIndustry.biz",
-   "summary": "Back in October, I wrote about the \"slop grenade\" problem facing digital storefronts \u2013 the flood of AI-generated games that was overwhelming the input channels of platforms like Steam, which had shown little sign of having a workable plan to actually deal with all of it. The\u2026",
-   "title": "Steam's slop problem won't be solved by an algorithm | Opinion"
-  },
-  {
-   "id": "https://www.nintendolife.com/#article-210056",
-   "key": "574d42ad4c8d6a02",
-   "kind": "secondary",
-   "link": "https://www.nintendolife.com/news/2026/12/dispatch-will-serve-up-more-superhero-drama-in-upcoming-season-2",
-   "priority": "minor",
-   "published_sast": "2026-12-04 13:00 SAST",
-   "published_ts": 1796382000.0,
-   "source": "Nintendo Life",
-   "summary": "Mecha exciting. Well, we thought this might happen at some point. AdHoc Studio has announced that the beloved superhero drama Dispatch is getting a 'Season 2' follow-up. The team made the announcement at last night's 'Dispatch: Night Shift' event in Los Angeles, celebrating the\u2026",
-   "title": "Dispatch Will Serve Up More Superhero Drama In Upcoming 'Season 2'"
-  },
-  {
-   "id": "https://www.pocketgamer.biz/hoyoverse-launches-petit-planet-worldwide/",
-   "key": "3e36614a47150820",
-   "kind": "secondary",
-   "link": "https://www.pocketgamer.biz/hoyoverse-launches-petit-planet-worldwide/",
-   "priority": "minor",
-   "published_sast": "2026-12-04 12:44 SAST",
-   "published_ts": 1796381040.0,
-   "source": "PocketGamer.biz",
-   "summary": "HoYoverse has launched its first cosy galactic life simulation game Petit Planet worldwide on PC, iOS and Android, with cross-platform support. In Petit Planet, you take on the role of a Planet Tender and travel through the Starsea on Oumuamua, a Starsea Spirit who can hear\u2026",
-   "title": "HoYoverse launches Petit Planet worldwide"
-  },
-  {
-   "id": "https://www.pocketgamer.biz/apple-reveals-winners-of-the-2026-app-store-awards/",
-   "key": "4cba3291c84e28c6",
-   "kind": "secondary",
-   "link": "https://www.pocketgamer.biz/apple-reveals-winners-of-the-2026-app-store-awards/",
-   "priority": "minor",
-   "published_sast": "2026-12-04 12:39 SAST",
-   "published_ts": 1796380740.0,
-   "source": "PocketGamer.biz",
-   "summary": "Apple has unveiled the winners of the 2026 App Store Awards, recognising apps and games across its platforms for their creativity, design and user experience. This year's selection includes titles for iPhone, iPad, Mac, Apple Arcade, Apple Vision Pro, Apple Watch and Apple TV,\u2026",
-   "title": "Apple reveals winners of the 2026 App Store Awards"
-  }
- ],
+ "last_run": 1796484973,
+ "last_sent": 1796484973,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
