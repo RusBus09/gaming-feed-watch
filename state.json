@@ -82,7 +82,7 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796427092,
+ "last_run": 1796437760,
  "last_sent": 1796402045,
  "pending": [
   {
@@ -204,6 +204,30 @@
    "source": "OpenAI News",
    "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
    "title": "Sierra completes 3 months of work in 2 days with Codex"
+  },
+  {
+   "id": "https://www.nintendolife.com/#article-209748",
+   "key": "9a1d431401c29267",
+   "kind": "secondary",
+   "link": "https://www.nintendolife.com/news/2026/12/pokemon-winds-and-waves-starter-pokemon-plush-revealed-worldwide-release-confirmed",
+   "priority": "minor",
+   "published_sast": "2026-12-05 03:15 SAST",
+   "published_ts": 1796433300.0,
+   "source": "Nintendo Life",
+   "summary": "Available now at Pok\u00e9mon Centers in Japan. Pok\u00e9mon Winds & Waves will introduce a new generation of Pok\u00e9mon, and as usual, you can expect all sorts of merchandise to follow. With this in mind, The Pok\u00e9mon Company has this week announced plush toys based on the three new\u2026",
+   "title": "Pok\u00e9mon Winds & Waves Starter Pok\u00e9mon Plush Revealed, Worldwide Release Confirmed"
+  },
+  {
+   "id": "https://www.nintendolife.com/#article-210090",
+   "key": "fcb5ec3b3e2603af",
+   "kind": "secondary",
+   "link": "https://www.nintendolife.com/news/2026/12/ubisoft-wont-offer-rayman-origins-enhanced-edition-separately",
+   "priority": "minor",
+   "published_sast": "2026-12-05 02:45 SAST",
+   "published_ts": 1796431500.0,
+   "source": "Nintendo Life",
+   "summary": "\"For now we wanted to make it only available to Retold\". Ubisoft revived Rayman this week with Rayman Legends Retold and it also came bundled with Rayman Origins: Enhanced Edition . If you were hoping to pick up a standalone copy of the Enhanced Edition, \"for now\" it will\u2026",
+   "title": "Ubisoft Won't Offer Rayman Origins: Enhanced Edition Separately"
   },
   {
    "id": "https://cardlines.com/?p=370730",
@@ -1187,6 +1211,7 @@
   "99dd94a870ed16d7": 1796115148,
   "99f3d9dfe17d4a64": 1796299831,
   "99fd853713ca0bd2": 1796115148,
+  "9a1d431401c29267": 1796437760,
   "9a41aa102ff896d8": 1796141513,
   "9a7d9b01ae7dafe0": 1796115148,
   "9a996d5114d9381a": 1796359249,
@@ -1236,6 +1261,7 @@
   "L089aa4874a185ea": 1796158749,
   "L0979c51ed630e77": 1796313433,
   "L097fa5086c90859": 1796158749,
+  "L0a1661e3d97bded": 1796437760,
   "L0ac21d13428eda1": 1796158749,
   "L0afd54ef0f74828": 1796189114,
   "L0b410e9e89bbf0e": 1796158749,
@@ -1454,6 +1480,7 @@
   "L7768fbc7a984cb9": 1796380904,
   "L77be7396f1a2074": 1796195111,
   "L77d21b20ca1a38d": 1796402045,
+  "L781ed75e6d48e78": 1796437760,
   "L7983034b5998380": 1796199258,
   "L7a06834cd28ce19": 1796230834,
   "L7ac3b9b814c50b1": 1796158749,
@@ -2176,6 +2203,7 @@
   "fc72f13c89c6d967": 1796158749,
   "fca107f325e0d9a0": 1796158749,
   "fca908f839782acb": 1796141513,
+  "fcb5ec3b3e2603af": 1796437760,
   "fcf440c42673e415": 1796310226,
   "fd2e3d0f95cdcfe3": 1796115148,
   "fd73aa868fa4ab36": 1796158749,
