@@ -83,22 +83,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796574660,
- "last_sent": 1796568026,
- "pending": [
-  {
-   "id": "157186",
-   "key": "d294a71d75e5c184",
-   "kind": "secondary",
-   "link": "https://www.pokebeach.com/forums/threads/china-enters-the-mega-era-with-%E2%80%9Csoaring-above-the-rest%E2%80%9D-set-featuring-exclusive-mega-mawile-ex.157186/",
-   "priority": "minor",
-   "published_sast": "2026-12-06 16:45 SAST",
-   "published_ts": 1796568355.0,
-   "source": "PokeBeach Front Page News",
-   "summary": "Soaring Above the Rest (\u8d85\u7fa4\u5212\u7a7a) starring Mega Dragonite ex will kick off the MEGA era in mainland China on January 15th! The set will combine a selection of cards from Japan\u2019s Mega Brave & Mega Symphonia , Inferno X , and MEGA Dream ex . Booster packs will be available in the\u2026",
-   "title": "China Enters the MEGA Era with \u201cSoaring Above the Rest\u201d Set Featuring Exclusive Mega Mawile ex!"
-  }
- ],
+ "last_run": 1796576465,
+ "last_sent": 1796576465,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
