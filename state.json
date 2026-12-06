@@ -83,9 +83,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796580661,
+ "last_run": 1796583060,
  "last_sent": 1796576465,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.gematsu.com/?p=1091118",
+   "key": "d748330567f5acc0",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/this-weeks-japanese-game-releases-attack-on-titan-3-professor-layton-and-the-new-world-of-steam-more",
+   "priority": "minor",
+   "published_sast": "2026-12-06 20:23 SAST",
+   "published_ts": 1796581412.0,
+   "source": "Gematsu",
+   "summary": "Attack on Titan 3 for PlayStation 5, Xbox Series, Switch 2, and PC, and Professor \u2026",
+   "title": "This Week\u2019s Japanese Game Releases: Attack on Titan 3, Professor Layton and the New World of Steam, more"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -1407,6 +1420,7 @@
   "Lef6f5fe531beef6": 1796359249,
   "Lf0140765b546589": 1796427092,
   "Lf09acac655806d6": 1796486725,
+  "Lf131993e95519bf": 1796583060,
   "Lf160717c3907ecf": 1796330113,
   "Lf17c2a8f484d399": 1796158749,
   "Lf1960f423d0930c": 1796272944,
@@ -1715,6 +1729,7 @@
   "d6cc27a56daec02d": 1796141513,
   "d7359e582b00cf48": 1796115148,
   "d746cffcecfca045": 1796115148,
+  "d748330567f5acc0": 1796583060,
   "d779e862fe127644": 1796402045,
   "d79ed7b3b75cdc10": 1796115148,
   "d7ac32ee8a92b511": 1796199258,
