@@ -83,9 +83,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796535664,
+ "last_run": 1796536831,
  "last_sent": 1796533272,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.nintendolife.com/#article-209646",
+   "key": "c0d75a169416a443",
+   "kind": "secondary",
+   "link": "https://www.nintendolife.com/news/2026/12/mouse-p-i-for-hire-unveils-the-invincible-trio-dlc-out-february-2027",
+   "priority": "minor",
+   "published_sast": "2026-12-06 07:30 SAST",
+   "published_ts": 1796535000.0,
+   "source": "Nintendo Life",
+   "summary": "\"Jack Pepper and his war buddies return\". A lot of developers have decided to tease announcements in the lead up to certain end-of-year events and celebrations, and the latest one comes from the Mouse: P.I. For Hire team. In a quick post the game's social media page , the team\u2026",
+   "title": "Mouse: P.I. For Hire Unveils 'The Invincible Trio' DLC, Out February 2027"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -1291,6 +1304,7 @@
   "Lb977c0e63bc4beb": 1796490329,
   "Lb977f57d3763a1d": 1796300724,
   "Lb97f6a5d14a2491": 1796427092,
+  "Lba078fc8f3690ff": 1796536831,
   "Lba3f49c2976cdc9": 1796317646,
   "Lbb287fbc0878b6a": 1796318612,
   "Lbb6baede8214544": 1796359249,
@@ -1575,6 +1589,7 @@
   "bf306c1eafc75876": 1796220328,
   "bfcc17ffdf3e54db": 1796141513,
   "c0bfd7729af47258": 1796140893,
+  "c0d75a169416a443": 1796536831,
   "c0db8263962b1b35": 1796115148,
   "c0ddabae01c7bdbc": 1796115148,
   "c1757b67dd2187af": 1796221082,
