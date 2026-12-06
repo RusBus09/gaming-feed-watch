@@ -83,34 +83,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796539865,
- "last_sent": 1796533272,
- "pending": [
-  {
-   "id": "https://www.nintendolife.com/#article-210109",
-   "key": "1a05851b887aee13",
-   "kind": "secondary",
-   "link": "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-teased-for-the-game-awards",
-   "priority": "minor",
-   "published_sast": "2026-12-06 08:00 SAST",
-   "published_ts": 1796536800.0,
-   "source": "Nintendo Life",
-   "summary": "Take a trip to Rockfort Island. The Game Awards is almost here, and in the leadup to the annual show, there have been multiple teasers about what to expect. Read the full article on nintendolife.com",
-   "title": "Resident Evil Veronica Teased For The Game Awards"
-  },
-  {
-   "id": "https://www.nintendolife.com/#article-209646",
-   "key": "c0d75a169416a443",
-   "kind": "secondary",
-   "link": "https://www.nintendolife.com/news/2026/12/mouse-p-i-for-hire-unveils-the-invincible-trio-dlc-out-february-2027",
-   "priority": "minor",
-   "published_sast": "2026-12-06 07:30 SAST",
-   "published_ts": 1796535000.0,
-   "source": "Nintendo Life",
-   "summary": "\"Jack Pepper and his war buddies return\". A lot of developers have decided to tease announcements in the lead up to certain end-of-year events and celebrations, and the latest one comes from the Mouse: P.I. For Hire team. In a quick post the game's social media page , the team\u2026",
-   "title": "Mouse: P.I. For Hire Unveils 'The Invincible Trio' DLC, Out February 2027"
-  }
- ],
+ "last_run": 1796540667,
+ "last_sent": 1796540667,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
