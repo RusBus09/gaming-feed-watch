@@ -84,9 +84,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796652927,
+ "last_run": 1796653229,
  "last_sent": 1796652625,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://store.steampowered.com/news/app/3065800/view/710042136972624415",
+   "key": "e9e9021c7c81bdf3",
+   "kind": "official",
+   "link": "https://store.steampowered.com/news/app/3065800/view/710042136972624415",
+   "priority": "minor",
+   "published_sast": "2026-12-07 16:15 SAST",
+   "published_ts": 1796652942.0,
+   "source": "Marathon (Steam)",
+   "summary": "Tau Ceti is evolving. Open Play Week runs from December 8 \u2013 15. Experience a new PvE mode, a PvP beta, an updated Perimeter, the new Runner Shell, Bishop, new weapons, and more. Crew up with your friends for extra rewards!",
+   "title": "Symbiosis Cinematic Trailer | Marathon"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -1441,6 +1454,7 @@
   "Ld3ab17e6088d84b": 1796402045,
   "Ld477ee79a8a9d96": 1796272944,
   "Ld480bd050e6f172": 1796380904,
+  "Ld494e963c577099": 1796653229,
   "Ld4e79df2d42ac00": 1796402045,
   "Ld5260aa3acaa831": 1796328031,
   "Ld76ac89fce9f61a": 1796648783,
@@ -1929,6 +1943,7 @@
   "e9a1559fdd57036a": 1796115148,
   "e9aa936468b06d57": 1796115148,
   "e9d300a3a4068304": 1796141513,
+  "e9e9021c7c81bdf3": 1796653229,
   "e9ec41f9448a82dd": 1796115148,
   "ea5c4388299333dc": 1796223935,
   "ea69c4e392b61218": 1796623128,
