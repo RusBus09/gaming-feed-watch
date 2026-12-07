@@ -84,9 +84,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796649120,
+ "last_run": 1796649869,
  "last_sent": 1796648783,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.nintendolife.com/#article-210138",
+   "key": "5d9dd38997ec67b4",
+   "kind": "secondary",
+   "link": "https://www.nintendolife.com/news/2026/12/rayman-legends-retold-update-improves-switch-2-performance-here-are-the-full-patch-notes",
+   "priority": "minor",
+   "published_sast": "2026-12-07 15:15 SAST",
+   "published_ts": 1796649300.0,
+   "source": "Nintendo Life",
+   "summary": "Teensie Tweaks. Rayman Legends Retold finally launched on Switch 2 last week and, much like the original version of it, it's a delight. It's not without its issues, though, and today, Ubisoft has released the game's first title update to start squishing some of those pesky\u2026",
+   "title": "Rayman Legends Retold Update Improves Switch 2 Performance, Here Are The Full Patch Notes"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -582,6 +595,7 @@
   "5cffc7a1482daf4a": 1796141513,
   "5d415e6d0b017a28": 1796380904,
   "5d91a4c06620f8f4": 1796115148,
+  "5d9dd38997ec67b4": 1796649869,
   "5e0bc71e73d7cde4": 1796141513,
   "5e3c4322ada4d320": 1796115148,
   "5e7fa717bbaa9ea8": 1796115148,
@@ -1167,6 +1181,7 @@
   "L692a4e7c5fde24c": 1796220049,
   "L696bf4d592599b5": 1796589114,
   "L699e4cb36e39fab": 1796158749,
+  "L6b64ca056f3c3d3": 1796649869,
   "L6b827ca8eb7ae3f": 1796209848,
   "L6c1f442dff00b5b": 1796158749,
   "L6c70d8bae653086": 1796313629,
