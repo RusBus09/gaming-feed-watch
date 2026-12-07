@@ -84,7 +84,7 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796651425,
+ "last_run": 1796651725,
  "last_sent": 1796648783,
  "pending": [
   {
@@ -98,6 +98,18 @@
    "source": "Nintendo Life",
    "summary": "Teensie Tweaks. Rayman Legends Retold finally launched on Switch 2 last week and, much like the original version of it, it's a delight. It's not without its issues, though, and today, Ubisoft has released the game's first title update to start squishing some of those pesky\u2026",
    "title": "Rayman Legends Retold Update Improves Switch 2 Performance, Here Are The Full Patch Notes"
+  },
+  {
+   "id": "https://www.pocketgamer.biz/ea-expands-coda-partnership-to-bring-25-local-payment-methods-to-ea-app/",
+   "key": "b1389c6ae4118bac",
+   "kind": "secondary",
+   "link": "https://www.pocketgamer.biz/ea-expands-coda-partnership-to-bring-25-local-payment-methods-to-ea-app/",
+   "priority": "minor",
+   "published_sast": "2026-12-07 14:43 SAST",
+   "published_ts": 1796647380.0,
+   "source": "PocketGamer.biz",
+   "summary": "Electronic Arts has expanded its partnership with Coda to add 25 local payment methods to the EA App across nine markets in Asia and the Middle East. The integration uses Coda's Codapay platform, allowing users in Egypt, Hong Kong, India, Indonesia, Malaysia, the Philippines,\u2026",
+   "title": "EA expands Coda partnership to bring 25 local payment methods to EA App"
   },
   {
    "id": "https://www.gematsu.com/?p=1091164",
@@ -1420,6 +1432,7 @@
   "Lb97f6a5d14a2491": 1796427092,
   "Lba078fc8f3690ff": 1796536831,
   "Lba3f49c2976cdc9": 1796317646,
+  "Lba595bc88046df9": 1796651725,
   "Lbb287fbc0878b6a": 1796318612,
   "Lbb6baede8214544": 1796359249,
   "Lbbca05154a6fe4d": 1796313930,
@@ -1666,6 +1679,7 @@
   "b0cf5200eb28173d": 1796115148,
   "b108150d321be982": 1796189114,
   "b12c0ed207b9e008": 1796115148,
+  "b1389c6ae4118bac": 1796651725,
   "b16a52bd9c95370d": 1796427092,
   "b176a33c519a72d8": 1796115148,
   "b19a2fd041e8db75": 1796141513,
