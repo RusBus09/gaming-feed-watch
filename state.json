@@ -85,9 +85,34 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796755603,
+ "last_run": 1796755834,
  "last_sent": 1796755603,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.microsoft.com/en-us/microsoft-cloud/blog/?p=129324",
+   "key": "53d9e084f0eeba8d",
+   "kind": "official",
+   "link": "https://www.microsoft.com/en-us/microsoft-cloud/blog/government/2026/12/08/frontier-transformation-in-local-government-the-city-of-barrie/",
+   "priority": "minor",
+   "published_sast": "2026-12-08 18:00 SAST",
+   "published_ts": 1796745600.0,
+   "source": "Microsoft AI Blog",
+   "summary": "The City of Barrie is transforming local government with Microsoft Copilot and AI agents, empowering employees to work more efficiently, improve resident services, and innovate responsibly despite tight budgets. The post Frontier Transformation in local government: The City of\u2026",
+   "title": "Frontier Transformation in local government: The City of Barrie"
+  },
+  {
+   "id": "https://www.microsoft.com/en-us/microsoft-cloud/blog/?p=129381",
+   "key": "100d6c9cdf496911",
+   "kind": "official",
+   "link": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+   "priority": "minor",
+   "published_sast": "2026-12-08 16:15 SAST",
+   "published_ts": 1796739300.0,
+   "source": "Microsoft AI Blog",
+   "summary": "Microsoft outlines five urgent steps to strengthen AI safety, prevent misuse, advance regulation, and protect the public through global collaboration. The post AI safety can\u2019t wait\u2014We need bold action now to protect the public appeared first on The Microsoft Cloud Blog .",
+   "title": "AI safety can\u2019t wait\u2014We need bold action now to protect the public"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -178,6 +203,7 @@
   "0f813a794c56accb": 1796115148,
   "0fe56936ae299e31": 1796115148,
   "0febea1d53f3119c": 1796641648,
+  "100d6c9cdf496911": 1796755834,
   "101876632cc2734b": 1796223935,
   "108eb3ff7ea33f76": 1796704968,
   "112043e31ac2c418": 1796115148,
@@ -574,6 +600,7 @@
   "5399f720e7407959": 1796115148,
   "539bc3bad8ee24b8": 1796402045,
   "53a559a72e9fee31": 1796565672,
+  "53d9e084f0eeba8d": 1796755834,
   "53e2dc5840ffe5d8": 1796272944,
   "53fccf8fc9b9b9c8": 1796115148,
   "5431335dc3204482": 1796115148,
@@ -1443,6 +1470,7 @@
   "L8ea91f5f15949e7": 1796299831,
   "L8f0474bad30bc38": 1796315737,
   "L8f44700a31c2f20": 1796402045,
+  "L8f8e5ac8ddc625a": 1796755834,
   "L8faebbe2a7da701": 1796199258,
   "L90245d1c25e2ada": 1796724982,
   "L908f393e74c02db": 1796199258,
@@ -1543,6 +1571,7 @@
   "Lab6175e06134aef": 1796721002,
   "Labb01d37f4b954c": 1796308511,
   "Labe1e788f82fd4d": 1796641648,
+  "Lac0402758e83fa3": 1796755834,
   "Lac0501ba51e91de": 1796470359,
   "Lac92f71ded4c987": 1796380904,
   "Lad4f36e32a8cb42": 1796380904,
