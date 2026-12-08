@@ -85,70 +85,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796757047,
- "last_sent": 1796755603,
- "pending": [
-  {
-   "id": "devforum.roblox.com-topic-5023613",
-   "key": "8e4f52e672730b54",
-   "kind": "official",
-   "link": "https://devforum.roblox.com/t/early-access-program-build-motion-controls-with-the-input-action-system/5023613",
-   "priority": "minor",
-   "published_sast": "2026-12-08 21:00 SAST",
-   "published_ts": 1796756405.0,
-   "source": "Roblox DevForum Announcements",
-   "summary": "Key Takeaways Motion sensor input is now available as an Early Access Program, so you can build tilt-to-steer, gyro aiming, and gesture controls that work across mobile devices and supported gamepads using the Input Action System. Sign up here to try it out. Hi Creators! Motion\u2026",
-   "title": "[Early Access Program] Build Motion Controls with the Input Action System"
-  },
-  {
-   "id": "https://news.xbox.com/en-us/?p=229031",
-   "key": "a1616538238d16b0",
-   "kind": "official",
-   "link": "https://news.xbox.com/en-us/2026/12/08/microsoft-flight-simulator-releases-expert-series-03-the-embraer-praetor-600/",
-   "priority": "minor",
-   "published_sast": "2026-12-08 21:00 SAST",
-   "published_ts": 1796756400.0,
-   "source": "Xbox Wire",
-   "summary": "The post Microsoft Flight Simulator Releases Expert Series 03: The Embraer Praetor 600 appeared first on XBOX Wire .",
-   "title": "Microsoft Flight Simulator Releases Expert Series 03: The Embraer Praetor 600"
-  },
-  {
-   "id": "tag:github.com,2008:Repository/525383681/v26.11.3",
-   "key": "8cc8ef9cdc06fd11",
-   "kind": "official",
-   "link": "https://github.com/firedancer-io/firedancer/releases/tag/v26.11.3",
-   "priority": "minor",
-   "published_sast": "2026-12-08 20:58 SAST",
-   "published_ts": 1796756286.0,
-   "source": "Firedancer releases (Jump Crypto)",
-   "summary": "Increment version to v26.11.3",
-   "title": "v26.11.3"
-  },
-  {
-   "id": "https://www.microsoft.com/en-us/microsoft-cloud/blog/?p=129324",
-   "key": "53d9e084f0eeba8d",
-   "kind": "official",
-   "link": "https://www.microsoft.com/en-us/microsoft-cloud/blog/government/2026/12/08/frontier-transformation-in-local-government-the-city-of-barrie/",
-   "priority": "minor",
-   "published_sast": "2026-12-08 18:00 SAST",
-   "published_ts": 1796745600.0,
-   "source": "Microsoft AI Blog",
-   "summary": "The City of Barrie is transforming local government with Microsoft Copilot and AI agents, empowering employees to work more efficiently, improve resident services, and innovate responsibly despite tight budgets. The post Frontier Transformation in local government: The City of\u2026",
-   "title": "Frontier Transformation in local government: The City of Barrie"
-  },
-  {
-   "id": "https://www.microsoft.com/en-us/microsoft-cloud/blog/?p=129381",
-   "key": "100d6c9cdf496911",
-   "kind": "official",
-   "link": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
-   "priority": "minor",
-   "published_sast": "2026-12-08 16:15 SAST",
-   "published_ts": 1796739300.0,
-   "source": "Microsoft AI Blog",
-   "summary": "Microsoft outlines five urgent steps to strengthen AI safety, prevent misuse, advance regulation, and protect the public through global collaboration. The post AI safety can\u2019t wait\u2014We need bold action now to protect the public appeared first on The Microsoft Cloud Blog .",
-   "title": "AI safety can\u2019t wait\u2014We need bold action now to protect the public"
-  }
- ],
+ "last_run": 1796757326,
+ "last_sent": 1796757326,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
