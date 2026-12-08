@@ -85,9 +85,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796739923,
+ "last_run": 1796740222,
  "last_sent": 1796739033,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.gematsu.com/?p=1091445",
+   "key": "faee1bd852c0cffb",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/imperium-romanum-ii-announced-for-ps5-xbox-series-and-pc",
+   "priority": "minor",
+   "published_sast": "2026-12-08 16:25 SAST",
+   "published_ts": 1796739913.0,
+   "source": "Gematsu",
+   "summary": "Publisher Kalypso Media and developer Glinda Games have announced Imperium Romanum II, a sequel to \u2026",
+   "title": "Imperium Romanum II announced for PS5, Xbox Series, and PC"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -1316,6 +1329,7 @@
   "L717d920fcd5ad0b": 1796299831,
   "L71afe30a067de56": 1796568628,
   "L71c774435db22e4": 1796402045,
+  "L726b9103e82ebdc": 1796740222,
   "L72d69e7ea2a05fc": 1796670152,
   "L7345b521061b1d0": 1796719586,
   "L73ee6c3b362d1d9": 1796234123,
@@ -2259,6 +2273,7 @@
   "fa9c76701da39089": 1796115148,
   "fac1e48e95cecbc0": 1796115148,
   "fae3d295506147c4": 1796619971,
+  "faee1bd852c0cffb": 1796740222,
   "fb09be0c876eaf65": 1796662203,
   "fb23629ac6b96222": 1796652325,
   "fb2bc6dfb22c39b0": 1796115148,
