@@ -85,9 +85,21 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796740222,
+ "last_run": 1796740532,
  "last_sent": 1796739033,
  "pending": [
+  {
+   "id": "https://www.nintendolife.com/#article-210225",
+   "key": "1aad464c0c3f9327",
+   "kind": "secondary",
+   "link": "https://www.nintendolife.com/news/2026/12/sonic-the-hedgehog-4-official-clip-released-full-trailer-coming-tomorrow",
+   "priority": "minor",
+   "published_sast": "2026-12-08 16:30 SAST",
+   "published_ts": 1796740200.0,
+   "source": "Nintendo Life",
+   "summary": "Get your first glimpse now. Paramount Pictures has released the first clip from Sonic the Hedgehog 4 , the latest entry in the Sonic movie franchise. A full trailer is scheduled to launch tomorrow, 9th December , but for now you can check out an amusing scene featuring Lee\u2026",
+   "title": "Sonic The Hedgehog 4 Official Clip Released, Full Trailer Coming Tomorrow"
+  },
   {
    "id": "https://www.gematsu.com/?p=1091445",
    "key": "faee1bd852c0cffb",
@@ -257,6 +269,7 @@
   "1a66d5b7ec1dd863": 1796141513,
   "1a96501cc9be17bb": 1796402045,
   "1a9bb7174401aa0c": 1796115148,
+  "1aad464c0c3f9327": 1796740532,
   "1b0f914cb9bd89dd": 1796141513,
   "1b429639a57192fd": 1796141513,
   "1b48a2fd049c7b89": 1796141513,
@@ -1136,6 +1149,7 @@
   "L2b1beae2fd99954": 1796737045,
   "L2bcef124157913c": 1796359249,
   "L2bd7c274c4ab2c9": 1796272944,
+  "L2c2af7787b3ea9c": 1796740532,
   "L2cc777d0bf6e38b": 1796330113,
   "L2cd0c96efad0acc": 1796158749,
   "L2d76f84844b84ad": 1796359249,
