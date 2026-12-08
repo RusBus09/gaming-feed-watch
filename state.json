@@ -84,9 +84,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796719586,
+ "last_run": 1796720475,
  "last_sent": 1796713489,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.gematsu.com/?p=1091178",
+   "key": "85a6981c10e4f8a9",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/lenin-street-geek-shop-launches-january-22-2027",
+   "priority": "minor",
+   "published_sast": "2026-12-08 11:00 SAST",
+   "published_ts": 1796720431.0,
+   "source": "Gematsu",
+   "summary": "Geek store shopkeeper simulation game Lenin Street Geek Shop, formerly known as Snow Town Geek \u2026",
+   "title": "Lenin Street Geek Shop launches January 22, 2027"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -828,6 +841,7 @@
   "853b7497d4b35056": 1796158749,
   "857491758749f2e3": 1796650823,
   "859c7b8ef2225601": 1796115148,
+  "85a6981c10e4f8a9": 1796720475,
   "85cfe6c6f4d7776d": 1796115148,
   "863738c3422c6474": 1796380904,
   "863aa2508b95eb95": 1796115148,
@@ -990,6 +1004,7 @@
   "L03e95faec302ff6": 1796158749,
   "L04d0013221aae4e": 1796158749,
   "L04d33d62d2fde00": 1796521512,
+  "L064a7474b1c1715": 1796720475,
   "L06c972534d4ae5a": 1796704968,
   "L0712a927f50d32b": 1796402045,
   "L073b7ca64081709": 1796324720,
