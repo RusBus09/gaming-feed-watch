@@ -85,46 +85,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796747495,
- "last_sent": 1796746603,
- "pending": [
-  {
-   "id": "https://blogs.nvidia.com/?p=100538",
-   "key": "9142c3030bdc96a3",
-   "kind": "official",
-   "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
-   "priority": "minor",
-   "published_sast": "2026-12-08 18:12 SAST",
-   "published_ts": 1796746323.0,
-   "source": "NVIDIA Blog",
-   "summary": "Perplexity is extending agents from the cloud to users\u2019 local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity\u2019s agent platform helps teams work faster and more accurately by connecting internal\u2026",
-   "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
-  },
-  {
-   "id": "https://www.gematsu.com/?p=1091470",
-   "key": "a1f380a142d6235f",
-   "kind": "secondary",
-   "link": "https://www.gematsu.com/2026/12/cairn-coming-to-xbox-series-in-spring-2027",
-   "priority": "minor",
-   "published_sast": "2026-12-08 18:27 SAST",
-   "published_ts": 1796747268.0,
-   "source": "Gematsu",
-   "summary": "The Game Bakers will release survival climbing adventure game Cairn for Xbox Series and PC \u2026",
-   "title": "Cairn coming to Xbox Series in spring 2027"
-  },
-  {
-   "id": "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch",
-   "key": "75df748b7d68f920",
-   "kind": "secondary",
-   "link": "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch",
-   "priority": "minor",
-   "published_sast": "2026-12-08 18:23 SAST",
-   "published_ts": 1796747025.0,
-   "source": "Game Developer",
-   "summary": "Bonfire Studios has shut down after its debut game failed to make a splash, ending a 10-year run that started when Pardo left Blizzard to found the company.",
-   "title": "Blizzard vet Rob Pardo's studio announces shutdown eleven days after game launch"
-  }
- ],
+ "last_run": 1796748382,
+ "last_sent": 1796748382,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
