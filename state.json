@@ -84,9 +84,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796721386,
+ "last_run": 1796722280,
  "last_sent": 1796721002,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.pocketgamer.biz/five-sessions-were-looking-forward-to-at-pg-connects-london-2027/",
+   "key": "f50237a525344d79",
+   "kind": "secondary",
+   "link": "https://www.pocketgamer.biz/five-sessions-were-looking-forward-to-at-pg-connects-london-2027/",
+   "priority": "minor",
+   "published_sast": "2026-12-08 11:30 SAST",
+   "published_ts": 1796722200.0,
+   "source": "PocketGamer.biz",
+   "summary": "The biggest Pocket Gamer Connects of the year introduces 2027 with the return of PGC London on January 18th and 19th. The 24-track seminar schedule covers everything from acquisition to web stores, led by more than 290 expert minds from innovative indies and the biggest global\u2026",
+   "title": "Five sessions we're looking forward to at PG Connects London 2027"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -994,6 +1007,7 @@
   "L04d0013221aae4e": 1796158749,
   "L04d33d62d2fde00": 1796521512,
   "L064a7474b1c1715": 1796720475,
+  "L066a2f0a7ba891e": 1796722280,
   "L06c972534d4ae5a": 1796704968,
   "L0712a927f50d32b": 1796402045,
   "L073b7ca64081709": 1796324720,
@@ -2169,6 +2183,7 @@
   "f4a677119b7848cb": 1796115148,
   "f4b4bd9ef4fab64c": 1796427092,
   "f4ed99925cc69fcb": 1796158749,
+  "f50237a525344d79": 1796722280,
   "f530d63b0ca454c7": 1796115148,
   "f5fafbfda786f7a5": 1796361323,
   "f5fb197967fbcea7": 1796140893,
