@@ -85,7 +85,7 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796758818,
+ "last_run": 1796759119,
  "last_sent": 1796757326,
  "pending": [
   {
@@ -99,6 +99,18 @@
    "source": "Gematsu",
    "summary": "Fast Travel Games will release a PlayStation VR2 version of virtual reality cooperative heist game \u2026",
    "title": "PAYDAY: Aces High coming to PS VR2 in early 2027"
+  },
+  {
+   "id": "https://www.gamedeveloper.com/extended-reality/camouflaj-rises-from-the-ashes-after-near-shutdown-at-meta",
+   "key": "9a110ec74ba7b0e2",
+   "kind": "secondary",
+   "link": "https://www.gamedeveloper.com/extended-reality/camouflaj-rises-from-the-ashes-after-near-shutdown-at-meta",
+   "priority": "minor",
+   "published_sast": "2026-12-08 21:25 SAST",
+   "published_ts": 1796757948.0,
+   "source": "Game Developer",
+   "summary": "'I just felt like we had unfinished business.'",
+   "title": "Camouflaj rises from the ashes after near-shutdown at Meta"
   },
   {
    "id": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
@@ -123,6 +135,18 @@
    "source": "Gematsu",
    "summary": "PlayStation India Hero Project title and cosmic survival racing game METEORA: The Race Against Spacetime \u2026",
    "title": "METEORA: The Race Against Spacetime launches in spring 2027"
+  },
+  {
+   "id": "https://www.gematsu.com/?p=1091548",
+   "key": "3afb20c52e5a475c",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/camouflaj-returns-as-independent-studio",
+   "priority": "minor",
+   "published_sast": "2026-12-08 21:09 SAST",
+   "published_ts": 1796756972.0,
+   "source": "Gematsu",
+   "summary": "Camouflaj, the studio behind Batman: Arkham Shadow and Marvel\u2019s Iron Man VR, has split from \u2026",
+   "title": "Camouflaj returns as independent studio"
   },
   {
    "id": "https://www.gematsu.com/?p=1091538",
@@ -470,6 +494,7 @@
   "3ad8b7429cab3e63": 1796308511,
   "3aeffc66c7dd6dcc": 1796299831,
   "3af8c98ff856dfa1": 1796115148,
+  "3afb20c52e5a475c": 1796759119,
   "3b19ff04477b1f2f": 1796115148,
   "3b28e24c77f38b75": 1796670152,
   "3b2ac9543ad351b0": 1796115148,
@@ -1032,6 +1057,7 @@
   "99dd94a870ed16d7": 1796115148,
   "99f3d9dfe17d4a64": 1796299831,
   "99fd853713ca0bd2": 1796115148,
+  "9a110ec74ba7b0e2": 1796759119,
   "9a1d431401c29267": 1796437760,
   "9a41aa102ff896d8": 1796141513,
   "9a7d9b01ae7dafe0": 1796115148,
@@ -1521,6 +1547,7 @@
   "L94b98302e476ddd": 1796745699,
   "L94d0ba46ed08368": 1796704968,
   "L94e1925493f4c6d": 1796272944,
+  "L951ee453846fd6d": 1796759119,
   "L957d02e262d9dd4": 1796670152,
   "L95820ed58f2a4e7": 1796427092,
   "L95e5d349704e7d6": 1796234724,
@@ -1599,6 +1626,7 @@
   "La9052bdab502b4f": 1796306731,
   "La93c20de1a33971": 1796533858,
   "La96aaa8dcd12125": 1796158749,
+  "La9b8ffb6a967ebc": 1796759119,
   "Laa3dd8a8ef449cc": 1796158749,
   "Laaa3bb14f4146d0": 1796380904,
   "Laaac8376bfd9f69": 1796158749,
@@ -1751,6 +1779,7 @@
   "Le16f5a575d89517": 1796158749,
   "Le198fe5c6ed60a2": 1796752938,
   "Le1c113cf7eac76a": 1796158749,
+  "Le1c56802476ec74": 1796759119,
   "Le1c8d0c21e59642": 1796189114,
   "Le2aa91becb09c4e": 1796712419,
   "Le395ffac2b9e777": 1796222123,
@@ -2004,6 +2033,7 @@
   "bb0da33b137c1a2a": 1796359249,
   "bb23ed4e647fa321": 1796220049,
   "bb4b4b75d26b9dc7": 1796141513,
+  "bc05d1cf3c6df2d3": 1796759119,
   "bc2bb832f03c1706": 1796115148,
   "bc4b2a66bb194e11": 1796738742,
   "bc790ce6e85de6f1": 1796115148,
