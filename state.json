@@ -5,7 +5,7 @@
   "2026-12-04": 3,
   "2026-12-05": 1,
   "2026-12-07": 3,
-  "2026-12-08": 2
+  "2026-12-08": 3
  },
  "initialized": [
   "https://store.steampowered.com/feeds/news.xml",
@@ -85,22 +85,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796737820,
- "last_sent": 1796736700,
- "pending": [
-  {
-   "id": "https://www.pocketgamer.biz/eu-designates-amazon-and-microsoft-as-cloud-gatekeepers-under-dma/",
-   "key": "28965a508157ec04",
-   "kind": "secondary",
-   "link": "https://www.pocketgamer.biz/eu-designates-amazon-and-microsoft-as-cloud-gatekeepers-under-dma/",
-   "priority": "minor",
-   "published_sast": "2026-12-08 14:19 SAST",
-   "published_ts": 1796732340.0,
-   "source": "PocketGamer.biz",
-   "summary": "The European Commission has designated Amazon Web Services (AWS) and Microsoft Azure as the first cloud computing services to fall under the Digital Markets Act (DMA). Amazon and Microsoft now have six months to ensure their cloud services comply with the relevant DMA\u2026",
-   "title": "EU designates Amazon and Microsoft as cloud gatekeepers under DMA"
-  }
- ],
+ "last_run": 1796738119,
+ "last_sent": 1796738119,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -1593,6 +1580,7 @@
   "Lcb4e21693d08079": 1796234724,
   "Lccc393837954ebe": 1796209848,
   "Lccc65255bc62988": 1796427092,
+  "Lcd310ccfc046fa2": 1796738119,
   "Lcd5e50e2831fe49": 1796670152,
   "Lcda57030a0e50e9": 1796704968,
   "Lce184e5bb2ab5cb": 1796300724,
@@ -2280,6 +2268,7 @@
   "fd2e3d0f95cdcfe3": 1796115148,
   "fd73aa868fa4ab36": 1796158749,
   "fdbf294d23530bc7": 1796115148,
+  "fe1cc38ce212b18a": 1796738119,
   "fe32b68383928d3c": 1796115148,
   "fe941857aae02962": 1796158749,
   "fe95370dd4c87687": 1796240168,
