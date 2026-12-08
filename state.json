@@ -85,9 +85,34 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796757326,
+ "last_run": 1796757619,
  "last_sent": 1796757326,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
+   "key": "8238501d30755137",
+   "kind": "secondary",
+   "link": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
+   "priority": "minor",
+   "published_sast": "2026-12-08 21:16 SAST",
+   "published_ts": 1796757370.0,
+   "source": "Game Developer",
+   "summary": "Rayman Legends: Retold features a hidden code to activate some lines of text that protest the use of AI in games over human developers.",
+   "title": "Ubisoft developers sneak anti-AI message into new Rayman title"
+  },
+  {
+   "id": "https://www.gematsu.com/?p=1091538",
+   "key": "2572547370529e28",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/lumines-arise-coming-to-quest-3-on-december-14",
+   "priority": "minor",
+   "published_sast": "2026-12-08 21:08 SAST",
+   "published_ts": 1796756903.0,
+   "source": "Gematsu",
+   "summary": "Publisher and developer Enhance, and developers Monstars and Camouflaj will release rhythm puzzle game Lumines \u2026",
+   "title": "Lumines Arise coming to Quest 3 on December 14"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -316,6 +341,7 @@
   "24998b438375a03f": 1796115148,
   "24c9f117e42300e3": 1796209848,
   "255fb4d63370e493": 1796539865,
+  "2572547370529e28": 1796757619,
   "257e48aa2c725f33": 1796115148,
   "25f2b4020316e8fe": 1796115148,
   "26701ac29cd30492": 1796140893,
@@ -846,6 +872,7 @@
   "81d4498bab98862d": 1796670152,
   "8212de70fc34f361": 1796141513,
   "821b97ae80eaec65": 1796427092,
+  "8238501d30755137": 1796757619,
   "824debfbf1b7505f": 1796648783,
   "8269bb244f69d612": 1796115148,
   "833477ac479fcc45": 1796317237,
@@ -1217,6 +1244,7 @@
   "L40367232e068bd9": 1796359249,
   "L405a49a2036e809": 1796402045,
   "L40856ef9e52fc63": 1796619971,
+  "L40a91c08082ad66": 1796757619,
   "L40bcf391c440e77": 1796662203,
   "L4154a0770a40ce9": 1796310226,
   "L41cf011c03deaf6": 1796223935,
@@ -1676,6 +1704,7 @@
   "Ld477ee79a8a9d96": 1796272944,
   "Ld480bd050e6f172": 1796380904,
   "Ld494e963c577099": 1796653229,
+  "Ld495b4800b1c3d3": 1796757619,
   "Ld4e79df2d42ac00": 1796402045,
   "Ld5260aa3acaa831": 1796328031,
   "Ld76ac89fce9f61a": 1796648783,
