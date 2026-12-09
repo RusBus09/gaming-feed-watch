@@ -6,7 +6,7 @@
   "2026-12-05": 1,
   "2026-12-07": 3,
   "2026-12-08": 7,
-  "2026-12-09": 1
+  "2026-12-09": 2
  },
  "initialized": [
   "https://store.steampowered.com/feeds/news.xml",
@@ -86,70 +86,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796800110,
- "last_sent": 1796799682,
- "pending": [
-  {
-   "id": "https://www.gamedeveloper.com/extended-reality/camouflaj-rises-from-the-ashes-after-near-shutdown-at-meta",
-   "key": "9a110ec74ba7b0e2",
-   "kind": "secondary",
-   "link": "https://www.gamedeveloper.com/extended-reality/camouflaj-rises-from-the-ashes-after-near-shutdown-at-meta",
-   "priority": "minor",
-   "published_sast": "2026-12-08 21:25 SAST",
-   "published_ts": 1796757948.0,
-   "source": "Game Developer",
-   "summary": "'I just felt like we had unfinished business.'",
-   "title": "Camouflaj rises from the ashes after near-shutdown at Meta"
-  },
-  {
-   "id": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
-   "key": "8238501d30755137",
-   "kind": "secondary",
-   "link": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
-   "priority": "minor",
-   "published_sast": "2026-12-08 21:16 SAST",
-   "published_ts": 1796757370.0,
-   "source": "Game Developer",
-   "summary": "Rayman Legends: Retold features a hidden code to activate some lines of text that protest the use of AI in games over human developers.",
-   "title": "Ubisoft developers sneak anti-AI message into new Rayman title"
-  },
-  {
-   "id": "https://www.gematsu.com/?p=1091541",
-   "key": "5fe552d177c55ce1",
-   "kind": "secondary",
-   "link": "https://www.gematsu.com/2026/12/meteora-the-race-against-spacetime-launches-in-spring-2027",
-   "priority": "minor",
-   "published_sast": "2026-12-08 21:14 SAST",
-   "published_ts": 1796757247.0,
-   "source": "Gematsu",
-   "summary": "PlayStation India Hero Project title and cosmic survival racing game METEORA: The Race Against Spacetime \u2026",
-   "title": "METEORA: The Race Against Spacetime launches in spring 2027"
-  },
-  {
-   "id": "https://www.gematsu.com/?p=1091548",
-   "key": "3afb20c52e5a475c",
-   "kind": "secondary",
-   "link": "https://www.gematsu.com/2026/12/camouflaj-returns-as-independent-studio",
-   "priority": "minor",
-   "published_sast": "2026-12-08 21:09 SAST",
-   "published_ts": 1796756972.0,
-   "source": "Gematsu",
-   "summary": "Camouflaj, the studio behind Batman: Arkham Shadow and Marvel\u2019s Iron Man VR, has split from \u2026",
-   "title": "Camouflaj returns as independent studio"
-  },
-  {
-   "id": "https://www.gematsu.com/?p=1091538",
-   "key": "2572547370529e28",
-   "kind": "secondary",
-   "link": "https://www.gematsu.com/2026/12/lumines-arise-coming-to-quest-3-on-december-14",
-   "priority": "minor",
-   "published_sast": "2026-12-08 21:08 SAST",
-   "published_ts": 1796756903.0,
-   "source": "Gematsu",
-   "summary": "Publisher and developer Enhance, and developers Monstars and Camouflaj will release rhythm puzzle game Lumines \u2026",
-   "title": "Lumines Arise coming to Quest 3 on December 14"
-  }
- ],
+ "last_run": 1796800674,
+ "last_sent": 1796800674,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -240,6 +179,7 @@
   "0f262aeb49a41274": 1796140893,
   "0f5c9651366dbc8e": 1796115148,
   "0f813a794c56accb": 1796115148,
+  "0fdeda310c46b32d": 1796800674,
   "0fe56936ae299e31": 1796115148,
   "0febea1d53f3119c": 1796641648,
   "100d6c9cdf496911": 1796755834,
@@ -1941,6 +1881,7 @@
   "Lf95a414dae326ad": 1796158749,
   "Lf97a87af08aad9e": 1796280024,
   "Lf9f78bf750281d1": 1796272944,
+  "Lfa4aeeae0b06931": 1796800674,
   "Lfa77d680c550e4e": 1796160620,
   "Lfadf3c2dac386ce": 1796330113,
   "Lfb45cf3a901d88f": 1796713489,
