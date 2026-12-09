@@ -86,9 +86,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796832985,
+ "last_run": 1796833903,
  "last_sent": 1796832985,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.gematsu.com/?p=1091782",
+   "key": "452f40b87b88842d",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/drunken-goddess-reflux-sales-top-one-million",
+   "priority": "minor",
+   "published_sast": "2026-12-09 18:16 SAST",
+   "published_ts": 1796833008.0,
+   "source": "Gematsu",
+   "summary": "Total sales for Russian roulette drinking survival game Drunken Goddess Reflux have surpassed one million \u2026",
+   "title": "Drunken Goddess Reflux sales top one million"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -521,6 +534,7 @@
   "44cab5a07171cc08": 1796115148,
   "44fe3fa82a62c781": 1796115148,
   "452a10e9a15f464a": 1796140893,
+  "452f40b87b88842d": 1796833903,
   "454216ad7d7ff54f": 1796783787,
   "4554287be792e78e": 1796141513,
   "45740fddf714384a": 1796828514,
@@ -1966,6 +1980,7 @@
   "Lfa4aeeae0b06931": 1796800674,
   "Lfa77d680c550e4e": 1796160620,
   "Lfadf3c2dac386ce": 1796330113,
+  "Lfaf9f7ffc6f0409": 1796833903,
   "Lfb45cf3a901d88f": 1796713489,
   "Lfb46e9c32524135": 1796648783,
   "Lfb6158007985777": 1796310226,
