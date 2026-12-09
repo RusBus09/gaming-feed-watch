@@ -86,9 +86,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796817692,
+ "last_run": 1796818575,
  "last_sent": 1796817692,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.gamesindustry.biz/paradox-explains-how-ai-is-used-in-development-workflows-following-crusader-kings-3-dlc-backlash",
+   "key": "c9ea6a9685a368af",
+   "kind": "secondary",
+   "link": "https://www.gamesindustry.biz/paradox-explains-how-ai-is-used-in-development-workflows-following-crusader-kings-3-dlc-backlash",
+   "priority": "minor",
+   "published_sast": "2026-12-09 14:09 SAST",
+   "published_ts": 1796818160.0,
+   "source": "GamesIndustry.biz",
+   "summary": "Several leads at Paradox Interactive have outlined how AI is used as a tool during development following backlash over its use in DLC for Crusader Kings 3. Read more",
+   "title": "Paradox explains how AI is used in development workflows following Crusader Kings 3 DLC backlash"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -298,6 +311,7 @@
   "208984bbb23741d6": 1796141513,
   "209727060a07efca": 1796288881,
   "20b84fe0663185b6": 1796115148,
+  "20c7eb03c80432cd": 1796818575,
   "20ca0cfe71390509": 1796115148,
   "20d8070f48d5153c": 1796315737,
   "21388841c99788fa": 1796427092,
@@ -1196,6 +1210,7 @@
   "L20506a05920d61c": 1796427092,
   "L205562d8a194f92": 1796223935,
   "L208218c47341d29": 1796704968,
+  "L20ba915a3a6cb35": 1796818575,
   "L21668bc7328c2a3": 1796791848,
   "L2181f5b22a9f498": 1796189114,
   "L21ad8f25a0ee683": 1796158749,
@@ -1894,6 +1909,7 @@
   "Lf0c7260d4ee0687": 1796810484,
   "Lf0f17ae1ffc08d5": 1796619971,
   "Lf131993e95519bf": 1796583060,
+  "Lf1426e58e0f98be": 1796818575,
   "Lf160717c3907ecf": 1796330113,
   "Lf17c2a8f484d399": 1796158749,
   "Lf1960f423d0930c": 1796272944,
@@ -2198,6 +2214,7 @@
   "c93861e6cb6d7c52": 1796115148,
   "c9412ff2598f191a": 1796608525,
   "c97c122f2d45f4cb": 1796115148,
+  "c9ea6a9685a368af": 1796818575,
   "c9ed8244e7689cd8": 1796670152,
   "ca5de25ec1f3690e": 1796272944,
   "ca78b6f5e2fe9e5f": 1796670152,
