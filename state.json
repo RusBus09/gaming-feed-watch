@@ -86,9 +86,21 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796812286,
+ "last_run": 1796813178,
  "last_sent": 1796810484,
  "pending": [
+  {
+   "id": "https://www.pocketgamer.biz/metamob-studios-raises-565m-to-build-ugc-gaming-business-in-india/",
+   "key": "5cd03ab0dd39d4ea",
+   "kind": "secondary",
+   "link": "https://www.pocketgamer.biz/metamob-studios-raises-565m-to-build-ugc-gaming-business-in-india/",
+   "priority": "minor",
+   "published_sast": "2026-12-09 12:40 SAST",
+   "published_ts": 1796812800.0,
+   "source": "PocketGamer.biz",
+   "summary": "Bengaluru-based MetaMob Studios has raised $5.65 million in a seed funding round to build a global user-generated content gaming company from India. Founded by Saikat Mondal, Ajay Pratap Singh and Anirudh Kumar, MetaMob develops original UGC games and acquires existing titles\u2026",
+   "title": "MetaMob Studios raises $5.65m to build UGC gaming business in India"
+  },
   {
    "id": "https://www.nintendolife.com/#article-209958",
    "key": "4cb28f3a005a81ba",
@@ -678,6 +690,7 @@
   "5b58423604fb13ab": 1796158749,
   "5be123e72f3b1454": 1796213122,
   "5be15bf393214cc3": 1796319432,
+  "5cd03ab0dd39d4ea": 1796813178,
   "5cf7cde1e9bb1512": 1796299831,
   "5cffc7a1482daf4a": 1796141513,
   "5d415e6d0b017a28": 1796380904,
@@ -1794,6 +1807,7 @@
   "Lcf4c73d79350a6d": 1796308822,
   "Lcf595a66d6cd58a": 1796189114,
   "Lcf9a3b37464577d": 1796370646,
+  "Lcfe26b6a5237d8e": 1796813178,
   "Ld04972b1827b47f": 1796427092,
   "Ld05dadd86b332b6": 1796204124,
   "Ld092c266e4dc877": 1796299831,
