@@ -6,7 +6,7 @@
   "2026-12-05": 1,
   "2026-12-07": 3,
   "2026-12-08": 7,
-  "2026-12-09": 3
+  "2026-12-09": 4
  },
  "initialized": [
   "https://store.steampowered.com/feeds/news.xml",
@@ -86,22 +86,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796841130,
- "last_sent": 1796840180,
- "pending": [
-  {
-   "id": "https://unity.com/blog/hell-maiden-unity-timeline-level-design",
-   "key": "064dcffbd15c08f7",
-   "kind": "official",
-   "link": "https://unity.com/blog/hell-maiden-unity-timeline-level-design",
-   "priority": "minor",
-   "published_sast": "2026-12-09 02:00 SAST",
-   "published_ts": 1796774400.0,
-   "source": "Unity Blog",
-   "summary": "AstralShift built custom Unity Timeline tracks and clips to schedule enemy waves, quests, and boss fights across each 12-minute run in roguelite Hell Maiden.",
-   "title": "How Hell Maiden uses Unity\u2019s Timeline for roguelite levels"
-  }
- ],
+ "last_run": 1796841983,
+ "last_sent": 1796841983,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -693,6 +680,7 @@
   "59fd78615f162e0a": 1796158749,
   "5a232cde9058e48f": 1796115148,
   "5a379424cf1fe522": 1796359249,
+  "5a5a07031a1880d3": 1796841983,
   "5a64951c6e76e236": 1796706065,
   "5acc0067e29d7fc3": 1796158749,
   "5ae35a015d667cc5": 1796141513,
@@ -1383,6 +1371,7 @@
   "L44557919c75aa89": 1796724982,
   "L44661a5f2f24c65": 1796359249,
   "L447c98ed653d6cb": 1796299831,
+  "L44846521f1a069f": 1796841983,
   "L44ca69b277fa984": 1796214919,
   "L44cbea5934ea460": 1796300127,
   "L44f66863dabe9df": 1796783787,
@@ -1723,6 +1712,7 @@
   "La404d4615ff2ffe": 1796158749,
   "La499773b18a4671": 1796370646,
   "La4ff1e35ddc9b0f": 1796470359,
+  "La50233ff026bdb5": 1796841983,
   "La52d48a3e913d99": 1796299831,
   "La61753235012596": 1796648783,
   "La61a4052b7b3cbc": 1796199258,
@@ -2027,6 +2017,7 @@
   "Lfb6158007985777": 1796310226,
   "Lfb65689ac97da62": 1796359249,
   "Lfc1835c25d3bd58": 1796650823,
+  "Lfc5484f78883e08": 1796841983,
   "Lfcefa15502a357f": 1796158749,
   "Lfd4bf59553c3dc8": 1796313930,
   "Lfd553d0e90e3d00": 1796791848,
@@ -2232,6 +2223,7 @@
   "bd450485bd494d1c": 1796115148,
   "bd54daf9f81bd740": 1796115148,
   "bd9795ddfcb8f124": 1796324431,
+  "bdc4c8551745824c": 1796841983,
   "bde392fbcb247212": 1796115148,
   "be0d4a25f598937c": 1796115148,
   "be2213b813abe5b4": 1796589114,
@@ -2432,6 +2424,7 @@
   "d9a239bd6b1d71ac": 1796158853,
   "d9c800bfcc5029d8": 1796115148,
   "d9dd9a3319b159c8": 1796204124,
+  "d9df6f56b15fdb9b": 1796841983,
   "da15c3791693b196": 1796815877,
   "da41f770892b1c34": 1796199258,
   "da4cae9fe7d1c792": 1796158853,
