@@ -86,9 +86,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796836827,
+ "last_run": 1796837129,
  "last_sent": 1796836587,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.gamedeveloper.com/design/obituary-lucasarts-veteran-hal-barwood-has-passed-away-at-86",
+   "key": "03dbb648da380d5f",
+   "kind": "secondary",
+   "link": "https://www.gamedeveloper.com/design/obituary-lucasarts-veteran-hal-barwood-has-passed-away-at-86",
+   "priority": "minor",
+   "published_sast": "2026-12-09 17:29 SAST",
+   "published_ts": 1796830176.0,
+   "source": "Game Developer",
+   "summary": "A legendary filmmaker that took his wealth of knowledge to make enduring video game classics at LucasArts and as a consultant, Barwood has passed away.",
+   "title": "Obituary: LucasArts veteran Hal Barwood has passed away at 86"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -111,6 +124,7 @@
   "03a4ca0dda24baae": 1796827578,
   "03c03d2b77280a30": 1796115148,
   "03cab09ce450090b": 1796115148,
+  "03dbb648da380d5f": 1796837129,
   "0458c31d68fbe711": 1796783787,
   "04771bfec9abd311": 1796807314,
   "0478748c4a62213e": 1796402045,
@@ -1475,6 +1489,7 @@
   "L692a4e7c5fde24c": 1796220049,
   "L696bf4d592599b5": 1796589114,
   "L699e4cb36e39fab": 1796158749,
+  "L6ad03bcf2c91b5c": 1796837129,
   "L6b64ca056f3c3d3": 1796649869,
   "L6b827ca8eb7ae3f": 1796209848,
   "L6bef66cf2f56b11": 1796704968,
