@@ -86,9 +86,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796810484,
+ "last_run": 1796811408,
  "last_sent": 1796810484,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.nintendolife.com/#article-209958",
+   "key": "4cb28f3a005a81ba",
+   "kind": "secondary",
+   "link": "https://www.nintendolife.com/guides/pokemon-pokopia-dazzling-decorations-dlc-how-to-start-begin",
+   "priority": "minor",
+   "published_sast": "2026-12-09 12:14 SAST",
+   "published_ts": 1796811298.0,
+   "source": "Nintendo Life",
+   "summary": "Style it out. Dazzling Decorations is the second major DLC update for Pok\u00e9mon Pokopia. Available for those with the Pok\u00e9mon Pokopia Expansion Pass from December 2026, it introduces accessories for Pok\u00e9mon to wear, as well as stages you can arrange for themed photos. There are\u2026",
+   "title": "Guide: How To Start The Dazzling Decorations DLC In Pok\u00e9mon Pokopia"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -560,6 +573,7 @@
   "4bef57cc106a71e0": 1796189114,
   "4c828acf621363cc": 1796359249,
   "4c9f45d44281e3c4": 1796286694,
+  "4cb28f3a005a81ba": 1796811408,
   "4cba3291c84e28c6": 1796402045,
   "4cc5d3273ab65ac3": 1796230834,
   "4cecffcfc4e2a1c6": 1796115148,
@@ -1748,6 +1762,7 @@
   "Lc5eb892076f73ef": 1796315737,
   "Lc645fd974ebf4c6": 1796716885,
   "Lc70ec4733d79bd8": 1796238330,
+  "Lc71420adbe12d17": 1796811408,
   "Lc74cbe0abe57b8b": 1796619971,
   "Lc775b7f3fcc09f7": 1796199258,
   "Lc7843323e8c3d1c": 1796220328,
