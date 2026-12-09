@@ -86,7 +86,7 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796821853,
+ "last_run": 1796823977,
  "last_sent": 1796817692,
  "pending": [
   {
@@ -136,6 +136,18 @@
    "source": "Gematsu",
    "summary": "Console Archives Front Line will launch for PlayStation 5 and Switch 2 on December 3 \u2026",
    "title": "Console Archives Front Line launches December 10"
+  },
+  {
+   "id": "https://www.gematsu.com/?p=1091723",
+   "key": "f29c89c9fb4378ec",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/echoes-of-aincrad-sword-art-online-dlc-genesis-maidens-launches-december-18",
+   "priority": "minor",
+   "published_sast": "2026-12-09 11:10 SAST",
+   "published_ts": 1796807425.0,
+   "source": "Gematsu",
+   "summary": "Echoes of Aincrad: Sword Art Online downloadable content \u201cGenesis Maidens\u201d will launch on December 18, \u2026",
+   "title": "Echoes of Aincrad: Sword Art Online DLC \u2018Genesis Maidens\u2019 launches December 18"
   },
   {
    "id": "https://www.gematsu.com/?p=1091583",
@@ -1839,6 +1851,7 @@
   "Lc8496a2ab531d66": 1796704968,
   "Lc8dfe226cc3e803": 1796670152,
   "Lc9097dba8c0254a": 1796295627,
+  "Lc9503fe0326936f": 1796823977,
   "Lc99f1093e33e6d4": 1796783787,
   "Lcb0b9ec58ea7510": 1796402045,
   "Lcb3a3f7139be7c2": 1796199258,
@@ -2549,6 +2562,7 @@
   "f26ef82505160b21": 1796299831,
   "f279c792eb921ca6": 1796314221,
   "f28d9a018e8e4c06": 1796140893,
+  "f29c89c9fb4378ec": 1796823977,
   "f2be2e2b97ded0fe": 1796648783,
   "f316de8383189ecd": 1796158749,
   "f31cf0b51fc954fa": 1796141513,
