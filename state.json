@@ -86,7 +86,7 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796835742,
+ "last_run": 1796835986,
  "last_sent": 1796834785,
  "pending": [
   {
@@ -100,6 +100,18 @@
    "source": "Xbox Wire",
    "summary": "Don\u2019t Fret, available now on XBOX Series X|S, is a first-person psychological survival horror game where you play as a guitar trapped inside a nightmarish music school. With a roughly 10-hour campaign filled with twisted characters, musical puzzles, and grotesque horrors, Don\u2019t\u2026",
    "title": "From Children\u2019s Book to Horror Game: The Story of Don\u2019t Fret"
+  },
+  {
+   "id": "https://www.gematsu.com/?p=1091727",
+   "key": "a7c326edf598d3f2",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/ustwo-games-announces-owl-adventure-game-hoot-for-consoles-pc",
+   "priority": "minor",
+   "published_sast": "2026-12-09 19:04 SAST",
+   "published_ts": 1796835895.0,
+   "source": "Gematsu",
+   "summary": "Monument Valley and Alba: A Wildlife Adventure developer ustwo games has announced Hoot, a new \u2026",
+   "title": "ustwo games announces owl adventure game Hoot for consoles, PC"
   },
   {
    "id": "https://www.siliconera.com/?p=1128663",
@@ -1228,6 +1240,7 @@
   "L17808eda7307df1": 1796234493,
   "L17c08893f41843e": 1796796984,
   "L17d9336b302cffb": 1796470359,
+  "L17e1c0d123e09fc": 1796835986,
   "L18095bf9913403e": 1796158749,
   "L18d8cf46bad96a9": 1796199258,
   "L19271bca180aea0": 1796427092,
@@ -1940,6 +1953,7 @@
   "Lea048167b6ab2f1": 1796807314,
   "Lea0f336f3831f81": 1796359249,
   "Lea1d81a78f06436": 1796288881,
+  "Lea9365aaf40a538": 1796835986,
   "Leb4f1c2cbfeec87": 1796203823,
   "Lebae6aa04aa0538": 1796402045,
   "Lebf3d8f777f042f": 1796704968,
@@ -2082,6 +2096,7 @@
   "a78501c89829fa8d": 1796115148,
   "a79e114ba644ec28": 1796359249,
   "a7acf685cae9f019": 1796115148,
+  "a7c326edf598d3f2": 1796835986,
   "a8033edfd42facc7": 1796115148,
   "a806e505446ee862": 1796115148,
   "a813163fddba45eb": 1796224232,
@@ -2239,6 +2254,7 @@
   "c390d6e9e950207e": 1796832985,
   "c3a6aaac5625c77e": 1796670152,
   "c3c39119f1629c80": 1796115148,
+  "c3cf62e68ddb47ae": 1796835986,
   "c3e1767c4c7e9ad7": 1796758522,
   "c4158d5dedd5e3b3": 1796402045,
   "c41eba52cf8e60b7": 1796115148,
