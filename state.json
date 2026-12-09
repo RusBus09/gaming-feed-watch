@@ -86,7 +86,7 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796825775,
+ "last_run": 1796826020,
  "last_sent": 1796824926,
  "pending": [
   {
@@ -100,6 +100,18 @@
    "source": "PlayStation Blog",
    "summary": "The Gran Turismo 7 experience continues to grow as Spec IV Part 2 arrives today, bringing new cars, fresh challenges, and more ways to share the joy of driving. From the return of the iconic Autumn Ring circuit to the introduction of Family Mode, this update offers something\u2026",
    "title": "Gran Turismo 7 Spec IV (Part 2) launches today, The Playerbase winner announced"
+  },
+  {
+   "id": "https://huggingface.co/blog/recall-eval",
+   "key": "d9950ba5c9e0dcc7",
+   "kind": "official",
+   "link": "https://huggingface.co/blog/recall-eval",
+   "priority": "minor",
+   "published_sast": "2026-12-09 02:00 SAST",
+   "published_ts": 1796774400.0,
+   "source": "Hugging Face Blog (filtered)",
+   "summary": "",
+   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval"
   },
   {
    "id": "https://www.gematsu.com/?p=1091737",
@@ -1255,6 +1267,7 @@
   "L257bab04e1f6a92": 1796272944,
   "L25906f545ad2023": 1796746603,
   "L25b96d9bdf707c8": 1796704968,
+  "L26005cd2c688a9c": 1796826020,
   "L261260f820bec57": 1796735426,
   "L26bada40101cc7b": 1796730384,
   "L26bde4e65fa0eb6": 1796359249,
@@ -2362,6 +2375,7 @@
   "d91061112eb6b891": 1796115148,
   "d92c104c5c28a878": 1796641648,
   "d93f5dff5053bbc3": 1796141513,
+  "d9950ba5c9e0dcc7": 1796826020,
   "d9a239bd6b1d71ac": 1796158853,
   "d9c800bfcc5029d8": 1796115148,
   "d9dd9a3319b159c8": 1796204124,
