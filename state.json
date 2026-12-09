@@ -86,9 +86,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796828514,
+ "last_run": 1796829386,
  "last_sent": 1796828514,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.pocketgamer.biz/users-are-already-here-roblox-mohamed-el-sheakh-arab-builders/",
+   "key": "b8cc5e6cf8f66dbe",
+   "kind": "secondary",
+   "link": "https://www.pocketgamer.biz/users-are-already-here-roblox-mohamed-el-sheakh-arab-builders/",
+   "priority": "minor",
+   "published_sast": "2026-12-09 17:05 SAST",
+   "published_ts": 1796828700.0,
+   "source": "PocketGamer.biz",
+   "summary": "When Roblox's Mohamed El Sheakh asks a room who plays games, almost every hand goes up. When he asks who makes them, he expects fewer than one in a hundred. For those who do build, the hard part comes after launch. \"The number one challenge that you would face is getting\u2026",
+   "title": "\"The users are already here\": Why Roblox's Mohamed El Sheakh wants Arab players to become builders"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -1803,6 +1816,7 @@
   "Lcb3a3f7139be7c2": 1796199258,
   "Lcb4ae5c83a985e5": 1796272944,
   "Lcb4e21693d08079": 1796234724,
+  "Lcb9f247193b1ef4": 1796829386,
   "Lcc87b25e8611181": 1796755603,
   "Lccc393837954ebe": 1796209848,
   "Lccc65255bc62988": 1796427092,
@@ -2133,6 +2147,7 @@
   "b77ffee4dad99f3f": 1796643703,
   "b841570f631cde4e": 1796115148,
   "b87075f929b0dbac": 1796810484,
+  "b8cc5e6cf8f66dbe": 1796829386,
   "b8e467a78243c6c4": 1796115148,
   "b8f1f14a41cba743": 1796814444,
   "b931129a8525b5f7": 1796141513,
