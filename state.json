@@ -86,9 +86,21 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796821664,
+ "last_run": 1796821853,
  "last_sent": 1796817692,
  "pending": [
+  {
+   "id": "https://www.pocketgamer.biz/what-does-it-take-to-build-and-sustain-a-game-on-roblox/",
+   "key": "83d012abb4d270cc",
+   "kind": "secondary",
+   "link": "https://www.pocketgamer.biz/what-does-it-take-to-build-and-sustain-a-game-on-roblox/",
+   "priority": "minor",
+   "published_sast": "2026-12-09 15:00 SAST",
+   "published_ts": 1796821200.0,
+   "source": "PocketGamer.biz",
+   "summary": "Roblox has become an important platform for independent developers, offering the possibility to create experiences that can reach a large audience without the infrastructure traditionally needed for multiplayer games development. For Bohdan Verteletskyi, creator of Crazy\u2026",
+   "title": "What does it take to build and sustain a game on Roblox?"
+  },
   {
    "id": "https://www.gematsu.com/?p=1091683",
    "key": "c767fed166c68578",
@@ -965,6 +977,7 @@
   "83ade48ecfda007a": 1796115148,
   "83b2fe7cb1699885": 1796115148,
   "83c4654208f9edf1": 1796227733,
+  "83d012abb4d270cc": 1796821853,
   "8458d2651c5b7739": 1796735426,
   "84788ac9d44c4f68": 1796115148,
   "84ca2b2226943581": 1796189114,
@@ -1489,6 +1502,7 @@
   "L66ac9c0fcad0b9b": 1796783787,
   "L6712880957e9236": 1796783787,
   "L671cd8fd9c9e946": 1796656014,
+  "L675c35a9c894b34": 1796821853,
   "L67e4196f64b5971": 1796745699,
   "L68b646d98c4415e": 1796299831,
   "L692a4e7c5fde24c": 1796220049,
