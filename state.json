@@ -86,9 +86,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796838319,
+ "last_run": 1796838617,
  "last_sent": 1796838319,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.gematsu.com/?p=1091702",
+   "key": "f43ee240d6e0eab4",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/chaotic-online-co-op-game-dogs-vs-robots-announced-for-pc",
+   "priority": "minor",
+   "published_sast": "2026-12-09 19:37 SAST",
+   "published_ts": 1796837842.0,
+   "source": "Gematsu",
+   "summary": "Tender Claws has announced Dogs vs. Robots, a \u201cchaotic online cooperative game where players take \u2026",
+   "title": "Chaotic online co-op game Dogs vs. Robots announced for PC"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -1927,6 +1940,7 @@
   "Lea0f336f3831f81": 1796359249,
   "Lea1d81a78f06436": 1796288881,
   "Lea9365aaf40a538": 1796835986,
+  "Leb1a97100de2b26": 1796838617,
   "Leb4f1c2cbfeec87": 1796203823,
   "Lebae6aa04aa0538": 1796402045,
   "Lebf3d8f777f042f": 1796704968,
@@ -2565,6 +2579,7 @@
   "f39ec7775f5031fa": 1796115148,
   "f3a2a4899a927a02": 1796115148,
   "f41acaa279b89dae": 1796745699,
+  "f43ee240d6e0eab4": 1796838617,
   "f4574d81ca72a749": 1796470359,
   "f45d44a0ff680bd5": 1796158749,
   "f4731bb3d2dc32fb": 1796115148,
