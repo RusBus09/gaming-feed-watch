@@ -86,7 +86,7 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796818575,
+ "last_run": 1796819486,
  "last_sent": 1796817692,
  "pending": [
   {
@@ -100,6 +100,30 @@
    "source": "GamesIndustry.biz",
    "summary": "Several leads at Paradox Interactive have outlined how AI is used as a tool during development following backlash over its use in DLC for Crusader Kings 3. Read more",
    "title": "Paradox explains how AI is used in development workflows following Crusader Kings 3 DLC backlash"
+  },
+  {
+   "id": "https://www.gematsu.com/?p=1091584",
+   "key": "ba725fb67acf23dd",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/console-archives-front-line-launches-december-10",
+   "priority": "minor",
+   "published_sast": "2026-12-09 12:10 SAST",
+   "published_ts": 1796811049.0,
+   "source": "Gematsu",
+   "summary": "Console Archives Front Line will launch for PlayStation 5 and Switch 2 on December 3 \u2026",
+   "title": "Console Archives Front Line launches December 10"
+  },
+  {
+   "id": "https://www.gematsu.com/?p=1091583",
+   "key": "42b887c17e727084",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/arcade-archives-space-chaser-launches-december-10",
+   "priority": "minor",
+   "published_sast": "2026-12-09 10:10 SAST",
+   "published_ts": 1796803850.0,
+   "source": "Gematsu",
+   "summary": "Arcade Archives 2 Space Chaser will launch for PlayStation 5, Xbox Series, and Switch 2, and \u2026",
+   "title": "Arcade Archives Space Chaser launches December 10"
   }
  ],
  "seen": {
@@ -514,6 +538,7 @@
   "427d7f204ac399c4": 1796115148,
   "42813dfa33e98c1d": 1796140893,
   "4292708f2d172c02": 1796115148,
+  "42b887c17e727084": 1796819486,
   "42ba866d5eadd9b2": 1796115148,
   "4322c0fd69521cac": 1796783787,
   "4345866e6c8b317a": 1796115148,
@@ -1333,6 +1358,7 @@
   "L42e889eff31a64b": 1796218568,
   "L43421c86f527ffe": 1796732181,
   "L43590d9873aaad7": 1796792505,
+  "L43845ba499bd118": 1796819486,
   "L44557919c75aa89": 1796724982,
   "L44661a5f2f24c65": 1796359249,
   "L447c98ed653d6cb": 1796299831,
@@ -1409,6 +1435,7 @@
   "L5bb50470379c69a": 1796704968,
   "L5bdc30f8dde3c9b": 1796739033,
   "L5bf3d0233b7571b": 1796292217,
+  "L5c82cfbba5a78ff": 1796819486,
   "L5c8e3d3783522e4": 1796704968,
   "L5d86b83f6f4e4c9": 1796359249,
   "L5ddb09f209d46d6": 1796402045,
@@ -2124,6 +2151,7 @@
   "b99499728d4b8092": 1796209848,
   "b9bc8ee8428313ba": 1796115148,
   "ba5a643e2e076aad": 1796115148,
+  "ba725fb67acf23dd": 1796819486,
   "ba780e103a5393f6": 1796732181,
   "ba8a48530f9b226e": 1796706322,
   "ba981a2d79bbdeda": 1796704968,
