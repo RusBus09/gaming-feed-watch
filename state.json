@@ -86,9 +86,34 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796834785,
+ "last_run": 1796835742,
  "last_sent": 1796834785,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://news.xbox.com/en-us/?p=229059",
+   "key": "76566a868916e9d8",
+   "kind": "official",
+   "link": "https://news.xbox.com/en-us/2026/12/09/dont-fret-childrens-story-to-horror/",
+   "priority": "minor",
+   "published_sast": "2026-12-09 19:00 SAST",
+   "published_ts": 1796835600.0,
+   "source": "Xbox Wire",
+   "summary": "Don\u2019t Fret, available now on XBOX Series X|S, is a first-person psychological survival horror game where you play as a guitar trapped inside a nightmarish music school. With a roughly 10-hour campaign filled with twisted characters, musical puzzles, and grotesque horrors, Don\u2019t\u2026",
+   "title": "From Children\u2019s Book to Horror Game: The Story of Don\u2019t Fret"
+  },
+  {
+   "id": "https://www.siliconera.com/?p=1128663",
+   "key": "7cfb5f47b2199b1b",
+   "kind": "secondary",
+   "link": "https://www.siliconera.com/3-0-pokemon-pokopia-patch-adds-smearguru-summoning-jam-increases-pokemon-limits/",
+   "priority": "minor",
+   "published_sast": "2026-12-09 19:00 SAST",
+   "published_ts": 1796835600.0,
+   "source": "Siliconera (gacha and JP games)",
+   "summary": "The 3.0 Pokemon Pokopia patch added a Smearguru summoning item and higher character limits alongside DLC support.",
+   "title": "3.0 Pokemon Pokopia Patch Adds Smearguru Summoning Jam, Increases Pokemon Limits"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -833,6 +858,7 @@
   "7612beae760a36b2": 1796141513,
   "7620da6520622317": 1796189114,
   "762c31fef9908e96": 1796141513,
+  "76566a868916e9d8": 1796835742,
   "768878a6f8f1c998": 1796115148,
   "7697a85adf145437": 1796115148,
   "769f6115a60107fe": 1796115148,
@@ -884,6 +910,7 @@
   "7ccb034049c94ab2": 1796189114,
   "7cef8c8f218fa6c0": 1796115148,
   "7cf6f0b0c0f7c101": 1796115148,
+  "7cfb5f47b2199b1b": 1796835742,
   "7d24ec5de8554ff0": 1796115148,
   "7d30b67dabb685cd": 1796295627,
   "7dafde9bee6e4f72": 1796115148,
@@ -1700,6 +1727,7 @@
   "La83f9bfba9ca35b": 1796732181,
   "La850a0cf1489dfc": 1796670152,
   "La85761c23e9c694": 1796299831,
+  "La8626cdec48410f": 1796835742,
   "La866eb509a9ba38": 1796807314,
   "La9052bdab502b4f": 1796306731,
   "La93c20de1a33971": 1796533858,
@@ -1716,6 +1744,7 @@
   "Lac0402758e83fa3": 1796755834,
   "Lac0501ba51e91de": 1796470359,
   "Lac92f71ded4c987": 1796380904,
+  "Laca2791b7ef7e60": 1796835742,
   "Lad4f36e32a8cb42": 1796380904,
   "Lae00277d839cfa8": 1796783787,
   "Lae9602cbe038b07": 1796158749,
