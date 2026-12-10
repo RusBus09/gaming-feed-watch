@@ -86,9 +86,21 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796900470,
+ "last_run": 1796900906,
  "last_sent": 1796898679,
  "pending": [
+  {
+   "id": "https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios",
+   "key": "2e1aabc91a7b2081",
+   "kind": "secondary",
+   "link": "https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios",
+   "priority": "minor",
+   "published_sast": "2026-12-10 13:03 SAST",
+   "published_ts": 1796900590.0,
+   "source": "GamesIndustry.biz",
+   "summary": "Tencent has invested an additional \u20ac448 million in Ubisoft , of which \u20ac350 million is in its subsidiary Vantage Studios. Read more",
+   "title": "Tencent invests additional \u20ac448m in Ubisoft, of which \u20ac350m is in subsidiary Vantage Studios"
+  },
   {
    "id": "https://www.pocketgamer.biz/playstudios-signs-distribution-deal-with-arb-interactive-to-bring-over-50-games-to-modo/",
    "key": "eab680da91ad5d39",
@@ -452,6 +464,7 @@
   "2df0b24d1e4145b4": 1796115148,
   "2dfdc63c5852485c": 1796195111,
   "2e0750afb4fddd16": 1796227733,
+  "2e1aabc91a7b2081": 1796900906,
   "2e421c87ef9ec48a": 1796115148,
   "2e462cacac0f943c": 1796533272,
   "2e48aeb9e659ed8c": 1796115148,
@@ -2071,6 +2084,7 @@
   "Ldd9749d3d6c618a": 1796227733,
   "Lde6000d5a4b69a4": 1796380904,
   "Ldebd4b672dc6187": 1796306731,
+  "Ldf2d70182e2b7ad": 1796900906,
   "Ldf7978377c0c98a": 1796158749,
   "Ldf801e41470e63d": 1796240168,
   "Ldfa85e68aa2b36f": 1796825775,
