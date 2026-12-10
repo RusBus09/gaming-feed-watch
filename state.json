@@ -6,7 +6,7 @@
   "2026-12-07": 3,
   "2026-12-08": 7,
   "2026-12-09": 4,
-  "2026-12-10": 5
+  "2026-12-10": 6
  },
  "initialized": [
   "https://store.steampowered.com/feeds/news.xml",
@@ -86,22 +86,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796912427,
- "last_sent": 1796911526,
- "pending": [
-  {
-   "id": "https://openai.com/index/honoring-human-rights-defenders",
-   "key": "2d6ef0950e836286",
-   "kind": "official",
-   "link": "https://openai.com/index/honoring-human-rights-defenders",
-   "priority": "minor",
-   "published_sast": "2026-12-10 16:00 SAST",
-   "published_ts": 1796911200.0,
-   "source": "OpenAI News",
-   "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-   "title": "Honoring human rights defenders"
-  }
- ],
+ "last_run": 1796913131,
+ "last_sent": 1796913131,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -615,6 +602,7 @@
   "48eef4c4df957986": 1796812286,
   "493863f49588ddcc": 1796290235,
   "49533aedd4cc013d": 1796322427,
+  "4960fbf2ba0d19c6": 1796913131,
   "49792013473b6305": 1796115148,
   "49d6bc0aeefeab21": 1796158749,
   "4a0e2e51b71f51b4": 1796115148,
@@ -1756,6 +1744,7 @@
   "L8ab5bc07565a2d9": 1796704968,
   "L8b5c671d2ff05c6": 1796158749,
   "L8b8b8aeea2c7c95": 1796832985,
+  "L8b988c5a079daf0": 1796913131,
   "L8beb176d24a5d19": 1796204124,
   "L8bf0afbc0d79edd": 1796745699,
   "L8c845ae5884ec2d": 1796634606,
