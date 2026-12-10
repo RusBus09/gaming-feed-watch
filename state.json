@@ -6,7 +6,7 @@
   "2026-12-07": 3,
   "2026-12-08": 7,
   "2026-12-09": 4,
-  "2026-12-10": 6
+  "2026-12-10": 7
  },
  "initialized": [
   "https://store.steampowered.com/feeds/news.xml",
@@ -86,34 +86,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796915751,
- "last_sent": 1796914920,
- "pending": [
-  {
-   "id": "https://openai.com/index/investing-in-san-francisco-housing",
-   "key": "cfff3b4d7f821a92",
-   "kind": "official",
-   "link": "https://openai.com/index/investing-in-san-francisco-housing",
-   "priority": "minor",
-   "published_sast": "2026-12-10 17:00 SAST",
-   "published_ts": 1796914800.0,
-   "source": "OpenAI News",
-   "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-   "title": "Investing in San Francisco"
-  },
-  {
-   "id": "https://www.gamesindustry.biz/we-cant-pretend-that-games-are-just-toys-any-more-war-fantasy-explores-the-diminishing-line-between-military-shooters-and-real-life-war",
-   "key": "d392c4f2a074a2d9",
-   "kind": "secondary",
-   "link": "https://www.gamesindustry.biz/we-cant-pretend-that-games-are-just-toys-any-more-war-fantasy-explores-the-diminishing-line-between-military-shooters-and-real-life-war",
-   "priority": "minor",
-   "published_sast": "2026-12-10 17:12 SAST",
-   "published_ts": 1796915530.0,
-   "source": "GamesIndustry.biz",
-   "summary": "Over the summer, you might have seen a trailer for an upcoming game called War Fantasy . Read more",
-   "title": "\"We can't pretend that games are just toys any more\" \u2013 War Fantasy explores the diminishing line between military shooters and real-life war"
-  }
- ],
+ "last_run": 1796916570,
+ "last_sent": 1796916570,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -1794,6 +1769,7 @@
   "L8f44700a31c2f20": 1796402045,
   "L8f8e5ac8ddc625a": 1796755834,
   "L8faebbe2a7da701": 1796199258,
+  "L8fbd43f32aece1d": 1796916570,
   "L90245d1c25e2ada": 1796724982,
   "L9029b99138c7c7e": 1796832116,
   "L908f393e74c02db": 1796199258,
@@ -2723,6 +2699,7 @@
   "e0fa7ad222fb1b2c": 1796402045,
   "e1058da061842593": 1796878880,
   "e1357f2a59608a46": 1796141513,
+  "e13e0ba85d4f9952": 1796916570,
   "e17f8271984787ca": 1796662203,
   "e1debaffe6d1fb6c": 1796305824,
   "e1f91cc553d90c81": 1796746603,
