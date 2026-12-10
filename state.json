@@ -86,22 +86,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796907322,
- "last_sent": 1796905824,
- "pending": [
-  {
-   "id": "https://www.gematsu.com/?p=1091985",
-   "key": "72e80d744eb40095",
-   "kind": "secondary",
-   "link": "https://www.gematsu.com/2026/12/raiden-fighters-remix-collection-coming-to-pc-on-december-24",
-   "priority": "minor",
-   "published_sast": "2026-12-10 10:00 SAST",
-   "published_ts": 1796889644.0,
-   "source": "Gematsu",
-   "summary": "Publisher H2 Interactive and developer MOSS will release shoot \u2019em up collection Raiden Fighters Remix \u2026",
-   "title": "Raiden Fighters Remix Collection coming to PC on December 24"
-  }
- ],
+ "last_run": 1796907695,
+ "last_sent": 1796907695,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -1136,6 +1123,7 @@
   "967b052afad1f294": 1796721002,
   "96a8792dca02f2fd": 1796662203,
   "96bb4a91408a1e39": 1796832985,
+  "96c44ff054b20073": 1796907695,
   "96daf0336577c499": 1796380904,
   "971f51a97366a74e": 1796115148,
   "97448f7ceeeb6c89": 1796158749,
@@ -1541,6 +1529,7 @@
   "L577531ecf02cf05": 1796738742,
   "L57c69ea9273db2e": 1796158749,
   "L57d40c1feddb645": 1796158749,
+  "L57e58fbfab659ab": 1796907695,
   "L5830a1fc332fc8e": 1796620868,
   "L587cd26d9b176f4": 1796704968,
   "L5882a465972373c": 1796895983,
