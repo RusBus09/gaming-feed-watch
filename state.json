@@ -86,9 +86,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796889627,
+ "last_run": 1796890586,
  "last_sent": 1796886088,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://cardlines.com/?p=371759",
+   "key": "04740a91ff7815e9",
+   "kind": "secondary",
+   "link": "https://cardlines.com/blez-online-review-promo-code/",
+   "priority": "minor",
+   "published_sast": "2026-12-10 10:04 SAST",
+   "published_ts": 1796889849.0,
+   "source": "Cardlines (TCG and collectibles industry)",
+   "summary": "Our hands-on Blez Online review examines digital repack odds, Card Architects, sellback rates and the results of opening $750 in packs. The post Reviewing Blez\u2019s Online Digital Repack Service: A Fun Twist On The New Trend appeared first on Cardlines",
+   "title": "Reviewing Blez\u2019s Online Digital Repack Service: A Fun Twist On The New Trend"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -115,6 +128,7 @@
   "03cab09ce450090b": 1796115148,
   "03dbb648da380d5f": 1796837129,
   "0458c31d68fbe711": 1796783787,
+  "04740a91ff7815e9": 1796890586,
   "04771bfec9abd311": 1796807314,
   "0478748c4a62213e": 1796402045,
   "0488a34acf4d34c8": 1796810484,
@@ -1120,6 +1134,7 @@
   "9a1d431401c29267": 1796437760,
   "9a3d1ac7ded1ceb6": 1796878880,
   "9a41aa102ff896d8": 1796141513,
+  "9a6d5b94bd4c60a4": 1796890586,
   "9a7d9b01ae7dafe0": 1796115148,
   "9a996d5114d9381a": 1796359249,
   "9ac8c246fbf1abb9": 1796140893,
@@ -1197,6 +1212,7 @@
   "L0849fb9a810d4c5": 1796736700,
   "L089844061e017c9": 1796314528,
   "L089aa4874a185ea": 1796158749,
+  "L08ea0bf1f96a0e4": 1796890586,
   "L08ecf545fe106b0": 1796479230,
   "L09334efb615bb83": 1796814444,
   "L0979c51ed630e77": 1796313433,
@@ -1569,6 +1585,7 @@
   "L6c7d117aaa8ba0f": 1796427092,
   "L6cb6b5f3119873a": 1796359249,
   "L6cda6743975daab": 1796749617,
+  "L6d18c7a229bb8bd": 1796890586,
   "L6d30ae6ffc97e71": 1796359249,
   "L6d369c65c83addb": 1796704968,
   "L6d945ef2572769d": 1796828514,
