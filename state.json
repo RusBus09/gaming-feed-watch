@@ -86,9 +86,21 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796931083,
+ "last_run": 1796931980,
  "last_sent": 1796929284,
  "pending": [
+  {
+   "id": "157127",
+   "key": "e21ebd55e5693cb8",
+   "kind": "secondary",
+   "link": "https://www.pokebeach.com/forums/threads/%E2%80%9Cmega-rayquaza-ex-premium-tournament-collection%E2%80%9D-revealed-features-dragon-shield-products-instead-of-ultra-pro.157127/",
+   "priority": "minor",
+   "published_sast": "2026-12-10 21:36 SAST",
+   "published_ts": 1796931383.0,
+   "source": "PokeBeach Front Page News",
+   "summary": "A new \"Mega Rayquaza ex Premium Tournament Collection\" will release on February 12th! It will feature the full art version of Mega Rayquaza ex that was cut from Delta Reign . No pricing information is available yet. ... Click to expand... Read more",
+   "title": "\u201cMega Rayquaza ex Premium Tournament Collection\u201d Revealed, Features Dragon Shield Products Instead of Ultra PRO!"
+  },
   {
    "id": "https://www.gematsu.com/?p=1092082",
    "key": "e106a8c9f2796792",
@@ -1962,6 +1974,7 @@
   "Lad4f36e32a8cb42": 1796380904,
   "Lae00277d839cfa8": 1796783787,
   "Lae9602cbe038b07": 1796158749,
+  "Lae9bc93ef5d1800": 1796931980,
   "Laec849008a95bc6": 1796213733,
   "Laf4a804a500b342": 1796317237,
   "Laf64d10b77a91f5": 1796223935,
@@ -2782,6 +2795,7 @@
   "e1debaffe6d1fb6c": 1796305824,
   "e1f91cc553d90c81": 1796746603,
   "e1fee30b73b63afc": 1796783787,
+  "e21ebd55e5693cb8": 1796931980,
   "e28e6da8aac55810": 1796783787,
   "e2d480bece001c89": 1796359249,
   "e2e7919250a21d74": 1796370646,
