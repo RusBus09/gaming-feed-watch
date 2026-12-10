@@ -86,9 +86,21 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796909475,
+ "last_run": 1796909813,
  "last_sent": 1796907922,
  "pending": [
+  {
+   "id": "https://www.nintendolife.com/#article-210378",
+   "key": "d23a62cd3fb650be",
+   "kind": "secondary",
+   "link": "https://www.nintendolife.com/news/2026/12/new-professor-layton-game-has-already-cleared-half-a-million-sales",
+   "priority": "minor",
+   "published_sast": "2026-12-10 15:30 SAST",
+   "published_ts": 1796909400.0,
+   "source": "Nintendo Life",
+   "summary": "A solid start. Developer Level-5 has announced that Professor Layton and The New World of Steam has already surpassed 500,000 units sold . The game launched on 9th December 2026 (yes, just yesterday), meaning its early sales are pointing to it being a pretty substantial success\u2026",
+   "title": "New Professor Layton Game Has Already Cleared Half A Million Sales"
+  },
   {
    "id": "https://www.gematsu.com/?p=1092032",
    "key": "bbbcef9fffc70cba",
@@ -1297,6 +1309,7 @@
   "L10f14787b4d70be": 1796199258,
   "L110f8d96098041e": 1796878880,
   "L11135ce8a11e2a4": 1796199258,
+  "L1137f074767af77": 1796909813,
   "L113fb142166a364": 1796199258,
   "L1145caaaeecb79e": 1796320842,
   "L11840b94164f755": 1796704968,
@@ -2582,6 +2595,7 @@
   "d1c98a698e059d25": 1796189114,
   "d20946ef07bb78db": 1796641648,
   "d220097d49480453": 1796115148,
+  "d23a62cd3fb650be": 1796909813,
   "d294a71d75e5c184": 1796568628,
   "d29f2df5140d94ee": 1796115148,
   "d2a0fca43c23051d": 1796115148,
