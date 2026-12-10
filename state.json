@@ -86,9 +86,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796898679,
+ "last_run": 1796898956,
  "last_sent": 1796898679,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.nintendolife.com/#article-210348",
+   "key": "899027580e0db4e2",
+   "kind": "secondary",
+   "link": "https://www.nintendolife.com/news/2026/12/mr-records-looks-like-itll-be-our-new-rhythm-obsession-in-march-2027",
+   "priority": "minor",
+   "published_sast": "2026-12-10 12:30 SAST",
+   "published_ts": 1796898600.0,
+   "source": "Nintendo Life",
+   "summary": "Look how the turntables. Yesterday's TGA Day of the Devs showcase brought with it the news that we rhythm game fans have been waiting for: a Mr. Records release date. We've been keeping an eye on this rhythm-adventure-meets-shop-management sim for a while now, and developer\u2026",
+   "title": "'Mr. Records' Looks Like It'll Be Our New Rhythm Obsession In March 2027"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -1031,6 +1044,7 @@
   "8951dfa3fedab710": 1796115148,
   "897a25435f0566fd": 1796115148,
   "898081dfccbd9f54": 1796115148,
+  "899027580e0db4e2": 1796898956,
   "89e31780345074bd": 1796141513,
   "8a0b50d90b464a57": 1796380904,
   "8a7e5f6399ac97a6": 1796878880,
@@ -1436,6 +1450,7 @@
   "L43590d9873aaad7": 1796792505,
   "L43845ba499bd118": 1796819486,
   "L43f0edf7414d05f": 1796878880,
+  "L440870b0aae3332": 1796898956,
   "L44557919c75aa89": 1796724982,
   "L44661a5f2f24c65": 1796359249,
   "L446f3fba928fb93": 1796878880,
