@@ -86,22 +86,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796924129,
- "last_sent": 1796922617,
- "pending": [
-  {
-   "id": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-   "key": "496a041741492fcc",
-   "kind": "official",
-   "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-   "priority": "minor",
-   "published_sast": "2026-12-10 19:06 SAST",
-   "published_ts": 1796922400.0,
-   "source": "Google DeepMind Blog",
-   "summary": "",
-   "title": "Accurate, robust transcription for real-world audio"
-  }
- ],
+ "last_run": 1796924421,
+ "last_sent": 1796924421,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
