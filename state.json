@@ -86,22 +86,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796892789,
- "last_sent": 1796886088,
- "pending": [
-  {
-   "id": "https://cardlines.com/?p=371759",
-   "key": "04740a91ff7815e9",
-   "kind": "secondary",
-   "link": "https://cardlines.com/blez-online-review-promo-code/",
-   "priority": "minor",
-   "published_sast": "2026-12-10 10:04 SAST",
-   "published_ts": 1796889849.0,
-   "source": "Cardlines (TCG and collectibles industry)",
-   "summary": "Our hands-on Blez Online review examines digital repack odds, Card Architects, sellback rates and the results of opening $750 in packs. The post Reviewing Blez\u2019s Online Digital Repack Service: A Fun Twist On The New Trend appeared first on Cardlines",
-   "title": "Reviewing Blez\u2019s Online Digital Repack Service: A Fun Twist On The New Trend"
-  }
- ],
+ "last_run": 1796893317,
+ "last_sent": 1796893317,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
