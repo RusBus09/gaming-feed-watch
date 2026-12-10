@@ -86,9 +86,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796916570,
+ "last_run": 1796917580,
  "last_sent": 1796916570,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.pocketgamer.biz/the-us-supreme-court-takes-up-steering-what-it-could-mean-for-your-web-store-3687403/",
+   "key": "f46baa1592b4b364",
+   "kind": "secondary",
+   "link": "https://www.pocketgamer.biz/the-us-supreme-court-takes-up-steering-what-it-could-mean-for-your-web-store-3687403/",
+   "priority": "minor",
+   "published_sast": "2026-12-10 17:45 SAST",
+   "published_ts": 1796917500.0,
+   "source": "PocketGamer.biz",
+   "summary": "Chip Thurston, Fastspring's head of gaming, outlines the potential charges looming in the US mobile market, following the Apple v Epic Games hearing in early January 2027. Since spring 2025, publishers in the US have been able to do something on iOS that once got games pulled\u2026",
+   "title": "The US Supreme Court takes up steering: What it could mean for your web store"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -1263,6 +1276,7 @@
   "L0cf851011ad7dba": 1796402045,
   "L0dbb811b2416caf": 1796158749,
   "L0e28fd2de1a629d": 1796189114,
+  "L0e456527965e66f": 1796917580,
   "L0e6aed7560aaa8e": 1796783787,
   "L0e7ee9f392b9635": 1796380904,
   "L0e7f88fa42b9b79": 1796330113,
@@ -1417,6 +1431,7 @@
   "L33966744854236b": 1796272944,
   "L33fa2da8e27c741": 1796402045,
   "L3432f15f0cbb79a": 1796402045,
+  "L349bca1a08ccae4": 1796917580,
   "L34e58d7a8f11cc8": 1796670152,
   "L3584999a8d38897": 1796427092,
   "L35e21d72e3f1e8c": 1796158749,
@@ -2383,6 +2398,7 @@
   "b4f60fcc32755840": 1796115148,
   "b517dc796da7ed21": 1796783787,
   "b51e54611a715661": 1796783787,
+  "b56992e37a51e6a9": 1796917580,
   "b56cbf5e1ac2c331": 1796141513,
   "b57951806f654f7d": 1796115148,
   "b58e70400144c793": 1796619971,
@@ -2830,6 +2846,7 @@
   "f43ee240d6e0eab4": 1796838617,
   "f4574d81ca72a749": 1796470359,
   "f45d44a0ff680bd5": 1796158749,
+  "f46baa1592b4b364": 1796917580,
   "f4731bb3d2dc32fb": 1796115148,
   "f474acd4a64a282e": 1796141513,
   "f47dc2a7859d88eb": 1796158749,
