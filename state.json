@@ -86,9 +86,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796907922,
+ "last_run": 1796908579,
  "last_sent": 1796907922,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.gematsu.com/?p=1092029",
+   "key": "779edc1b8e9954b0",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/007-first-light-free-dlc-you-only-live-once-now-available",
+   "priority": "minor",
+   "published_sast": "2026-12-10 14:00 SAST",
+   "published_ts": 1796904024.0,
+   "source": "Gematsu",
+   "summary": "IO Interactive has released 007 First Light free downloadable content \u201cYou Only Live Once,\u201d which \u2026",
+   "title": "007 First Light free DLC \u2018You Only Live Once\u2019 now available"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -903,6 +916,7 @@
   "77445421644d23ae": 1796115148,
   "776c6cc24aede421": 1796427092,
   "778cd7d7e8e9fb67": 1796158749,
+  "779edc1b8e9954b0": 1796908579,
   "779fa95cd81caa8e": 1796730384,
   "77cc0f442f19039a": 1796158749,
   "77fe2d06dcc5aa24": 1796115148,
@@ -2042,6 +2056,7 @@
   "Ld5e629b7a288daf": 1796832985,
   "Ld76ac89fce9f61a": 1796648783,
   "Ld7aef002466edca": 1796878880,
+  "Ld8255ad1a4906ec": 1796908579,
   "Ld870746bbd39219": 1796670152,
   "Ld8fb70e5a09342c": 1796878880,
   "Ld971fadc6215d47": 1796796984,
@@ -2149,6 +2164,7 @@
   "Lf2921a4160401be": 1796272944,
   "Lf30129b4fa0fffa": 1796227733,
   "Lf34c704d13a3955": 1796608525,
+  "Lf366d13d21f92fb": 1796908579,
   "Lf39f2a5ade1c09c": 1796272944,
   "Lf3a4d235c963608": 1796662203,
   "Lf3c240128ac0a36": 1796201823,
@@ -2248,6 +2264,7 @@
   "a580fc561fa8c689": 1796321424,
   "a5cb2fa1b5bd7f98": 1796634606,
   "a5e002473123e280": 1796225901,
+  "a5ff077fd9f271c3": 1796908579,
   "a60d7b3852d0a552": 1796650823,
   "a61e64a7523a7b57": 1796427092,
   "a64b7cf18b453f16": 1796492431,
