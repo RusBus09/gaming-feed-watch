@@ -86,7 +86,7 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796879399,
+ "last_run": 1796879782,
  "last_sent": 1796878880,
  "pending": [
   {
@@ -755,6 +755,7 @@
   "43dfb059c6ba9151": 1796199258,
   "442361e04ab66cc9": 1796115148,
   "4432a9f9e9b10d2c": 1796115148,
+  "44bd27ff02541c6e": 1796879782,
   "44cab5a07171cc08": 1796115148,
   "44db6ebd11ad6fda": 1796878880,
   "44fe3fa82a62c781": 1796115148,
@@ -2196,6 +2197,7 @@
   "Ldb5df2a372e56d0": 1796287827,
   "Ldbb2285f26a4166": 1796359249,
   "Ldc13292d8f80809": 1796670152,
+  "Ldc58adc2c9af2ea": 1796879782,
   "Ldcd82679a03a4e5": 1796814444,
   "Ldd2718322520aa8": 1796826690,
   "Ldd9749d3d6c618a": 1796227733,
