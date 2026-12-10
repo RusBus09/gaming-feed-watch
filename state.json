@@ -86,9 +86,21 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796882480,
+ "last_run": 1796883380,
  "last_sent": 1796880360,
  "pending": [
+  {
+   "id": "https://www.gematsu.com/?p=1091986",
+   "key": "e811675415814981",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-microsoft-store-page-appears-with-trailer-screenshots",
+   "priority": "minor",
+   "published_sast": "2026-12-10 08:08 SAST",
+   "published_ts": 1796882896.0,
+   "source": "Gematsu",
+   "summary": "A Microsoft Store page for the long-dormant Star Wars: Knights of the Old Republic Remake \u2026",
+   "title": "Star Wars: Knights of the Old Republic Remake Microsoft Store page appears with trailer, screenshots"
+  },
   {
    "id": "https://www.siliconera.com/?p=1128681",
    "key": "02e6539c48406da2",
@@ -1597,6 +1609,7 @@
   "L692a4e7c5fde24c": 1796220049,
   "L696bf4d592599b5": 1796589114,
   "L699e4cb36e39fab": 1796158749,
+  "L69f1f767f749e0b": 1796883380,
   "L6ad03bcf2c91b5c": 1796837129,
   "L6b051d28344f2ab": 1796840180,
   "L6b64ca056f3c3d3": 1796649869,
@@ -2665,6 +2678,7 @@
   "e7aeccd864295c00": 1796115148,
   "e7f59cb2aa236195": 1796380904,
   "e810a090d3ae77d4": 1796115148,
+  "e811675415814981": 1796883380,
   "e821f8144373bbc3": 1796648783,
   "e880fb16121c7e43": 1796115148,
   "e89522d19f8950ba": 1796115148,
