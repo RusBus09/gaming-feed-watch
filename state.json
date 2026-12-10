@@ -86,9 +86,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796920276,
+ "last_run": 1796921156,
  "last_sent": 1796919292,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.nintendolife.com/#article-210334",
+   "key": "af02d765786e3377",
+   "kind": "secondary",
+   "link": "https://www.nintendolife.com/news/2026/12/here-are-all-the-games-coming-to-the-eshop-this-week-10th-december",
+   "priority": "minor",
+   "published_sast": "2026-12-10 18:30 SAST",
+   "published_ts": 1796920200.0,
+   "source": "Nintendo Life",
+   "summary": "The last bit of steam. It's time for North America's Nintendo Download update and our Switch eShop round-up for December 10th . The end of the year is fast approaching, and if you're like us, you're probably heading back to Pok\u00e9mon Pokopia for Part 2 of the Expansion Pass ,\u2026",
+   "title": "Here Are All The Games Coming To The eShop This Week (10th December)"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -1392,6 +1405,7 @@
   "L2b1beae2fd99954": 1796737045,
   "L2bcef124157913c": 1796359249,
   "L2bd7c274c4ab2c9": 1796272944,
+  "L2bf7f5653fb59ad": 1796921156,
   "L2c2af7787b3ea9c": 1796740532,
   "L2cc777d0bf6e38b": 1796330113,
   "L2cd0c96efad0acc": 1796158749,
@@ -2357,6 +2371,7 @@
   "ae8d471776b096d8": 1796704968,
   "aeabcfea901824b7": 1796832985,
   "aeb7f7a6a2eeb5f4": 1796272944,
+  "af02d765786e3377": 1796921156,
   "af17ca661acebfcd": 1796330113,
   "af55e9bac76c2079": 1796315737,
   "af637c37c7f3941f": 1796227733,
