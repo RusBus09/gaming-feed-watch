@@ -86,34 +86,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796992521,
- "last_sent": 1796990478,
- "pending": [
-  {
-   "id": "https://www.nintendolife.com/#article-210466",
-   "key": "f053e216819be699",
-   "kind": "secondary",
-   "link": "https://www.nintendolife.com/news/2026/12/chants-of-sennaar-dev-returns-with-more-language-puzzles-in-the-fall-of-sil-myrrha",
-   "priority": "minor",
-   "published_sast": "2026-12-11 14:30 SAST",
-   "published_ts": 1796992200.0,
-   "source": "Nintendo Life",
-   "summary": "Word up. Chants of Sennaar was an easy GOTY nominee for some of us at Nintendo Life Towers when it launched on Switch back in 2023, so you can imagine how excited we are to see Focus Entertainment and Rundisc announce that they have even more language puzzles in store for us.\u2026",
-   "title": "Chants Of Sennaar Dev Returns With More Language Puzzles In 'The Fall Of Sil Myrrha'"
-  },
-  {
-   "id": "https://www.nintendolife.com/#article-210464",
-   "key": "88c2104f982f9a1b",
-   "kind": "secondary",
-   "link": "https://www.nintendolife.com/news/2026/12/resident-evil-fragments-tells-stories-from-the-first-nine-mainline-games",
-   "priority": "minor",
-   "published_sast": "2026-12-11 14:00 SAST",
-   "published_ts": 1796990400.0,
-   "source": "Nintendo Life",
-   "summary": "A new animated anthology. Capcom has revealed Resident Evil Fragments , a new animated anthology that tells stories based on the first nine mainline games. Just so you're not confused, that doesn't mean RE 1-9, but rather RE 0-8. All episodes have been crafted by different\u2026",
-   "title": "Resident Evil Fragments Tells Stories From The First Nine Mainline Games"
-  }
- ],
+ "last_run": 1796993152,
+ "last_sent": 1796993152,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -788,6 +763,7 @@
   "570837d636c6758b": 1796140893,
   "5719e4d38b966da0": 1796158749,
   "574d42ad4c8d6a02": 1796402045,
+  "57833d03f6263629": 1796993152,
   "57a31d953836b88b": 1796212229,
   "57a7b5a59fc76462": 1796115148,
   "57b35381eec068d0": 1796826690,
@@ -1856,6 +1832,7 @@
   "L6ded90fce6f88ee": 1796907322,
   "L6e3ae88c1ade2ca": 1796878880,
   "L6e3f6e0d22085bd": 1796968677,
+  "L6e4d17091d50503": 1796993152,
   "L6e5af968e774d52": 1796965308,
   "L6f0e2f941bf1970": 1796380904,
   "L6f44a4fc60adb02": 1796749617,
