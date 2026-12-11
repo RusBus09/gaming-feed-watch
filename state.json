@@ -86,7 +86,7 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796969133,
+ "last_run": 1796969419,
  "last_sent": 1796968878,
  "pending": [
   {
@@ -136,6 +136,18 @@
    "source": "Gematsu",
    "summary": "Arc System Works has announced Guilty Gear: Strive downloadable content character Ragna the Bloodedge from the \u2026",
    "title": "Guilty Gear: Strive DLC character Ragna the Bloodedge from BlazBlue announced"
+  },
+  {
+   "id": "https://www.gematsu.com/?p=1091364",
+   "key": "2f058a0df9f4c493",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/back-4-blood-2-announced-for-ps5-xbox-series-and-pc",
+   "priority": "minor",
+   "published_sast": "2026-12-11 04:47 SAST",
+   "published_ts": 1796957262.0,
+   "source": "Gematsu",
+   "summary": "Turtle Rock Studios has announced Back 4 Blood 2. It will launch for PlayStation 5, \u2026",
+   "title": "Back 4 Blood 2 announced for PS5, Xbox Series, and PC"
   },
   {
    "id": "https://www.gematsu.com/?p=1092258",
@@ -783,6 +795,7 @@
   "2e7c003ecfe21b53": 1796791848,
   "2e8745a3b287ca41": 1796158749,
   "2ef4b7b9162115f3": 1796115148,
+  "2f058a0df9f4c493": 1796969419,
   "2f2abef706a97149": 1796115148,
   "2f92847534e3523b": 1796306731,
   "2faeee71aa29dd17": 1796922292,
@@ -1668,6 +1681,7 @@
   "L097fa5086c90859": 1796158749,
   "L0a1661e3d97bded": 1796437760,
   "L0aa0112c8ed5911": 1796810484,
+  "L0ab18096434f34c": 1796969419,
   "L0ac21d13428eda1": 1796158749,
   "L0ad24060255922e": 1796783787,
   "L0afd54ef0f74828": 1796189114,
