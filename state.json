@@ -86,9 +86,21 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796986869,
+ "last_run": 1796987757,
  "last_sent": 1796984486,
  "pending": [
+  {
+   "id": "https://www.nintendolife.com/#article-210461",
+   "key": "6a917548b5ac2acb",
+   "kind": "secondary",
+   "link": "https://www.nintendolife.com/news/2026/12/persona-6-shows-off-its-new-protagonist-in-a-brief-teaser",
+   "priority": "minor",
+   "published_sast": "2026-12-11 13:00 SAST",
+   "published_ts": 1796986800.0,
+   "source": "Nintendo Life",
+   "summary": "Come for the tease, stay for the music. We honestly weren't expecting Persona 6 to actually show up during The Game Awards, but there it was. It was the briefest of brief teases, mind you, with the majority of the segment dedicated to an awesome live performance celebrating the\u2026",
+   "title": "Persona 6 Shows Off Its New Protagonist In A Brief Teaser"
+  },
   {
    "id": "https://www.gamesindustry.biz/esa-calls-on-us-government-to-extend-proposed-tax-incentive-bill-for-film-and-tv-production-to-games-industry",
    "key": "aa2cba375b599e60",
@@ -924,6 +936,7 @@
   "6a6f2e95f0dfd194": 1796493028,
   "6a7165f2e2b743a7": 1796952338,
   "6a7747dfeed0498f": 1796299831,
+  "6a917548b5ac2acb": 1796987757,
   "6adfb40c415ac3e0": 1796783787,
   "6b0b381882ba221b": 1796749617,
   "6b602900737b421e": 1796148018,
@@ -2280,6 +2293,7 @@
   "Lce12b257dd3ab10": 1796928390,
   "Lce184e5bb2ab5cb": 1796300724,
   "Lce5ce19fbb512af": 1796299831,
+  "Lce6d0622601f509": 1796987757,
   "Lce74cccbb81692b": 1796359249,
   "Lce807bae7dc292c": 1796898679,
   "Lcecbabe57eb6b2b": 1796359249,
