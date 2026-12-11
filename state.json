@@ -86,9 +86,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796984486,
+ "last_run": 1796985055,
  "last_sent": 1796984486,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.pocketgamer.biz/small-studios-in-undercapitalised-regions-will-win-with-ai-says-firstpoint-vcs-mike-fischer/",
+   "key": "5c9300f5f02d8972",
+   "kind": "secondary",
+   "link": "https://www.pocketgamer.biz/small-studios-in-undercapitalised-regions-will-win-with-ai-says-firstpoint-vcs-mike-fischer/",
+   "priority": "minor",
+   "published_sast": "2026-12-11 12:15 SAST",
+   "published_ts": 1796984100.0,
+   "source": "PocketGamer.biz",
+   "summary": "Firstpoint VC general partner Mike Fischer has said that small studios in places like Nigeria stand to benefit most from AI because they have the talent and technical skill, but lack the capital. Speaking at a fireside chat at MaliyoCon 2 in Lagos moderated by our MENA reporter\u2026",
+   "title": "Small studios in undercapitalised regions will win with AI, says Firstpoint VC's Mike Fischer"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -792,6 +805,7 @@
   "5b58423604fb13ab": 1796158749,
   "5be123e72f3b1454": 1796213122,
   "5be15bf393214cc3": 1796319432,
+  "5c9300f5f02d8972": 1796985055,
   "5cd03ab0dd39d4ea": 1796813178,
   "5cf7cde1e9bb1512": 1796299831,
   "5cffc7a1482daf4a": 1796141513,
@@ -1582,6 +1596,7 @@
   "L3b535143f8aa33b": 1796909475,
   "L3b93ee654da5bc0": 1796791848,
   "L3ba74affdb3c1cc": 1796783787,
+  "L3ba83c8cccd7c6d": 1796985055,
   "L3bc6110317cddd5": 1796427092,
   "L3bec447056299fc": 1796234493,
   "L3c243215635d660": 1796225901,
