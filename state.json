@@ -86,7 +86,7 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796966199,
+ "last_run": 1796966628,
  "last_sent": 1796965308,
  "pending": [
   {
@@ -328,6 +328,18 @@
    "source": "OpenAI News",
    "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
    "title": "Reconstructing molecular structures with AI"
+  },
+  {
+   "id": "https://www.gematsu.com/?p=1092402",
+   "key": "9e701c58164059cb",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/mega-man-anniversary-special-broadcast-set-for-december-16",
+   "priority": "minor",
+   "published_sast": "2026-12-11 06:32 SAST",
+   "published_ts": 1796963532.0,
+   "source": "Gematsu",
+   "summary": "Capcom will host a Mega Man Anniversary Special broadcast celebrating Mega Man\u2018s 39th anniversary on \u2026",
+   "title": "Mega Man Anniversary Special broadcast set for December 16"
   },
   {
    "id": "https://www.nintendolife.com/#article-210339",
@@ -1938,6 +1950,7 @@
   "9e2bebac1c9e275f": 1796141513,
   "9e352baca3726867": 1796115148,
   "9e4e6f7224f1d76c": 1796648783,
+  "9e701c58164059cb": 1796966628,
   "9e72823cfb033c37": 1796115148,
   "9e9cf31852cf267a": 1796922617,
   "9eaaa0b9ee68683b": 1796115148,
@@ -2053,6 +2066,7 @@
   "L1251edb455b7e34": 1796427092,
   "L127c68f5534c9d6": 1796736700,
   "L130a9fa63ab87bf": 1796965308,
+  "L131f141500fd7e0": 1796966628,
   "L13f4e5b51873f31": 1796189114,
   "L1401d271576b8d9": 1796470359,
   "L142d6562c4a01cf": 1796229321,
