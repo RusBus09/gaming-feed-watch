@@ -6,7 +6,7 @@
   "2026-12-08": 7,
   "2026-12-09": 4,
   "2026-12-10": 7,
-  "2026-12-11": 3
+  "2026-12-11": 4
  },
  "initialized": [
   "https://store.steampowered.com/feeds/news.xml",
@@ -86,22 +86,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796977861,
- "last_sent": 1796976067,
- "pending": [
-  {
-   "id": "https://www.gematsu.com/?p=1092732",
-   "key": "04f65c738a3b9116",
-   "kind": "secondary",
-   "link": "https://www.gematsu.com/2026/12/nekome-nazi-hunter-launches-in-early-2027",
-   "priority": "minor",
-   "published_sast": "2026-12-11 05:31 SAST",
-   "published_ts": 1796959882.0,
-   "source": "Gematsu",
-   "summary": "Single-player, third-person action combat game Nekome: Nazi Hunter will launch for PlayStation 5, Xbox Series, \u2026",
-   "title": "Nekome: Nazi Hunter launches in early 2027"
-  }
- ],
+ "last_run": 1796978756,
+ "last_sent": 1796978756,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -706,6 +693,7 @@
   "4ea064b884edfb9f": 1796115148,
   "4ec32f2b8e0ecbde": 1796115148,
   "4edbeac5ab19c2fd": 1796141513,
+  "4f2bd7f1c22218a0": 1796978756,
   "4fa21fde3b17504e": 1796308511,
   "4fd44e873607e566": 1796115148,
   "4fe9e6eb930a5b67": 1796158749,
@@ -2280,6 +2268,7 @@
   "Ld283d413daedc98": 1796313629,
   "Ld2997beb392effd": 1796158853,
   "Ld29c770a3f0d886": 1796158749,
+  "Ld3151bd01279503": 1796978756,
   "Ld36747ff3722d78": 1796295627,
   "Ld3ab17e6088d84b": 1796402045,
   "Ld45838910510016": 1796972887,
