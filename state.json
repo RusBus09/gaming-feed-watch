@@ -86,9 +86,21 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796965519,
+ "last_run": 1796966199,
  "last_sent": 1796965308,
  "pending": [
+  {
+   "id": "urn:uuid:513158d6-21c7-4d92-b1ca-a50b8b9000c5",
+   "key": "847e934c89cd867a",
+   "kind": "official",
+   "link": "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/",
+   "priority": "minor",
+   "published_sast": "2026-12-11 07:08 SAST",
+   "published_ts": 1796965693.0,
+   "source": "PlayStation Blog",
+   "summary": "The red carpet was rolled out tonight at The Game Awards in Los Angeles to celebrate the best games from the year and the teams and talent behind them. Of course the TGAs are as much about big announcements as they are awardsCheck out some of the most exciting news, trailers,\u2026",
+   "title": "The Game Awards 2026 highlights: 27 games coming to PlayStation"
+  },
   {
    "id": "https://news.xbox.com/en-us/?p=229348",
    "key": "e6d070f9cf5b73bb",
@@ -532,6 +544,18 @@
    "source": "Gematsu",
    "summary": "Tomb Raider series developer Crystal Dynamics has announced The Lord of the Rings: Legolas, an \u2026",
    "title": "Crystal Dynamics announces action adventure game The Lord of the Rings: Legolas"
+  },
+  {
+   "id": "https://www.gematsu.com/?p=1069934",
+   "key": "ffed2f1bda1feedd",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/the-duskbloods-launches-march-18-2027",
+   "priority": "minor",
+   "published_sast": "2026-12-11 04:01 SAST",
+   "published_ts": 1796954463.0,
+   "source": "Gematsu",
+   "summary": "Player-versus-player-versus-environment-based multiplayer action game The Duskbloods will launch for Switch 2 on March 18, 2027, \u2026",
+   "title": "The Duskbloods launches March 18, 2027"
   },
   {
    "id": "https://www.koreatimes.co.kr/business/20261211/argentine-it-giant-globant-sees-s-korea-as-key-hub-for-ai-transformation-executive?utm_source=rss",
@@ -1721,6 +1745,7 @@
   "83f1c2b794b9b20d": 1796952338,
   "8458d2651c5b7739": 1796735426,
   "84788ac9d44c4f68": 1796115148,
+  "847e934c89cd867a": 1796966199,
   "8496e3f10e6e068a": 1796965308,
   "84ca2b2226943581": 1796189114,
   "84caea4d6a713b40": 1796141513,
@@ -2062,6 +2087,7 @@
   "L1b7934f168d5154": 1796915751,
   "L1b875eb60ca9bf8": 1796732181,
   "L1c13e686f1072bc": 1796648783,
+  "L1c9c7ceecf49188": 1796966199,
   "L1d1970e0981d6a4": 1796189114,
   "L1d500a1fe92641d": 1796158749,
   "L1d9f958848f82db": 1796832985,
@@ -2555,6 +2581,7 @@
   "L8c9d6e96813e21f": 1796321424,
   "L8ce253a3f85cd04": 1796158749,
   "L8cee80f1b98a5c8": 1796878880,
+  "L8d246d86262747f": 1796966199,
   "L8d9b59e8ffc5c84": 1796199258,
   "L8da575ec893de4f": 1796272944,
   "L8deda4a2f777e02": 1796894181,
@@ -3806,6 +3833,7 @@
   "ff35475f02f1e7a5": 1796304187,
   "ff574ea67a934c7b": 1796115148,
   "ff645f7f04094d67": 1796140893,
+  "ffed2f1bda1feedd": 1796966199,
   "fff25420973a3421": 1796141513
  }
 }
