@@ -86,9 +86,21 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796988663,
+ "last_run": 1796989556,
  "last_sent": 1796984486,
  "pending": [
+  {
+   "id": "https://www.nintendolife.com/#article-210463",
+   "key": "345360b66bcf768b",
+   "kind": "secondary",
+   "link": "https://www.nintendolife.com/news/2026/12/sea-of-stars-devs-next-game-is-a-nostalgic-throwback-to-n64-3d-adventures",
+   "priority": "minor",
+   "published_sast": "2026-12-11 13:30 SAST",
+   "published_ts": 1796988600.0,
+   "source": "Nintendo Life",
+   "summary": "Polygonal pleasantries. Nobody does throwbacks quite like Sabotage Studios. After taking us back to NES platforming with The Messenger and SNES RPGs in Sea of Stars , it felt like there was only one place it could go next, and yes, it's going there. The dev revealed its next\u2026",
+   "title": "Sea Of Stars Dev's Next Game Is A Nostalgic Throwback To N64 3D Adventures"
+  },
   {
    "id": "https://www.pocketgamer.biz/golden-lynx-maysalward-ai-value-pgc-jordan/",
    "key": "23a302b4a9a2093d",
@@ -534,6 +546,7 @@
   "33e11b5aa4fd23d6": 1796971009,
   "33fbd7d8d1bd0e07": 1796878880,
   "341960171b243721": 1796904708,
+  "345360b66bcf768b": 1796989556,
   "346c7a524e7d882b": 1796115148,
   "34813f8f5b153208": 1796115148,
   "34a998076d51b0d3": 1796115148,
@@ -2189,6 +2202,7 @@
   "Lb357b5371c5b1b2": 1796670152,
   "Lb3820c18d4572dd": 1796521512,
   "Lb3bd3501022d054": 1796878880,
+  "Lb4331d2e132c771": 1796989556,
   "Lb499deeadaaa8b2": 1796911258,
   "Lb4cd2396d138fc1": 1796619971,
   "Lb4e1b5d9c2a7dab": 1796214637,
