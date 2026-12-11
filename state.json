@@ -86,7 +86,7 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1797008717,
+ "last_run": 1797009027,
  "last_sent": 1797008547,
  "pending": [
   {
@@ -112,6 +112,18 @@
    "source": "Unity Blog",
    "summary": "Four AI-agent workflows to automate 3D data preparation with Unity Asset Transformer, Asset Manager, and Pipeline Automation. No specialist required.",
    "title": "Automate 3D data prep with AI agents and pipelines: Four workflows from Unity experts"
+  },
+  {
+   "id": "https://www.gematsu.com/?p=1092980",
+   "key": "661aef4c5d274bda",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/warrants-a-ready-or-not-story-announced-for-ps5-xbox-series-and-pc",
+   "priority": "minor",
+   "published_sast": "2026-12-11 04:48 SAST",
+   "published_ts": 1796957332.0,
+   "source": "Gematsu",
+   "summary": "VOID Publishing, a new publishing label under Ready or Not developer VOID Interactive, and developer \u2026",
+   "title": "Warrants: A Ready or Not Story announced for PS5, Xbox Series, and PC"
   }
  ],
  "seen": {
@@ -896,6 +908,7 @@
   "65ba88042dfca2af": 1796141513,
   "65cd0402a7b90538": 1796926578,
   "65e792bc5cba63ae": 1796314528,
+  "661aef4c5d274bda": 1797009027,
   "66265b93e295d24a": 1796742180,
   "6629bd84361791c5": 1796670152,
   "663dc6409d0f0ed6": 1796140893,
@@ -1924,6 +1937,7 @@
   "L7732c886b8e1c0a": 1796402045,
   "L775644b87e21d7d": 1796158749,
   "L7768fbc7a984cb9": 1796380904,
+  "L77b9e9c85a4e8de": 1797009027,
   "L77be7396f1a2074": 1796195111,
   "L77d21b20ca1a38d": 1796402045,
   "L781ed75e6d48e78": 1796437760,
