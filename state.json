@@ -86,9 +86,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796994029,
+ "last_run": 1796994321,
  "last_sent": 1796993152,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.nintendolife.com/#article-210469",
+   "key": "cbac2955862796cc",
+   "kind": "secondary",
+   "link": "https://www.nintendolife.com/news/2026/12/temu-leon-resident-evil-fans-are-up-in-arms-over-requiems-new-protagonist",
+   "priority": "minor",
+   "published_sast": "2026-12-11 15:00 SAST",
+   "published_ts": 1796994000.0,
+   "source": "Nintendo Life",
+   "summary": "\"We got Leon at home\". Though we were all expecting to see Resident Evil Veronica at The Game Awards, Capcom surprised us with a trailer and release date for Resident Evil Requiem: Echoes of Spencer , a major expansion for the latest mainline game launching on 19th March 2027 .\u2026",
+   "title": "\"Temu Leon\" - Resident Evil Fans Are Up In Arms Over Requiem's New Protagonist"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -1577,6 +1590,7 @@
   "L377dc623497b4ac": 1796359249,
   "L37a195ebfe2cccc": 1796300429,
   "L37fff415582a0ff": 1796878880,
+  "L38261307ef916d2": 1796994321,
   "L385f1adbd9d8bb0": 1796965308,
   "L3897c1144ca2cdd": 1796158749,
   "L38fe1f6b341f0be": 1796965308,
@@ -2842,6 +2856,7 @@
   "cb6ed86da25bb88f": 1796952338,
   "cb86944b4642fabb": 1796199258,
   "cb923ed83964214b": 1796878880,
+  "cbac2955862796cc": 1796994321,
   "cbc88fd9fbd91e82": 1796427092,
   "cbdc50ad200472fa": 1796322030,
   "cc21191a1fafa605": 1796735426,
