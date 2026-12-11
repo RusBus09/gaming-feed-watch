@@ -86,9 +86,21 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796998565,
+ "last_run": 1796999035,
  "last_sent": 1796993152,
  "pending": [
+  {
+   "id": "https://www.nintendolife.com/#article-210473",
+   "key": "062f8e56f211cc72",
+   "kind": "secondary",
+   "link": "https://www.nintendolife.com/news/2026/12/gallery-the-golden-idol-saga-deluxe-physical-is-irresistable-for-detective-fans",
+   "priority": "minor",
+   "published_sast": "2026-12-11 16:15 SAST",
+   "published_ts": 1796998500.0,
+   "source": "Nintendo Life",
+   "summary": "Jot this one down. If you're a fan of detective games, then chances are you've played \u2013 or at least heard of \u2013 Case of the Golden Idol and Rise of the Golden Idol . Developed by Color Gray Games, both titles are exemplary entries in the detective genre and have become firm\u2026",
+   "title": "Gallery: The Golden Idol Saga Deluxe Physical Is Irresistable For Detective Fans"
+  },
   {
    "id": "https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff",
    "key": "72f775ac9787e111",
@@ -100,6 +112,18 @@
    "source": "GamesIndustry.biz",
    "summary": "Network N, the media publisher which operates consumer editorial brands PCGamesN and Pocket Tactics, is in the process of making widespread layoffs including the bulk of its editorial staff. Sources indicated the firm said that the sites were no longer sustainable in their\u2026",
    "title": "PCGamesN and Pocket Tactics publisher Network N laying off majority of editorial staff"
+  },
+  {
+   "id": "https://www.pocketgamer.biz/investors-tell-african-studios-to-prove-retention-and-discovery-before-pitching/",
+   "key": "9b277cbc7e09e663",
+   "kind": "secondary",
+   "link": "https://www.pocketgamer.biz/investors-tell-african-studios-to-prove-retention-and-discovery-before-pitching/",
+   "priority": "minor",
+   "published_sast": "2026-12-11 16:04 SAST",
+   "published_ts": 1796997840.0,
+   "source": "PocketGamer.biz",
+   "summary": "A MaliyoCon 2 panel of investors in Lagos called on African studios to prove players want their game before building it by testing demand, retention and discovery as early as possible. The panel, titled \"What African studios need to be investment ready,\" featured BigKitten\u2026",
+   "title": "Investors tell African studios to prove retention and discovery before pitching"
   },
   {
    "id": "https://www.gamesindustry.biz/hitman-world-of-assassination-reaches-88m-players-and-surpasses-28m-lifetime-units-sold",
@@ -198,6 +222,7 @@
   "05dad7163c05b72e": 1796380904,
   "060709648355332b": 1796115148,
   "0611eb798563bc74": 1796148018,
+  "062f8e56f211cc72": 1796999035,
   "0646c9321709e35e": 1796840180,
   "064dcffbd15c08f7": 1796841130,
   "067369a6400d784b": 1796272944,
@@ -1328,6 +1353,7 @@
   "9aebb5746fe89cd3": 1796158749,
   "9b1b941453dde354": 1796919292,
   "9b2775efbcafb2df": 1796272944,
+  "9b277cbc7e09e663": 1796999035,
   "9b4dfca59e34bce4": 1796115148,
   "9b8bf8e531e24514": 1796965308,
   "9b9bba0b10b840ce": 1796115148,
@@ -1762,6 +1788,7 @@
   "L52b16148054eb9b": 1796427092,
   "L52cf9f04d07d279": 1796359249,
   "L52dd4b395c6e195": 1796911258,
+  "L531ac5d529d92bc": 1796999035,
   "L534394091a671c4": 1796965308,
   "L5356b7cf09b61cd": 1796749617,
   "L53609ce2565b8e3": 1796713489,
@@ -2262,6 +2289,7 @@
   "Lbbdb4a803a9c403": 1796623128,
   "Lbc03e88ddc9c60d": 1796158749,
   "Lbc4d7480165cdda": 1796189114,
+  "Lbc53e187fa6a876": 1796999035,
   "Lbc75fa07105947c": 1796922617,
   "Lbc79c29e04d6c65": 1796840180,
   "Lbcda3dbe0348822": 1796158749,
