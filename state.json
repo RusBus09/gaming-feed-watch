@@ -86,34 +86,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1797002722,
- "last_sent": 1797001299,
- "pending": [
-  {
-   "id": "https://store.steampowered.com/news/app/1030300/view/687524138834723321",
-   "key": "a990174618509824",
-   "kind": "official",
-   "link": "https://store.steampowered.com/news/app/1030300/view/687524138834723321",
-   "priority": "minor",
-   "published_sast": "2026-12-11 17:03 SAST",
-   "published_ts": 1797001396.0,
-   "source": "Hollow Knight: Silksong (Steam)",
-   "summary": "Embark on a High-Seas Adventure! Hollow Knight: Silksong - Sea of Sorrow, is available now for all players! In this free content update, journey to Pharloom's long-forgotten sea and plunge into a whole new adventure! Search for treasure across lonely islands, befriend a cast of\u2026",
-   "title": "Hollow Knight: Silksong - Sea of Sorrow, Available Now!"
-  },
-  {
-   "id": "606d4deb4db8c15ea53b3624:606d51e7b9917d54cb7b9581:6b1c059b86c8837fda8ea1d9",
-   "key": "b70ecd20167a95c0",
-   "kind": "official",
-   "link": "https://www.teamcherry.com.au/blog/sos-release",
-   "priority": "minor",
-   "published_sast": "2026-12-11 17:01 SAST",
-   "published_ts": 1797001311.0,
-   "source": "Team Cherry Blog",
-   "summary": "Hollow Knight: Silksong - Sea of Sorrow, Available Now! Adventure across the salt-stricken seas in this free content update for all players!",
-   "title": "Sea of Sorrow is Now Available!"
-  }
- ],
+ "last_run": 1797003060,
+ "last_sent": 1797003060,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
