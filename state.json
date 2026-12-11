@@ -86,9 +86,21 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796996753,
+ "last_run": 1796997133,
  "last_sent": 1796993152,
  "pending": [
+  {
+   "id": "https://www.gamesindustry.biz/hitman-world-of-assassination-reaches-88m-players-and-surpasses-28m-lifetime-units-sold",
+   "key": "4e5387e222578e3f",
+   "kind": "secondary",
+   "link": "https://www.gamesindustry.biz/hitman-world-of-assassination-reaches-88m-players-and-surpasses-28m-lifetime-units-sold",
+   "priority": "minor",
+   "published_sast": "2026-12-11 15:51 SAST",
+   "published_ts": 1796997100.0,
+   "source": "GamesIndustry.biz",
+   "summary": "Hitman World of Assassination has reached 88 million players and surpassed 28 million lifetime units sold. Read more",
+   "title": "Hitman World of Assassination reaches 88m players and surpasses 28m lifetime units sold"
+  },
   {
    "id": "https://www.nintendolife.com/#article-210472",
    "key": "2205e6f87555d704",
@@ -734,6 +746,7 @@
   "4e382bcc4349c410": 1796158749,
   "4e437ff55e97ff35": 1796141513,
   "4e4615875ebba737": 1796115148,
+  "4e5387e222578e3f": 1796997133,
   "4e634e17a83e6047": 1796115148,
   "4ea064b884edfb9f": 1796115148,
   "4ec32f2b8e0ecbde": 1796115148,
@@ -2485,6 +2498,7 @@
   "Lf17c2a8f484d399": 1796158749,
   "Lf1960f423d0930c": 1796272944,
   "Lf1b50b634a8513a": 1796306731,
+  "Lf1f472e9b9df68d": 1796997133,
   "Lf213d469e56914e": 1796920276,
   "Lf21ee4ef23ad2b6": 1796952338,
   "Lf2436011c4309a8": 1796707799,
