@@ -86,9 +86,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1797003060,
+ "last_run": 1797003348,
  "last_sent": 1797003060,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.gamedeveloper.com/business/end-of-year-reflections-on-2026-ft-mark-deloura",
+   "key": "7db09774516cec05",
+   "kind": "secondary",
+   "link": "https://www.gamedeveloper.com/business/end-of-year-reflections-on-2026-ft-mark-deloura",
+   "priority": "minor",
+   "published_sast": "2026-12-11 17:30 SAST",
+   "published_ts": 1797003000.0,
+   "source": "Game Developer",
+   "summary": "Let's look back at 2026.",
+   "title": "End-of-year reflections on 2026, ft. Mark DeLoura"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -1052,6 +1065,7 @@
   "7d24ec5de8554ff0": 1796115148,
   "7d30b67dabb685cd": 1796295627,
   "7dafde9bee6e4f72": 1796115148,
+  "7db09774516cec05": 1797003348,
   "7dbfe064790b26a4": 1796230834,
   "7dd526041768cacc": 1796115148,
   "7e21192ce509c57b": 1796140893,
@@ -1806,6 +1820,7 @@
   "L65640aa097bc148": 1796742180,
   "L65aff79981ffe4c": 1796402045,
   "L65e8596f5e576cc": 1796210457,
+  "L6659be7131774c6": 1797003348,
   "L6664081bd6b2a33": 1796965308,
   "L666a0e2a47a9c49": 1796313433,
   "L667d22e8fd05546": 1796898679,
