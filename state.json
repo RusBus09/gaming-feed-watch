@@ -86,9 +86,21 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1797006658,
+ "last_run": 1797007149,
  "last_sent": 1797003060,
  "pending": [
+  {
+   "id": "https://www.pocketgamer.biz/ai-powered-games-platform-astrocade-raises-60m/",
+   "key": "742e74f43736f176",
+   "kind": "secondary",
+   "link": "https://www.pocketgamer.biz/ai-powered-games-platform-astrocade-raises-60m/",
+   "priority": "minor",
+   "published_sast": "2026-12-11 18:30 SAST",
+   "published_ts": 1797006600.0,
+   "source": "PocketGamer.biz",
+   "summary": "AI-powered games and interactive content platform Astrocade has raised $60 million in a Series B funding round. The company said the funds would help it grow the platform, which offers playable games made by users and the tools to build them. ... [ MORE ]",
+   "title": "AI-powered games platform Astrocade raises $60m"
+  },
   {
    "id": "https://www.pocketgamer.biz/tencent-invests-another-448-million-into-assassins-creed-maker-ubisoft/",
    "key": "7d599bc355caa347",
@@ -1020,6 +1032,7 @@
   "7416449abcf6d16d": 1796199258,
   "7416cefe4a324c9e": 1796716885,
   "741828270c4c1155": 1796158749,
+  "742e74f43736f176": 1797007149,
   "742f164cf7698dcd": 1796115148,
   "749726af4712a545": 1796115148,
   "74efeea39c9dfa0c": 1796878880,
@@ -1552,6 +1565,7 @@
   "L24a476355ea5205": 1796229040,
   "L24fd531365b19f8": 1796626262,
   "L256f9db9133827d": 1796878880,
+  "L257721e744cc29c": 1797007149,
   "L257bab04e1f6a92": 1796272944,
   "L25906f545ad2023": 1796746603,
   "L25b96d9bdf707c8": 1796704968,
