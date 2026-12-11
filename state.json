@@ -86,34 +86,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1797013526,
- "last_sent": 1797012093,
- "pending": [
-  {
-   "id": "devforum.roblox.com-topic-5027517",
-   "key": "3f6d3e10337d8f04",
-   "kind": "official",
-   "link": "https://devforum.roblox.com/t/introducing-roblox-archives-rbx/5027517",
-   "priority": "minor",
-   "published_sast": "2026-12-11 20:19 SAST",
-   "published_ts": 1797013177.0,
-   "source": "Roblox DevForum Announcements",
-   "summary": "Key Takeaways We\u2019re introducing Roblox Archives ( .rbx ), a new file format designed to make Roblox content easier to work with and build tools around. Starting today, we\u2019re giving creators early access to the new format through local saves in Studio, ahead of our planned\u2026",
-   "title": "Introducing Roblox Archives (.rbx)"
-  },
-  {
-   "id": "https://www.nintendolife.com/#article-210404",
-   "key": "738a0174937675e0",
-   "kind": "secondary",
-   "link": "https://www.nintendolife.com/features/impressions-pokemon-pokopias-dazzling-decorations-has-turned-me-into-a-diva",
-   "priority": "minor",
-   "published_sast": "2026-12-11 20:00 SAST",
-   "published_ts": 1797012000.0,
-   "source": "Nintendo Life",
-   "summary": "Foretress to impress. You know you're too deep into Pokopia 's Dazzling Decorations when you're stressing about what colour top hat to give Hitmonchan, or whether to put a ribbon on Turtwig's head or tail. This is the kind of stuff that Pokopia has been doing to me, and many,\u2026",
-   "title": "Impressions: Pok\u00e9mon Pokopia's Dazzling Decorations Has Turned Me Into A Diva"
-  }
- ],
+ "last_run": 1797013940,
+ "last_sent": 1797013940,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -1196,6 +1171,7 @@
   "89e31780345074bd": 1796141513,
   "8a0b50d90b464a57": 1796380904,
   "8a7e5f6399ac97a6": 1796878880,
+  "8aa03bb16d6d1a34": 1797013940,
   "8aabdad8b0ace9eb": 1796359249,
   "8ab46a087398e9ce": 1796115148,
   "8adb4e1380b540dc": 1796965308,
@@ -2047,6 +2023,7 @@
   "L8fbd43f32aece1d": 1796916570,
   "L90245d1c25e2ada": 1796724982,
   "L9029b99138c7c7e": 1796832116,
+  "L90610d64b2244fe": 1797013940,
   "L908f393e74c02db": 1796199258,
   "L90ddbde74bc3d90": 1796925740,
   "L9116ebed6d1ef83": 1796783787,
