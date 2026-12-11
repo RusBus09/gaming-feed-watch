@@ -6,7 +6,7 @@
   "2026-12-08": 7,
   "2026-12-09": 4,
   "2026-12-10": 7,
-  "2026-12-11": 2
+  "2026-12-11": 3
  },
  "initialized": [
   "https://store.steampowered.com/feeds/news.xml",
@@ -86,58 +86,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796975423,
- "last_sent": 1796973397,
- "pending": [
-  {
-   "id": "https://www.siliconera.com/?p=1128779",
-   "key": "63110870269f8a4f",
-   "kind": "secondary",
-   "link": "https://www.siliconera.com/claim-free-pokemon-legends-z-a-shiny-yveltal-and-pokopia-furniture-now/",
-   "priority": "minor",
-   "published_sast": "2026-12-10 22:00 SAST",
-   "published_ts": 1796932800.0,
-   "source": "Siliconera (gacha and JP games)",
-   "summary": "You can get a Shiny Yveltal in Pokemon Legends: Z-A now and free Pokemon Pokopia furniture with the same code.",
-   "title": "Claim Free Pokemon Legends Z-A Shiny Yveltal and Pokopia Furniture Now"
-  },
-  {
-   "id": "157127",
-   "key": "e21ebd55e5693cb8",
-   "kind": "secondary",
-   "link": "https://www.pokebeach.com/forums/threads/%E2%80%9Cmega-rayquaza-ex-premium-tournament-collection%E2%80%9D-revealed-features-dragon-shield-products-instead-of-ultra-pro.157127/",
-   "priority": "minor",
-   "published_sast": "2026-12-10 21:36 SAST",
-   "published_ts": 1796931383.0,
-   "source": "PokeBeach Front Page News",
-   "summary": "A new \"Mega Rayquaza ex Premium Tournament Collection\" will release on February 12th! It will feature the full art version of Mega Rayquaza ex that was cut from Delta Reign . No pricing information is available yet. ... Click to expand... Read more",
-   "title": "\u201cMega Rayquaza ex Premium Tournament Collection\u201d Revealed, Features Dragon Shield Products Instead of Ultra PRO!"
-  },
-  {
-   "id": "https://www.gematsu.com/?p=1092082",
-   "key": "e106a8c9f2796792",
-   "kind": "secondary",
-   "link": "https://www.gematsu.com/2026/12/bioshock-the-collection-legacy-edition-updates-now-available",
-   "priority": "minor",
-   "published_sast": "2026-12-10 21:09 SAST",
-   "published_ts": 1796929788.0,
-   "source": "Gematsu",
-   "summary": "Publisher 2K has released a free \u201cLegacy Edition\u201d update for BioShock: The Collection, renaming it \u2026",
-   "title": "BioShock: The Collection \u2018Legacy Edition\u2019 updates now available"
-  },
-  {
-   "id": "https://cardlines.com/?p=373920",
-   "key": "88f03ce39ef59b26",
-   "kind": "secondary",
-   "link": "https://cardlines.com/2026-fleer-transformers-40th-anniversary-review/",
-   "priority": "minor",
-   "published_sast": "2026-12-10 20:55 SAST",
-   "published_ts": 1796928900.0,
-   "source": "Cardlines (TCG and collectibles industry)",
-   "summary": "Upper Deck celebrates 40 years of the original Transformers movie with a Fleer trading card release featuring Peter Cullen autographs, rare cut signatures, original sketch cards and nostalgic inserts. We examine whether hobby and blaster boxes are worth buying.The post 2026\u2026",
-   "title": "2026 Fleer Transformers Review: Upper Deck Celebrates An Animated Classic"
-  }
- ],
+ "last_run": 1796976067,
+ "last_sent": 1796976067,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -2194,6 +2145,7 @@
   "Lba3f49c2976cdc9": 1796317646,
   "Lba595bc88046df9": 1796651725,
   "Lba8c7b8c371ef47": 1796836587,
+  "Lbab3852607b08a9": 1796976067,
   "Lbb1df3ff82ee8f0": 1796736700,
   "Lbb287fbc0878b6a": 1796318612,
   "Lbb57ecf8c278d87": 1796878880,
@@ -3149,6 +3101,7 @@
   "f28d9a018e8e4c06": 1796140893,
   "f29c89c9fb4378ec": 1796823977,
   "f2be2e2b97ded0fe": 1796648783,
+  "f30f2779cf0986a7": 1796976067,
   "f316de8383189ecd": 1796158749,
   "f31cf0b51fc954fa": 1796141513,
   "f385e5815191171f": 1796324720,
