@@ -86,9 +86,34 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1797014126,
+ "last_run": 1797015945,
  "last_sent": 1797013940,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.gematsu.com/?p=1090488",
+   "key": "28e305210e0f2c69",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/nakwon-last-paradise-beta-test-set-for-march-10-to-14-2027",
+   "priority": "minor",
+   "published_sast": "2026-12-11 05:08 SAST",
+   "published_ts": 1796958510.0,
+   "source": "Gematsu",
+   "summary": "Nexon will host a beta test for third-person multiplayer zombie survival game NAKWON: LAST PARADISE \u2026",
+   "title": "NAKWON: LAST PARADISE beta test set for March 10 to 14, 2027"
+  },
+  {
+   "id": "https://www.gematsu.com/?p=1091983",
+   "key": "a94840afe8ca790c",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/until-dawn-2-yoonas-nightmare-trailer",
+   "priority": "minor",
+   "published_sast": "2026-12-11 05:01 SAST",
+   "published_ts": 1796958073.0,
+   "source": "Gematsu",
+   "summary": "Publisher Sony Interactive Entertainment and developer Firesprite have released a new trailer for horror game \u2026",
+   "title": "Until Dawn 2 \u2018Yoona\u2019s Nightmare\u2019 trailer"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -404,6 +429,7 @@
   "2858d635f8f66373": 1796115148,
   "287cd02839f3d766": 1796895983,
   "28965a508157ec04": 1796737405,
+  "28e305210e0f2c69": 1797015945,
   "29a302a4a0141d29": 1796272944,
   "29d6c30d21f210ba": 1796802415,
   "29ea8c7aa5f49097": 1796213733,
@@ -2429,6 +2455,7 @@
   "Le43b1dde1c770c8": 1796359249,
   "Le45cb520eef25c1": 1796965308,
   "Le48e6ecf0a4e778": 1796212229,
+  "Le4e788a695b10e7": 1797015945,
   "Le517df95ce794f3": 1796330113,
   "Le537fb51dfa4bd1": 1796783787,
   "Le5ce81dfa91324a": 1796227125,
@@ -2490,6 +2517,7 @@
   "Lefda407e09ade77": 1797000357,
   "Lf0140765b546589": 1796427092,
   "Lf01b338051438f6": 1796878880,
+  "Lf03c9524de58fbc": 1797015945,
   "Lf0768c0860cbc54": 1796996127,
   "Lf09acac655806d6": 1796486725,
   "Lf09f5bdfccab5ef": 1796904708,
@@ -2659,6 +2687,7 @@
   "a8f9f8bebf288598": 1796878880,
   "a918ac22061f284b": 1796221082,
   "a928f556f4ee6ac7": 1796704968,
+  "a94840afe8ca790c": 1797015945,
   "a95d167e929d1883": 1796359249,
   "a97e4b079d39b1ca": 1796272944,
   "a990174618509824": 1797002155,
