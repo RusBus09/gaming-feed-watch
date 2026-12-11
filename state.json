@@ -86,9 +86,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1797001299,
+ "last_run": 1797001523,
  "last_sent": 1797001299,
- "pending": [],
+ "pending": [
+  {
+   "id": "606d4deb4db8c15ea53b3624:606d51e7b9917d54cb7b9581:6b1c059b86c8837fda8ea1d9",
+   "key": "b70ecd20167a95c0",
+   "kind": "official",
+   "link": "https://www.teamcherry.com.au/blog/sos-release",
+   "priority": "minor",
+   "published_sast": "2026-12-11 17:01 SAST",
+   "published_ts": 1797001311.0,
+   "source": "Team Cherry Blog",
+   "summary": "Hollow Knight: Silksong - Sea of Sorrow, Available Now! Adventure across the salt-stricken seas in this free content update for all players!",
+   "title": "Sea of Sorrow is Now Available!"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -2321,6 +2334,7 @@
   "Ld283d413daedc98": 1796313629,
   "Ld2997beb392effd": 1796158853,
   "Ld29c770a3f0d886": 1796158749,
+  "Ld30c4128c775f84": 1797001523,
   "Ld3151bd01279503": 1796978756,
   "Ld36747ff3722d78": 1796295627,
   "Ld387dfed93c890e": 1796981461,
@@ -2713,6 +2727,7 @@
   "b68971847bedaa2e": 1796281529,
   "b68b050af3e8e397": 1796965308,
   "b6c3051527f6df22": 1796837511,
+  "b70ecd20167a95c0": 1797001523,
   "b7265ec8845ad6d3": 1796115148,
   "b731f05b20d45893": 1796115148,
   "b73973f78135ac86": 1796735426,
