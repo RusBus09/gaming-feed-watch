@@ -86,9 +86,21 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796992270,
+ "last_run": 1796992521,
  "last_sent": 1796990478,
  "pending": [
+  {
+   "id": "https://www.nintendolife.com/#article-210466",
+   "key": "f053e216819be699",
+   "kind": "secondary",
+   "link": "https://www.nintendolife.com/news/2026/12/chants-of-sennaar-dev-returns-with-more-language-puzzles-in-the-fall-of-sil-myrrha",
+   "priority": "minor",
+   "published_sast": "2026-12-11 14:30 SAST",
+   "published_ts": 1796992200.0,
+   "source": "Nintendo Life",
+   "summary": "Word up. Chants of Sennaar was an easy GOTY nominee for some of us at Nintendo Life Towers when it launched on Switch back in 2023, so you can imagine how excited we are to see Focus Entertainment and Rundisc announce that they have even more language puzzles in store for us.\u2026",
+   "title": "Chants Of Sennaar Dev Returns With More Language Puzzles In 'The Fall Of Sil Myrrha'"
+  },
   {
    "id": "https://www.nintendolife.com/#article-210464",
    "key": "88c2104f982f9a1b",
@@ -1847,6 +1859,7 @@
   "L6e5af968e774d52": 1796965308,
   "L6f0e2f941bf1970": 1796380904,
   "L6f44a4fc60adb02": 1796749617,
+  "L6f545751b6d9377": 1796992521,
   "L6f6d6a0fee57f7b": 1796716885,
   "L6fdbabaefb629d8": 1796985924,
   "L7065aaf0e3332fc": 1796662203,
@@ -3136,6 +3149,7 @@
   "ef99d886cc038fde": 1796952338,
   "efa8c7365534d893": 1796840180,
   "f019793b3a4eb226": 1796712419,
+  "f053e216819be699": 1796992521,
   "f0ad9fc8ebe3782b": 1796736700,
   "f0c6cbded3b3a07f": 1796115148,
   "f0f2c5c0f2dc7cc8": 1796115148,
