@@ -86,9 +86,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796990478,
+ "last_run": 1796990719,
  "last_sent": 1796990478,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.nintendolife.com/#article-210464",
+   "key": "88c2104f982f9a1b",
+   "kind": "secondary",
+   "link": "https://www.nintendolife.com/news/2026/12/resident-evil-fragments-tells-stories-from-the-first-nine-mainline-games",
+   "priority": "minor",
+   "published_sast": "2026-12-11 14:00 SAST",
+   "published_ts": 1796990400.0,
+   "source": "Nintendo Life",
+   "summary": "A new animated anthology. Capcom has revealed Resident Evil Fragments , a new animated anthology that tells stories based on the first nine mainline games. Just so you're not confused, that doesn't mean RE 1-9, but rather RE 0-8. All episodes have been crafted by different\u2026",
+   "title": "Resident Evil Fragments Tells Stories From The First Nine Mainline Games"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -1132,6 +1145,7 @@
   "882b54425bb3cd2b": 1796141513,
   "8878137e2ae0ee43": 1796792505,
   "88c032516ced469c": 1796115148,
+  "88c2104f982f9a1b": 1796990719,
   "88cda25bee29d099": 1796115148,
   "88da04c47d72bd59": 1796214022,
   "88de1cc3c30dfd63": 1796115148,
@@ -1940,6 +1954,7 @@
   "L88cf465d2dbf693": 1796380904,
   "L8911987d731d3f0": 1796380904,
   "L893133093efff58": 1796402045,
+  "L89426dcfdfba2bd": 1796990719,
   "L894d882c910d995": 1796980561,
   "L89883f7e48b6e55": 1796199258,
   "L89b812f662b281b": 1796543930,
