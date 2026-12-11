@@ -86,9 +86,21 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796998025,
+ "last_run": 1796998565,
  "last_sent": 1796993152,
  "pending": [
+  {
+   "id": "https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff",
+   "key": "72f775ac9787e111",
+   "kind": "secondary",
+   "link": "https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff",
+   "priority": "minor",
+   "published_sast": "2026-12-11 16:14 SAST",
+   "published_ts": 1796998440.0,
+   "source": "GamesIndustry.biz",
+   "summary": "Network N, the media publisher which operates consumer editorial brands PCGamesN and Pocket Tactics, is in the process of making widespread layoffs including the bulk of its editorial staff. Sources indicated the firm said that the sites were no longer sustainable in their\u2026",
+   "title": "PCGamesN and Pocket Tactics publisher Network N laying off majority of editorial staff"
+  },
   {
    "id": "https://www.gamesindustry.biz/hitman-world-of-assassination-reaches-88m-players-and-surpasses-28m-lifetime-units-sold",
    "key": "4e5387e222578e3f",
@@ -1006,6 +1018,7 @@
   "72a0747f431a78d7": 1796716885,
   "72a182f0d030b197": 1796115148,
   "72e80d744eb40095": 1796907322,
+  "72f775ac9787e111": 1796998565,
   "72fbd6c7f1dc862f": 1796141513,
   "731a76b4f6408a9d": 1796911258,
   "7346153d2cd82a56": 1796115148,
@@ -1823,6 +1836,7 @@
   "L617aff14beb5209": 1796272944,
   "L618cac013784327": 1796783787,
   "L61bdca77e27bf8a": 1796272944,
+  "L61be02572f76cb3": 1796998565,
   "L61f4ac23c6df71a": 1796552986,
   "L620011b65e54783": 1796492127,
   "L622a06fa28d8091": 1796227733,
