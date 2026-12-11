@@ -86,9 +86,21 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796972471,
+ "last_run": 1796972887,
  "last_sent": 1796971568,
  "pending": [
+  {
+   "id": "https://www.nvidia.com/en-us/geforce/news/atomic-heart-the-cube-exodus-demo-geforce-rtx-geforce-now-rtx-spark-dlss/",
+   "key": "c0282b232073e340",
+   "kind": "official",
+   "link": "https://www.nvidia.com/en-us/geforce/news/atomic-heart-the-cube-exodus-demo-geforce-rtx-geforce-now-rtx-spark-dlss/",
+   "priority": "minor",
+   "published_sast": "2026-12-10 02:00 SAST",
+   "published_ts": 1796860800.0,
+   "source": "NVIDIA GeForce News",
+   "summary": "Atomic Heart: The CUBE Announces DLSS 5 Support For GeForce RTX 50 Series, GeForce NOW, and RTX Spark Plus, RTX-enhanced games win big at The Game Awards 2026, The EXODUS Demo and Assetto Corsa EVO\u2019s DLSS 4.5 update is available now, and Path of Exile 2 officially launches on\u2026",
+   "title": "Atomic Heart: The CUBE Announces DLSS 5 Support For GeForce RTX 50 Series, GeForce NOW, and RTX Spark"
+  },
   {
    "id": "https://www.koreatimes.co.kr/business/20261211/argentine-it-giant-globant-sees-s-korea-as-key-hub-for-ai-transformation-executive?utm_source=rss",
    "key": "b59d27866fa2bb66",
@@ -292,6 +304,18 @@
    "source": "Gematsu",
    "summary": "Publisher 2K has released a free \u201cLegacy Edition\u201d update for BioShock: The Collection, renaming it \u2026",
    "title": "BioShock: The Collection \u2018Legacy Edition\u2019 updates now available"
+  },
+  {
+   "id": "https://cardlines.com/?p=373920",
+   "key": "88f03ce39ef59b26",
+   "kind": "secondary",
+   "link": "https://cardlines.com/2026-fleer-transformers-40th-anniversary-review/",
+   "priority": "minor",
+   "published_sast": "2026-12-10 20:55 SAST",
+   "published_ts": 1796928900.0,
+   "source": "Cardlines (TCG and collectibles industry)",
+   "summary": "Upper Deck celebrates 40 years of the original Transformers movie with a Fleer trading card release featuring Peter Cullen autographs, rare cut signatures, original sketch cards and nostalgic inserts. We examine whether hobby and blaster boxes are worth buying.The post 2026\u2026",
+   "title": "2026 Fleer Transformers Review: Upper Deck Celebrates An Animated Classic"
   }
  ],
  "seen": {
@@ -1323,6 +1347,7 @@
   "88cda25bee29d099": 1796115148,
   "88da04c47d72bd59": 1796214022,
   "88de1cc3c30dfd63": 1796115148,
+  "88f03ce39ef59b26": 1796972887,
   "890403a10badf2bc": 1796313930,
   "891656733909289e": 1796115148,
   "891adb5c74c1fd9f": 1796922617,
@@ -2155,6 +2180,7 @@
   "L91fae2cb0a63160": 1796189114,
   "L9244b8f90ba9750": 1796797893,
   "L92ac2f4021b8943": 1796317237,
+  "L92d6ef87088d8a9": 1796972887,
   "L932db7a3046cdab": 1796878880,
   "L93a316281070b3a": 1796158749,
   "L93f836c1340b128": 1796189114,
@@ -2464,6 +2490,7 @@
   "Ld29c770a3f0d886": 1796158749,
   "Ld36747ff3722d78": 1796295627,
   "Ld3ab17e6088d84b": 1796402045,
+  "Ld45838910510016": 1796972887,
   "Ld477ee79a8a9d96": 1796272944,
   "Ld480bd050e6f172": 1796380904,
   "Ld48c743a2ad4e40": 1796878880,
@@ -2902,6 +2929,7 @@
   "bf306c1eafc75876": 1796220328,
   "bf528772bea10c07": 1796739033,
   "bfcc17ffdf3e54db": 1796141513,
+  "c0282b232073e340": 1796972887,
   "c0942ffae3e7f04b": 1796971009,
   "c0bfd7729af47258": 1796140893,
   "c0d75a169416a443": 1796536831,
