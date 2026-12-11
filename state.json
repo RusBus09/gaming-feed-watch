@@ -86,9 +86,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1797012093,
+ "last_run": 1797012325,
  "last_sent": 1797012093,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.nintendolife.com/#article-210404",
+   "key": "738a0174937675e0",
+   "kind": "secondary",
+   "link": "https://www.nintendolife.com/features/impressions-pokemon-pokopias-dazzling-decorations-has-turned-me-into-a-diva",
+   "priority": "minor",
+   "published_sast": "2026-12-11 20:00 SAST",
+   "published_ts": 1797012000.0,
+   "source": "Nintendo Life",
+   "summary": "Foretress to impress. You know you're too deep into Pokopia 's Dazzling Decorations when you're stressing about what colour top hat to give Hitmonchan, or whether to put a ribbon on Turtwig's head or tail. This is the kind of stuff that Pokopia has been doing to me, and many,\u2026",
+   "title": "Impressions: Pok\u00e9mon Pokopia's Dazzling Decorations Has Turned Me Into A Diva"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -969,6 +982,7 @@
   "72fbd6c7f1dc862f": 1796141513,
   "731a76b4f6408a9d": 1796911258,
   "7346153d2cd82a56": 1796115148,
+  "738a0174937675e0": 1797012325,
   "73b4ddd4af72dbf3": 1796115148,
   "73e670632585c7f3": 1796140893,
   "73ee824c5b6e71b6": 1796662203,
@@ -1452,6 +1466,7 @@
   "L1628c89233d198d": 1796470359,
   "L162bfde321bc4ac": 1796279436,
   "L16445ad09c86656": 1796704968,
+  "L166f3761029d133": 1797012325,
   "L169e0c0e7ebf6b6": 1796359249,
   "L170ef7682961ad7": 1796965308,
   "L1776672a82028fe": 1796749617,
