@@ -86,9 +86,21 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1797012955,
+ "last_run": 1797013228,
  "last_sent": 1797012093,
  "pending": [
+  {
+   "id": "devforum.roblox.com-topic-5027517",
+   "key": "3f6d3e10337d8f04",
+   "kind": "official",
+   "link": "https://devforum.roblox.com/t/introducing-roblox-archives-rbx/5027517",
+   "priority": "minor",
+   "published_sast": "2026-12-11 20:19 SAST",
+   "published_ts": 1797013177.0,
+   "source": "Roblox DevForum Announcements",
+   "summary": "Key Takeaways We\u2019re introducing Roblox Archives ( .rbx ), a new file format designed to make Roblox content easier to work with and build tools around. Starting today, we\u2019re giving creators early access to the new format through local saves in Studio, ahead of our planned\u2026",
+   "title": "Introducing Roblox Archives (.rbx)"
+  },
   {
    "id": "https://www.nintendolife.com/#article-210404",
    "key": "738a0174937675e0",
@@ -586,6 +598,7 @@
   "3eb34d78473a4292": 1796199258,
   "3f0284e262f3f034": 1796115148,
   "3f29a49f7c0e46ab": 1796320842,
+  "3f6d3e10337d8f04": 1797013228,
   "3f81c982695dbbab": 1796952338,
   "3f92fae40082a02c": 1796965308,
   "3ffb8aaffb56e7eb": 1796878880,
@@ -1751,6 +1764,7 @@
   "L53db8c6069e6e29": 1796952338,
   "L54036c0a8c668d2": 1796783787,
   "L545da69b7ef44bc": 1796952338,
+  "L546421d02a9cd53": 1797013228,
   "L54a52681e92a8c1": 1797008547,
   "L54d1db516c3a556": 1796965308,
   "L54fc93f0eee6b87": 1796965308,
