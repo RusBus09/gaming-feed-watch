@@ -86,7 +86,7 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796967024,
+ "last_run": 1796967321,
  "last_sent": 1796967024,
  "pending": [
   {
@@ -148,6 +148,18 @@
    "source": "OpenAI News",
    "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
    "title": "Reconstructing molecular structures with AI"
+  },
+  {
+   "id": "https://cardlines.com/?p=373898",
+   "key": "377127f2734daefb",
+   "kind": "secondary",
+   "link": "https://cardlines.com/pokemon-mega-greninja-ex-league-battle-deck-review/",
+   "priority": "minor",
+   "published_sast": "2026-12-11 07:35 SAST",
+   "published_ts": 1796967300.0,
+   "source": "Cardlines (TCG and collectibles industry)",
+   "summary": "We examine the Pok\u00e9mon Mega Greninja ex League Battle Deck, the deck list, competitive potential, upgrade options and whether it offers good value for players and collectors.The post Pok\u00e9mon Mega Greninja ex League Battle Deck Review: More Than Just a Starter Deck appeared\u2026",
+   "title": "Pok\u00e9mon Mega Greninja ex League Battle Deck Review: More Than Just a Starter Deck"
   },
   {
    "id": "https://www.gematsu.com/?p=1092402",
@@ -1000,6 +1012,7 @@
   "3726e787e76ceb95": 1796904918,
   "3766bda31ebc2a3a": 1796115148,
   "3770a2b37f252d7b": 1796158749,
+  "377127f2734daefb": 1796967321,
   "37750918def98877": 1796952338,
   "37b4db2172ac29e8": 1796965308,
   "37dadff956d90ac2": 1796115148,
@@ -1970,6 +1983,7 @@
   "L26bada40101cc7b": 1796730384,
   "L26bde4e65fa0eb6": 1796359249,
   "L2725681c22a2380": 1796272944,
+  "L274f9a40998a226": 1796967321,
   "L27ba3d72be55536": 1796907922,
   "L27c8121500b86e7": 1796952338,
   "L27cd2bbc8007e52": 1796704968,
@@ -2434,6 +2448,7 @@
   "L908f393e74c02db": 1796199258,
   "L90ddbde74bc3d90": 1796925740,
   "L9116ebed6d1ef83": 1796783787,
+  "L91335c005ee896f": 1796967321,
   "L91992ed9f82d746": 1796189114,
   "L91aeeb7ef5e3ade": 1796922617,
   "L91fae2cb0a63160": 1796189114,
@@ -3656,6 +3671,7 @@
   "fdbf294d23530bc7": 1796115148,
   "fe1cc38ce212b18a": 1796738119,
   "fe32b68383928d3c": 1796115148,
+  "fe688a706bf3e742": 1796967321,
   "fe941857aae02962": 1796158749,
   "fe95370dd4c87687": 1796240168,
   "fe9cafcc8572e85b": 1796543930,
