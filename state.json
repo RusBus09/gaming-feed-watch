@@ -6,7 +6,7 @@
   "2026-12-08": 7,
   "2026-12-09": 4,
   "2026-12-10": 7,
-  "2026-12-11": 6
+  "2026-12-11": 7
  },
  "initialized": [
   "https://store.steampowered.com/feeds/news.xml",
@@ -86,22 +86,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1796984166,
- "last_sent": 1796983253,
- "pending": [
-  {
-   "id": "https://www.pocketgamer.biz/new-release-roundup-dispatch-lailas-arcane-quarry-gothic-ii-complete-classic-and-more/",
-   "key": "4f0249c6013ef2ba",
-   "kind": "secondary",
-   "link": "https://www.pocketgamer.biz/new-release-roundup-dispatch-lailas-arcane-quarry-gothic-ii-complete-classic-and-more/",
-   "priority": "minor",
-   "published_sast": "2026-12-11 12:00 SAST",
-   "published_ts": 1796983200.0,
-   "source": "PocketGamer.biz",
-   "summary": "While the deals and the stats of the gaming world are important, nothing would happen without the research, funding and, of course, development that goes into making a great game. So here\u2019s a collection of the most exciting new mobile games right now, the developers and\u2026",
-   "title": "New release roundup: Dispatch, Laila\u2019s Arcane Quarry, Gothic II Complete Classic, and more"
-  }
- ],
+ "last_run": 1796984486,
+ "last_sent": 1796984486,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -1036,6 +1023,7 @@
   "7b650f6ed40f8e81": 1796359249,
   "7b7eda915e77cb0a": 1796195111,
   "7b8574cf38cbb8b9": 1796141513,
+  "7b9fe19308d07385": 1796984486,
   "7bb708a970df6b85": 1796115148,
   "7bde6230310a82c0": 1796330113,
   "7c116a48402679d6": 1796402045,
@@ -2229,6 +2217,7 @@
   "Lc5eb892076f73ef": 1796315737,
   "Lc645fd974ebf4c6": 1796716885,
   "Lc6d958915c7b204": 1796878880,
+  "Lc702dc172edc632": 1796984486,
   "Lc70ec4733d79bd8": 1796238330,
   "Lc71420adbe12d17": 1796811408,
   "Lc74cbe0abe57b8b": 1796619971,
