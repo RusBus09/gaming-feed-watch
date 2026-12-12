@@ -86,34 +86,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1797095357,
- "last_sent": 1797090491,
- "pending": [
-  {
-   "id": "https://www.gematsu.com/?p=1093281",
-   "key": "7636e1ad68da579b",
-   "kind": "secondary",
-   "link": "https://www.gematsu.com/2026/12/romance-of-the-three-kingdoms-xv-announced",
-   "priority": "minor",
-   "published_sast": "2026-12-12 14:00 SAST",
-   "published_ts": 1797076819.0,
-   "source": "Gematsu",
-   "summary": "Publisher Koei Tecmo and developer Kou Shibusawa have announced Romance of the Three Kingdoms XV, \u2026",
-   "title": "Romance of the Three Kingdoms XV announced"
-  },
-  {
-   "id": "https://www.gematsu.com/?p=1093271",
-   "key": "8cbb22723d1b8771",
-   "kind": "secondary",
-   "link": "https://www.gematsu.com/2026/12/digimon-story-time-stranger-expansion-a-heros-eternal-legacy-story-trailer",
-   "priority": "minor",
-   "published_sast": "2026-12-12 13:30 SAST",
-   "published_ts": 1797075011.0,
-   "source": "Gematsu",
-   "summary": "Publisher Bandai Namco and developer Media.Vision have released the story trailer for Digimon Story: Time \u2026",
-   "title": "Digimon Story: Time Stranger expansion \u2018A Hero\u2019s Eternal Legacy\u2019 \u2013 \u2018Story\u2019 trailer"
-  }
- ],
+ "last_run": 1797097619,
+ "last_sent": 1797097619,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
