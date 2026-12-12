@@ -86,9 +86,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1797090491,
+ "last_run": 1797090921,
  "last_sent": 1797090491,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.gematsu.com/?p=1093271",
+   "key": "8cbb22723d1b8771",
+   "kind": "secondary",
+   "link": "https://www.gematsu.com/2026/12/digimon-story-time-stranger-expansion-a-heros-eternal-legacy-story-trailer",
+   "priority": "minor",
+   "published_sast": "2026-12-12 13:30 SAST",
+   "published_ts": 1797075011.0,
+   "source": "Gematsu",
+   "summary": "Publisher Bandai Namco and developer Media.Vision have released the story trailer for Digimon Story: Time \u2026",
+   "title": "Digimon Story: Time Stranger expansion \u2018A Hero\u2019s Eternal Legacy\u2019 \u2013 \u2018Story\u2019 trailer"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -1206,6 +1219,7 @@
   "8ca3ea50d89ecbc7": 1796115148,
   "8ca7308a9fe5a3f0": 1796115148,
   "8cb92643f6d9e532": 1796840180,
+  "8cbb22723d1b8771": 1797090921,
   "8cc8ef9cdc06fd11": 1796757047,
   "8d058e479de15a61": 1796825775,
   "8d10839425dd9b3f": 1796704968,
@@ -1497,6 +1511,7 @@
   "L1b875eb60ca9bf8": 1796732181,
   "L1c11a2636a6472d": 1797010262,
   "L1c13e686f1072bc": 1796648783,
+  "L1c7eb1a2630d4c2": 1797090921,
   "L1c9c7ceecf49188": 1796966199,
   "L1d1970e0981d6a4": 1796189114,
   "L1d500a1fe92641d": 1796158749,
