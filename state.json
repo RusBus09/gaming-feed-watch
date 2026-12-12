@@ -86,9 +86,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1797058823,
+ "last_run": 1797059125,
  "last_sent": 1797058539,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.nintendolife.com/#article-210521",
+   "key": "3419e923ddffa626",
+   "kind": "secondary",
+   "link": "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed",
+   "priority": "minor",
+   "published_sast": "2026-12-12 08:30 SAST",
+   "published_ts": 1797057000.0,
+   "source": "Nintendo Life",
+   "summary": "Including DLC and rumoured characters. Following a leak, Ed Boon and the team at NetherRealm Studios yesterday officially announced Injustice 3 would be coming to Switch 2 and other systems in April 2027 . There have already been some characters showcased, and now to add to\u2026",
+   "title": "Injustice 3 Character Roster Revealed"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -500,6 +513,7 @@
   "33e11b5aa4fd23d6": 1796971009,
   "33fbd7d8d1bd0e07": 1796878880,
   "341960171b243721": 1796904708,
+  "3419e923ddffa626": 1797059125,
   "345360b66bcf768b": 1796989556,
   "346c7a524e7d882b": 1796115148,
   "34813f8f5b153208": 1796115148,
@@ -2377,6 +2391,7 @@
   "Ld016fcd9f37d854": 1796971568,
   "Ld04972b1827b47f": 1796427092,
   "Ld05dadd86b332b6": 1796204124,
+  "Ld08b3633311c6b7": 1797059125,
   "Ld092c266e4dc877": 1796299831,
   "Ld09ce96574b410e": 1796704968,
   "Ld0c4397a7d73453": 1796878880,
