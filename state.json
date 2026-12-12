@@ -86,9 +86,22 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1797081271,
+ "last_run": 1797083159,
  "last_sent": 1797080867,
- "pending": [],
+ "pending": [
+  {
+   "id": "https://www.nintendolife.com/#article-210525",
+   "key": "090708ebed3f41fe",
+   "kind": "secondary",
+   "link": "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released",
+   "priority": "minor",
+   "published_sast": "2026-12-12 15:00 SAST",
+   "published_ts": 1797080400.0,
+   "source": "Nintendo Life",
+   "summary": "The major expansion arrives in 2027. Back in September, Bandai Namco announced Digimon Story Time Stranger would be getting a major DLC expansion ' A Hero's Eternal Legacy ' in 2027 . Following the initial announcement trailer of the \"all-new adventure\", and the news of over 50\u2026",
+   "title": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released"
+  }
+ ],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -154,6 +167,7 @@
   "08968e3940a06e59": 1796141513,
   "08b3776817c0f767": 1796314221,
   "08f97546f975e2fa": 1796115148,
+  "090708ebed3f41fe": 1797083159,
   "0946edc33daa7506": 1796115148,
   "095b15e82d3223ca": 1796380904,
   "095d4b9a93f819ee": 1796141513,
@@ -2226,6 +2240,7 @@
   "Lb1542ec08d86533": 1796730384,
   "Lb192e8a10eca46e": 1796189420,
   "Lb2153219f0bf4f3": 1796160620,
+  "Lb2fb842a94c105c": 1797083159,
   "Lb2feafecc37df9b": 1796310226,
   "Lb30141e1032bb12": 1796493028,
   "Lb3548c93e29ad48": 1796158749,
