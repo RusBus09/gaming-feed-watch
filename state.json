@@ -5,7 +5,8 @@
   "2026-12-09": 4,
   "2026-12-10": 7,
   "2026-12-11": 8,
-  "2026-12-12": 2
+  "2026-12-12": 2,
+  "2026-12-13": 1
  },
  "initialized": [
   "https://store.steampowered.com/feeds/news.xml",
@@ -85,34 +86,9 @@
   "https://www.koreatimes.co.kr/www/rss/tech.xml",
   "https://www.pokebeach.com/forums/forum/front-page-news.18/index.rss"
  ],
- "last_run": 1797137197,
- "last_sent": 1797102324,
- "pending": [
-  {
-   "id": "https://www.nintendolife.com/#article-210536",
-   "key": "8f9fccb7c12125e1",
-   "kind": "secondary",
-   "link": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision",
-   "priority": "big",
-   "published_sast": "2026-12-13 03:05 SAST",
-   "published_ts": 1797123900.0,
-   "source": "Nintendo Life",
-   "summary": "Official support page confirms. There was hope Spyro: A Realm Beyond might be a proper physical release for Switch 2, but it seems this is not the case. According to Activision's official support page for the new game, the physical edition available on Nintendo's platform will\u2026",
-   "title": "Spyro: A Realm Beyond Is A Game-Key Card Release For Switch 2, According To Activision"
-  },
-  {
-   "id": "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
-   "key": "077f86aecd0a9d2f",
-   "kind": "official",
-   "link": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
-   "priority": "minor",
-   "published_sast": "2026-12-12 22:14 SAST",
-   "published_ts": 1797106496.0,
-   "source": "GitHub Changelog (Copilot and AI)",
-   "summary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog .",
-   "title": "Decision models in GitHub Copilot"
-  }
- ],
+ "last_run": 1797138130,
+ "last_sent": 1797138130,
+ "pending": [],
  "seen": {
   "0038fc4dfdc52a48": 1796115148,
   "007b2a735aae6350": 1796115148,
@@ -2278,6 +2254,7 @@
   "Lb4cd2396d138fc1": 1796619971,
   "Lb4e1b5d9c2a7dab": 1796214637,
   "Lb4f3ea3ffc8ad31": 1796299831,
+  "Lb4f52f330b3aa9a": 1797138130,
   "Lb523de3dc7ad008": 1796233118,
   "Lb55b6aae7192c47": 1796648783,
   "Lb56a9e8d841aa36": 1796221529,
@@ -2897,6 +2874,7 @@
   "bc05d1cf3c6df2d3": 1796759119,
   "bc2bb832f03c1706": 1796115148,
   "bc4b2a66bb194e11": 1796738742,
+  "bc59349714d45cea": 1797138130,
   "bc790ce6e85de6f1": 1796115148,
   "bc8a595cde682eab": 1796965308,
   "bca217eb42e3b297": 1796670152,
