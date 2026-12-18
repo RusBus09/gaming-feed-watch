@@ -1,17 +1,7 @@
 name: check-feeds
 
 on:
-  schedule:
-    # Every 5 minutes from 05:01 to 19:56 UTC (07:01 to 21:56 SAST).
-    # Minutes sit 1 minute after the box backstop (:00/:05/...) so that
-    # backstop's 150s skip window stands down once GitHub's cron is firing.
-    # Poller state is stored on the `state` branch, not main. The scheduler
-    # follows the default-branch tip; rewriting main with GITHUB_TOKEN on
-    # every run has coincided with zero schedule events on this repo.
-    - cron: "1-56/5 5-19 * * *"
-    # Overnight: hourly, queue only (nothing is sent outside 07:00 to 22:00 SAST).
-    # Keeps the poller from re-baselining at 07:00 and losing overnight stories.
-    - cron: "16 20-23,0-4 * * *"
+  # Automatic runs paused while the alert receiver rejects deliveries.
   workflow_dispatch:
     inputs:
       mode:
